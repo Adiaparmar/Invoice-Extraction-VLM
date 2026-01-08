@@ -31,6 +31,14 @@ Automated invoice processing pipeline using Vision-Language Models with OCR vali
 - Batch processing support
 - Category summaries and analytics
 
+ **Phase 5 Complete: Report Generation**
+- JSON export with full invoice data
+- CSV export for spreadsheet analysis
+- Text summary reports with category breakdowns
+- Vendor analysis and top spenders
+- Date range tracking
+- Batch report generation
+
 ## Setup
 
 1. **Install dependencies:**
@@ -74,6 +82,18 @@ Categorize expenses by vendor and items:
 python scripts/test_categorization.py data/raw/X51005230616.jpg
 ```
 
+### Test Report Generation
+Generate expense reports in multiple formats:
+```bash
+python scripts/test_reports.py
+```
+
+### Batch Processing
+Process multiple invoices from SROIE dataset:
+```bash
+python scripts/run_batch_processing.py
+```
+
 ### Create Ground Truth
 Generate a template for manual annotation:
 ```bash
@@ -101,6 +121,6 @@ python scripts/create_ground_truth.py X51005230616
 - [x] Phase 2: Validation layer
 - [x] Phase 3: Table detection & line item extraction
 - [x] Phase 4: Expense categorization
-- [ ] Phase 5: Report generation & visualization
+- [x] Phase 5: Report generation & visualization
 - [ ] Phase 6: Benchmarking & edge case testing
 

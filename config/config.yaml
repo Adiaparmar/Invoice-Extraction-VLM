@@ -6,6 +6,11 @@ vlm:
     - "nvidia/nemotron-nano-12b-v2-vl:free"
   timeout: 30
   max_retries: 3
+  
+  # GPU-based local inference settings
+  gpu_model: "Qwen/Qwen2-VL-7B-Instruct"  # HuggingFace model name
+  device: "auto"  # "cuda", "cpu", or "auto"
+  torch_dtype: "auto"  # "auto", "float16", "bfloat16", "float32"
 
 ocr:
   engine: "paddleocr"

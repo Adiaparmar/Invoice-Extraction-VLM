@@ -73,26 +73,15 @@ class ExpenseCategorizer:
         items: Optional[List[Dict[str, Any]]] = None,
         vlm_category: Optional[str] = None
     ) -> Dict[str, Any]:
-        """
-        Categorize an invoice using VLM suggestion first, with keyword fallback.
-        
-        Priority:
-        1. VLM-provided category (if valid)
-        2. Vendor keyword matching
-        3. Item keyword matching
-        4. Default to 'other'
-        """
+
         valid_categories = {
             'meals', 'travel', 'supplies', 'utilities', 'services',
             'retail', 'healthcare', 'entertainment', 'other'
         }
         
-        # Priority 1: Use VLM category if provided and valid
         if vlm_category and vlm_category.lower() in valid_categories:
-            # Validate VLM category with keyword matching
             vendor_result = self._categorize_by_vendor(vendor_name.lower() if vendor_name else "")
             
-            # If VLM category matches vendor keywords, high confidence
             if vendor_result['category'] == vlm_category.lower():
                 return {
                     'category': vlm_category.lower(),
@@ -101,7 +90,6 @@ class ExpenseCategorizer:
                     'matched_keywords': vendor_result.get('matched_keywords', [])
                 }
             
-            # VLM category is valid but doesn't match keywords - medium confidence
             return {
                 'category': vlm_category.lower(),
                 'confidence': 'medium',
@@ -109,14 +97,12 @@ class ExpenseCategorizer:
                 'matched_keywords': []
             }
         
-        # Priority 2: Vendor keyword matching
         vendor_lower = vendor_name.lower() if vendor_name else ""
         vendor_category = self._categorize_by_vendor(vendor_lower)
         
         if vendor_category['category'] != 'other':
             return vendor_category
         
-        # Priority 3: Item keyword matching
         if items:
             item_category = self._categorize_by_items(items)
             if item_category != 'other':
@@ -127,7 +113,6 @@ class ExpenseCategorizer:
                     'matched_keywords': []
                 }
         
-        # Priority 4: Default to 'other'
         return {
             'category': 'other',
             'confidence': 'low',
@@ -205,7 +190,7 @@ class ExpenseCategorizer:
         for invoice in invoices:
             vendor = invoice.get('company', '')
             items = invoice.get('items', [])
-            vlm_category = invoice.get('category')  # Get VLM-suggested category
+            vlm_category = invoice.get('category') 
             
             category_result = self.categorize(vendor, items, vlm_category)
             

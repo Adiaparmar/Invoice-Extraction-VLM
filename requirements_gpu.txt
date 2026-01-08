@@ -1,0 +1,29 @@
+# GPU-specific requirements for running on remote server with CUDA
+
+# Core dependencies (same as base requirements)
+python-dotenv==1.0.0
+pyyaml==6.0.1
+pillow==10.1.0
+tqdm==4.66.1
+openpyxl==3.1.2
+
+# OCR
+paddleocr==2.7.0.3
+paddlepaddle-gpu==2.6.0  # GPU version of PaddlePaddle
+
+# Vision Language Models - GPU inference
+torch>=2.0.0  # PyTorch with CUDA support
+transformers>=4.37.0
+accelerate>=0.25.0
+qwen-vl-utils  # Qwen VL utilities
+
+# Optional: For better performance
+bitsandbytes>=0.41.0  # For 8-bit quantization
+sentencepiece>=0.1.99  # Tokenizer
+protobuf>=3.20.0
+
+# Validation
+rapidfuzz==3.5.2
+
+# Utilities
+requests==2.31.0
