@@ -22,7 +22,7 @@ def run_sroie_batch():
     print(f"Output File: {output_file}\n")
     
     if not Path(image_dir).exists():
-        print(f"❌ Error: Image directory not found: {image_dir}")
+        print(f"Error: Image directory not found: {image_dir}")
         print("Please ensure the SROIE dataset is in data/test/")
         return
     
