@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006556654.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "18/08/2017",
+      "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+      "total": 9.36,
+      "tax": 0.56,
+      "category": "retail",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 2.13,
+          "unit_price": 2.13,
+          "total": 2.13
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 2.78,
+          "unit_price": 2.78,
+          "total": 2.78
+        },
+        {
+          "name": "O.C. JUMBO",
+          "quantity": 2.97,
+          "unit_price": 2.97,
+          "total": 2.97
+        },
+        {
+          "name": "BONZ SAVER",
+          "quantity": 2.97,
+          "unit_price": 2.97,
+          "total": 2.97
+        },
+        {
+          "name": "CR-CHOCLT",
+          "quantity": 0.72,
+          "unit_price": 0.72,
+          "total": 0.72
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"18/08/2017\",\n  \"address\": \"Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.\",\n  \"total\": 9.36,\n  \"tax\": 0.56,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"O.C. WHITE\", \"quantity\": 2.13, \"unit_price\": 2.13, \"total\": 2.13},\n    {\"name\": \"WHOLEMEAL\", \"quantity\": 2.78, \"unit_price\": 2.78, \"total\": 2.78},\n    {\"name\": \"O.C. JUMBO\", \"quantity\": 2.97, \"unit_price\": 2.97, \"total\": 2.97},\n    {\"name\": \"BONZ SAVER\", \"quantity\": 2.97, \"unit_price\": 2.97, \"total\": 2.97},\n    {\"name\": \"CR-CHOCLT\", \"quantity\": 0.72, \"unit_price\": 0.72, \"total\": 0.72}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "BONZ SAVER",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      }
+    ],
+    "calculated_total": 11.57,
+    "invoice_total": 9.36,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 2.2100000000000026,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "18/08/2017",
+        "ground_truth": "18/08/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 9.36,
+        "ground_truth": "-6.42",
+        "ocr_value": null,
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.56,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "18/08/2017",
+    "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+    "total": 9.36,
+    "tax": 0.56,
+    "category": "retail",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "BONZ SAVER",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 11.57
+  }
+}

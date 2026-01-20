@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51007339163.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SANYU STATIONERY SHOP",
+      "date": "23/11/2017",
+      "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+      "total": "10.90",
+      "tax": "0.62",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "PHOTOCOPY NRIC - A4 SIZE DOUBLE SIDE",
+          "quantity": 1,
+          "unit_price": 0.3,
+          "total": 0.3
+        },
+        {
+          "name": "PHOTOCOPY SERVICES - A4 SIZE",
+          "quantity": 1,
+          "unit_price": 8.59,
+          "total": 8.59
+        },
+        {
+          "name": "CUTTING CHARGES",
+          "quantity": 1,
+          "unit_price": 2.0,
+          "total": 2.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SANYU STATIONERY SHOP\",\n  \"date\": \"23/11/2017\",\n  \"address\": \"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM\",\n  \"total\": \"10.90\",\n  \"tax\": \"0.62\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"PHOTOCOPY NRIC - A4 SIZE DOUBLE SIDE\",\n      \"quantity\": 1,\n      \"unit_price\": 0.30,\n      \"total\": 0.30\n    },\n    {\n      \"name\": \"PHOTOCOPY SERVICES - A4 SIZE\",\n      \"quantity\": 1,\n      \"unit_price\": 8.59,\n      \"total\": 8.59\n    },\n    {\n      \"name\": \"CUTTING CHARGES\",\n      \"quantity\": 1,\n      \"unit_price\": 2.00,\n      \"total\": 2.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PHOTOCOPY NRIC - A4 SIZE DOUBLE SIDE",
+        "quantity": 1.0,
+        "unit_price": 0.3,
+        "total": 0.3,
+        "valid": true,
+        "calculated_total": 0.3
+      },
+      {
+        "name": "PHOTOCOPY SERVICES - A4 SIZE",
+        "quantity": 1.0,
+        "unit_price": 8.59,
+        "total": 8.59,
+        "valid": true,
+        "calculated_total": 8.59
+      },
+      {
+        "name": "CUTTING CHARGES",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      }
+    ],
+    "calculated_total": 10.89,
+    "invoice_total": 10.9,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.009999999999999787,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SANYU STATIONERY SHOP",
+        "ground_truth": "SANYU STATIONERY SHOP",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "23/11/2017",
+        "ground_truth": "23/11/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "10.90",
+        "ground_truth": "10.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.62",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ground_truth": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SANYU STATIONERY SHOP",
+    "date": "23/11/2017",
+    "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+    "total": "10.90",
+    "tax": "0.62",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "PHOTOCOPY NRIC - A4 SIZE DOUBLE SIDE",
+        "quantity": 1.0,
+        "unit_price": 0.3,
+        "total": 0.3,
+        "valid": true,
+        "calculated_total": 0.3
+      },
+      {
+        "name": "PHOTOCOPY SERVICES - A4 SIZE",
+        "quantity": 1.0,
+        "unit_price": 8.59,
+        "total": 8.59,
+        "valid": true,
+        "calculated_total": 8.59
+      },
+      {
+        "name": "CUTTING CHARGES",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 10.89
+  }
+}

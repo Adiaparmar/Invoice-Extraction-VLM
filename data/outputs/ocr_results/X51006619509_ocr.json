@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619509.jpg",
+  "image_name": "X51006619509.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 28,
+    "extracted_fields": {
+      "date": "02-12-2016",
+      "total": "15.80",
+      "tax": null,
+      "company": "GUDANG HASIL RESTAURANT SDN BHD",
+      "address": "00 YOUr Change RM4.20 GST TAX AMT RM14.91 GST 6% RMO. 89 THANK YOU PLEaSE COME AGAIN"
+    },
+    "full_text_length": 344
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GUDANG HASIL RESTAURANT SDN BHD",
+        "ocr_value": "GUDANG HASIL RESTAURANT SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02-12-2016",
+        "ocr_value": "02-12-2016",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM15.80",
+        "ocr_value": "15.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 33, LRG HANG JEBAT, MELAKA",
+        "ocr_value": "00 YOUr Change RM4.20 GST TAX AMT RM14.91 GST 6% RMO. 89 THANK YOU PLEaSE COME AGAIN",
+        "gt_similarity": 47,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 69.4
+    }
+  },
+  "errors": []
+}

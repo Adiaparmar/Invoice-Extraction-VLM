@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006387973.jpg",
+  "image_name": "X51006387973.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 60,
+    "extracted_fields": {
+      "date": null,
+      "total": null,
+      "tax": "2.67",
+      "company": "Your order rumber is",
+      "address": "163 Gerbang Alaf Restourants Sdn Bhd (65351-M) formerly known as Golden Arches Restaurants Sdn Bhd Licensee of McDonald's Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39"
+    },
+    "full_text_length": 927
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": "Your order rumber is",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "30/04/2017",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "47.15",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "2.67",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+        "ocr_value": "163 Gerbang Alaf Restourants Sdn Bhd (65351-M) formerly known as Golden Arches Restaurants Sdn Bhd Licensee of McDonald's Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39",
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 0,
+      "accuracy": 0.0,
+      "hallucinations": 2,
+      "avg_similarity": 20.4
+    }
+  },
+  "errors": []
+}

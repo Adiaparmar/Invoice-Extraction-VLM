@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006388089.jpg",
+  "image_name": "X51006388089.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 38,
+    "extracted_fields": {
+      "date": "21/05/2017",
+      "total": "105.00",
+      "tax": "3.00",
+      "company": "YONG CEN ENTERPRISE",
+      "address": "9. JALAN SUBANG JASA 3. 40150 SHAH ALAM, SELANGOR. TEL: 012-9719498 GST NO: 001147981324 CASH REGEIPT # C900630502 DATE: 21/05/2017 SALESPERSON: TIME: 07:50:00 COUNTER: ITEM QTY UP AMOUNT 8565211100434 100 0.65 65.00 ZRL:KAN BILIS PEK SOOT PUTIH 1OOG 95552235003071 50.00 50.00 SR:FEI YAN BRAND YOUNG CORN 425G (E TOTAL QUANTITY 101 SUB-TOTAL 105.00 DISC 0.00 GST 3.00 TAX 0.00 ROUNDING 0.00 TOTAL 103.00 CASH 103.00 CHANGE 0.00 GOODS SOLD ARENOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 489
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "YONG CEN ENTERPRISE",
+        "ocr_value": "YONG CEN ENTERPRISE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21/05/2017",
+        "ocr_value": "21/05/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "108.00",
+        "ocr_value": "105.00",
+        "gt_similarity": 83,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "3.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR.",
+        "ocr_value": "9. JALAN SUBANG JASA 3. 40150 SHAH ALAM, SELANGOR. TEL: 012-9719498 GST NO: 001147981324 CASH REGEIPT # C900630502 DATE: 21/05/2017 SALESPERSON: TIME: 07:50:00 COUNTER: ITEM QTY UP AMOUNT 8565211100434 100 0.65 65.00 ZRL:KAN BILIS PEK SOOT PUTIH 1OOG 95552235003071 50.00 50.00 SR:FEI YAN BRAND YOUNG CORN 425G (E TOTAL QUANTITY 101 SUB-TOTAL 105.00 DISC 0.00 GST 3.00 TAX 0.00 ROUNDING 0.00 TOTAL 103.00 CASH 103.00 CHANGE 0.00 GOODS SOLD ARENOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 75.8
+    }
+  },
+  "errors": []
+}

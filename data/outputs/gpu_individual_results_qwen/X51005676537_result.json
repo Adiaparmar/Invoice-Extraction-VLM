@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005676537.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "03/01/2018",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+      "total": "94.34",
+      "tax": "5.34",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "5LT BIG TREE HIGH GLOSS PAINT",
+          "quantity": 1,
+          "unit_price": 90.1,
+          "total": 90.1
+        },
+        {
+          "name": "THINNER BOTTLE",
+          "quantity": 1,
+          "unit_price": 4.24,
+          "total": 4.24
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"03/01/2018\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR\",\n  \"total\": \"94.34\",\n  \"tax\": \"5.34\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"5LT BIG TREE HIGH GLOSS PAINT\", \"quantity\": 1, \"unit_price\": 90.10, \"total\": 90.10},\n    {\"name\": \"THINNER BOTTLE\", \"quantity\": 1, \"unit_price\": 4.24, \"total\": 4.24}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "5LT BIG TREE HIGH GLOSS PAINT",
+        "quantity": 1.0,
+        "unit_price": 90.1,
+        "total": 90.1,
+        "valid": true,
+        "calculated_total": 90.1
+      },
+      {
+        "name": "THINNER BOTTLE",
+        "quantity": 1.0,
+        "unit_price": 4.24,
+        "total": 4.24,
+        "valid": true,
+        "calculated_total": 4.24
+      }
+    ],
+    "calculated_total": 94.34,
+    "invoice_total": 94.34,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.4210854715202004e-14,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/01/2018",
+        "ground_truth": "03/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "94.34",
+        "ground_truth": "94.34",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "5.34",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "03/01/2018",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+    "total": "94.34",
+    "tax": "5.34",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "5LT BIG TREE HIGH GLOSS PAINT",
+        "quantity": 1.0,
+        "unit_price": 90.1,
+        "total": 90.1,
+        "valid": true,
+        "calculated_total": 90.1
+      },
+      {
+        "name": "THINNER BOTTLE",
+        "quantity": 1.0,
+        "unit_price": 4.24,
+        "total": 4.24,
+        "valid": true,
+        "calculated_total": 4.24
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 94.34
+  }
+}

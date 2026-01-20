@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005705727.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "KEDAI BUKU NEW ACHIEVERS",
+      "date": "28/12/2017",
+      "address": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+      "total": "38.15",
+      "tax": "2.16",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+          "quantity": 1,
+          "unit_price": 42.16,
+          "total": 42.16
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"KEDAI BUKU NEW ACHIEVERS\",\n  \"date\": \"28/12/2017\",\n  \"address\": \"NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.\",\n  \"total\": \"38.15\",\n  \"tax\": \"2.16\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CRE ASTAR LAMINATING FILM A4 100STS\",\n      \"quantity\": 1,\n      \"unit_price\": 42.16,\n      \"total\": 42.16\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+        "quantity": 1.0,
+        "unit_price": 42.16,
+        "total": 42.16,
+        "valid": true,
+        "calculated_total": 42.16
+      }
+    ],
+    "calculated_total": 42.16,
+    "invoice_total": 38.15,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.009999999999998,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI BUKU NEW ACHIEVERS",
+        "ground_truth": "KEDAI BUKU NEW ACHEIVERS",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/12/2017",
+        "ground_truth": "28/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "38.15",
+        "ground_truth": "38.15",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.16",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+        "ground_truth": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI BUKU NEW ACHIEVERS",
+    "date": "28/12/2017",
+    "address": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+    "total": "38.15",
+    "tax": "2.16",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+        "quantity": 1.0,
+        "unit_price": 42.16,
+        "total": 42.16,
+        "valid": true,
+        "calculated_total": 42.16
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 42.16
+  }
+}

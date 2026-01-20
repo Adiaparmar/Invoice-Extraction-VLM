@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719857.jpg",
+  "image_name": "X51005719857.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 47,
+    "extracted_fields": {
+      "date": "19-02-2018",
+      "total": "23.80",
+      "tax": null,
+      "company": "Salon Du Chocolat",
+      "address": "50480 KL. Tel: +603 6211 2300 (GST Reg. No : 000895864832) GUEST CHECK Table 11 Check #: 186242 Pax(s): 3 Date: 19--02-2018 14:19:38 Cashier: CASHIER Description Qty U.price Total TAX Mineral Water 1 x 2.50 2.50 SR Chocolate Waffle-Half Moon 1 x 17.90 17.90 SR Total (Excluding GST): 20.40 Serv. Charge (10%): 2.04 GST Payable: 1.35 Total (Inclusive of GST): 23.79 Rounding Adj: 0.01 TOTAL: 23.80 Closed: 19-02-2018 Server: CASHIER GST Summary Amount(RM) Tax(RM) **** Thank You **** Please Come Again"
+    },
+    "full_text_length": 634
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ALI BABA INTERNATIONAL SDN BHD",
+        "ocr_value": "Salon Du Chocolat",
+        "gt_similarity": 41,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19-02-2018",
+        "ocr_value": "19-02-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "23.80",
+        "ocr_value": "23.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "PUBLIKA SHOPPING GALLERY LOT 26-27 ,LEVEL G2,JLN DUTAMAS 1, SOLARIS DUTAMAS,50480 KL.",
+        "ocr_value": "50480 KL. Tel: +603 6211 2300 (GST Reg. No : 000895864832) GUEST CHECK Table 11 Check #: 186242 Pax(s): 3 Date: 19--02-2018 14:19:38 Cashier: CASHIER Description Qty U.price Total TAX Mineral Water 1 x 2.50 2.50 SR Chocolate Waffle-Half Moon 1 x 17.90 17.90 SR Total (Excluding GST): 20.40 Serv. Charge (10%): 2.04 GST Payable: 1.35 Total (Inclusive of GST): 23.79 Rounding Adj: 0.01 TOTAL: 23.80 Closed: 19-02-2018 Server: CASHIER GST Summary Amount(RM) Tax(RM) **** Thank You **** Please Come Again",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 55.2
+    }
+  },
+  "errors": []
+}

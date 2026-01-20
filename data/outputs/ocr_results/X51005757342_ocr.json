@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005757342.jpg",
+  "image_name": "X51005757342.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 46,
+    "extracted_fields": {
+      "date": "23-03-18",
+      "total": "0.35",
+      "tax": null,
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "address": "000306020352) (IOI PUCHONG) -TAX INVOICE- MESH SPONGE 4S *S AN62-72 - 12/96 9064234 1 X 1.80 1.80 BROWN COCO BRUSH 6' V6N S WA50 - 20/300 9555221303658 2 X 2.10 4.20 PLASTIC BAGS S 99999 1 X 0.20 0.20 Item(s) : 3 Qty(s) : 4 Total Incl. GST@6% RM 6.20 CASH RM 100.00 CHANGE RM 93.80 GST @6% included in total RM 0.35 ‡ 23-03-18 16:43 SH01 ZJ86 T1 R000111721 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 614
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "23-03-18",
+        "ocr_value": "23-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "6.20",
+        "ocr_value": "0.35",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (IOI PUCHONG) -TAX INVOICE- MESH SPONGE 4S *S AN62-72 - 12/96 9064234 1 X 1.80 1.80 BROWN COCO BRUSH 6' V6N S WA50 - 20/300 9555221303658 2 X 2.10 4.20 PLASTIC BAGS S 99999 1 X 0.20 0.20 Item(s) : 3 Qty(s) : 4 Total Incl. GST@6% RM 6.20 CASH RM 100.00 CHANGE RM 93.80 GST @6% included in total RM 0.35 ‡ 23-03-18 16:43 SH01 ZJ86 T1 R000111721 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 57.0
+    }
+  },
+  "errors": []
+}

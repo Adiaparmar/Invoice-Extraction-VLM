@@ -1,0 +1,325 @@
+{
+  "image_path": "data/test/img/X51006619766.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Mr. D.I.Y. (M) SDN BHD",
+      "date": "10/01/2016",
+      "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+      "total": 59.2,
+      "tax": 3.35,
+      "category": "retail",
+      "items": [
+        {
+          "name": "PLACEMAT 30*45CM",
+          "quantity": 4,
+          "unit_price": 14.0,
+          "total": 56.0
+        },
+        {
+          "name": "COLANDER 12610##VS",
+          "quantity": 1,
+          "unit_price": 11.8,
+          "total": 11.8
+        },
+        {
+          "name": "PLACEMAT 145#",
+          "quantity": 2,
+          "unit_price": 11.8,
+          "total": 23.6
+        },
+        {
+          "name": "IF31 - 20/300",
+          "quantity": 3,
+          "unit_price": 5.7,
+          "total": 17.1
+        },
+        {
+          "name": "MOUSE PAD T1#VS",
+          "quantity": 1,
+          "unit_price": 3.3,
+          "total": 3.3
+        },
+        {
+          "name": "ANTI SLIP MAT 820# 30*50CM#VS",
+          "quantity": 1,
+          "unit_price": 3.3,
+          "total": 3.3
+        },
+        {
+          "name": "MH22/3 - 6/120",
+          "quantity": 3,
+          "unit_price": 2.7,
+          "total": 8.1
+        },
+        {
+          "name": "ANTI SLIP MAT 820# 45*100CM",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        },
+        {
+          "name": "SHOWER CAP SET#VS",
+          "quantity": 1,
+          "unit_price": 2.3,
+          "total": 2.3
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Mr. D.I.Y. (M) SDN BHD\", \"date\": \"10/01/2016\", \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\", \"total\": 59.20, \"tax\": 3.35, \"category\": \"retail\", \"items\": [ { \"name\": \"PLACEMAT 30*45CM\", \"quantity\": 4, \"unit_price\": 14.00, \"total\": 56.00 }, { \"name\": \"COLANDER 12610##VS\", \"quantity\": 1, \"unit_price\": 11.80, \"total\": 11.80 }, { \"name\": \"PLACEMAT 145#\", \"quantity\": 2, \"unit_price\": 11.80, \"total\": 23.60 }, { \"name\": \"IF31 - 20/300\", \"quantity\": 3, \"unit_price\": 5.70, \"total\": 17.10 }, { \"name\": \"MOUSE PAD T1#VS\", \"quantity\": 1, \"unit_price\": 3.30, \"total\": 3.30 }, { \"name\": \"ANTI SLIP MAT 820# 30*50CM#VS\", \"quantity\": 1, \"unit_price\": 3.30, \"total\": 3.30 }, { \"name\": \"MH22/3 - 6/120\", \"quantity\": 3, \"unit_price\": 2.70, \"total\": 8.10 }, { \"name\": \"ANTI SLIP MAT 820# 45*100CM\", \"quantity\": 1, \"unit_price\": 7.50, \"total\": 7.50 }, { \"name\": \"SHOWER CAP SET#VS\", \"quantity\": 1, \"unit_price\": 2.30, \"total\": 2.30 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PLACEMAT 30*45CM",
+        "quantity": 4.0,
+        "unit_price": 14.0,
+        "total": 56.0,
+        "valid": true,
+        "calculated_total": 56.0
+      },
+      {
+        "name": "COLANDER 12610##VS",
+        "quantity": 1.0,
+        "unit_price": 11.8,
+        "total": 11.8,
+        "valid": true,
+        "calculated_total": 11.8
+      },
+      {
+        "name": "PLACEMAT 145#",
+        "quantity": 2.0,
+        "unit_price": 11.8,
+        "total": 23.6,
+        "valid": true,
+        "calculated_total": 23.6
+      },
+      {
+        "name": "IF31 - 20/300",
+        "quantity": 3.0,
+        "unit_price": 5.7,
+        "total": 17.1,
+        "valid": true,
+        "calculated_total": 17.1
+      },
+      {
+        "name": "MOUSE PAD T1#VS",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "ANTI SLIP MAT 820# 30*50CM#VS",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "MH22/3 - 6/120",
+        "quantity": 3.0,
+        "unit_price": 2.7,
+        "total": 8.1,
+        "valid": true,
+        "calculated_total": 8.1
+      },
+      {
+        "name": "ANTI SLIP MAT 820# 45*100CM",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "SHOWER CAP SET#VS",
+        "quantity": 1.0,
+        "unit_price": 2.3,
+        "total": 2.3,
+        "valid": true,
+        "calculated_total": 2.3
+      }
+    ],
+    "calculated_total": 133.0,
+    "invoice_total": 59.2,
+    "totals_match": false,
+    "item_count": 9,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 73.8,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Mr. D.I.Y. (M) SDN BHD",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "10/01/2016",
+        "ground_truth": "10-01-16",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 59.2,
+        "ground_truth": "RM 59.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 3.35,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Mr. D.I.Y. (M) SDN BHD",
+    "date": "10/01/2016",
+    "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+    "total": 59.2,
+    "tax": 3.35,
+    "category": "retail",
+    "items": [
+      {
+        "name": "PLACEMAT 30*45CM",
+        "quantity": 4.0,
+        "unit_price": 14.0,
+        "total": 56.0,
+        "valid": true,
+        "calculated_total": 56.0
+      },
+      {
+        "name": "COLANDER 12610##VS",
+        "quantity": 1.0,
+        "unit_price": 11.8,
+        "total": 11.8,
+        "valid": true,
+        "calculated_total": 11.8
+      },
+      {
+        "name": "PLACEMAT 145#",
+        "quantity": 2.0,
+        "unit_price": 11.8,
+        "total": 23.6,
+        "valid": true,
+        "calculated_total": 23.6
+      },
+      {
+        "name": "IF31 - 20/300",
+        "quantity": 3.0,
+        "unit_price": 5.7,
+        "total": 17.1,
+        "valid": true,
+        "calculated_total": 17.1
+      },
+      {
+        "name": "MOUSE PAD T1#VS",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "ANTI SLIP MAT 820# 30*50CM#VS",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "MH22/3 - 6/120",
+        "quantity": 3.0,
+        "unit_price": 2.7,
+        "total": 8.1,
+        "valid": true,
+        "calculated_total": 8.1
+      },
+      {
+        "name": "ANTI SLIP MAT 820# 45*100CM",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "SHOWER CAP SET#VS",
+        "quantity": 1.0,
+        "unit_price": 2.3,
+        "total": 2.3,
+        "valid": true,
+        "calculated_total": 2.3
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 9,
+    "totals_match": false,
+    "calculated_total": 133.0
+  }
+}

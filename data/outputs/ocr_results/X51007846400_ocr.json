@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846400.jpg",
+  "image_name": "X51007846400.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 95,
+    "extracted_fields": {
+      "date": "19/06/2018",
+      "total": "13.90",
+      "tax": null,
+      "company": "Y:s",
+      "address": "10/5. Bardar Barn Permas Jaya, V 81750 Johor Bahru, Johor. Tel : 07-380 8402 103800 \" GST ID No. : 000517836800 INVOICE Ref No. 00032375 Table 09 \" Cashier 1 Price Qty Description Amount : : 70.00 70.00 1 M(Budae Jjigae) 16.00 16.00 x 1 (Kimbab) 25.00 25.00 1 (Seafood Pancake) (PorkCutlet) 20.00 20.00 1 (SteamedRice) 4.00 8.00 2 1 4 139.00 • Sub-Total : RM 13.90 Service Charges 10% 152.90 Total : RM Paid by CASH 152.90 Total Qty: 6 Change 0.00 *## Thank You **#**##…#* 7 ### Please come again *# 19/06/2018 06:56:10 PM + D - 4 1 . \" 4 : + i : 4 9"
+    },
+    "full_text_length": 660
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KOREAN DINE SDN BHD",
+        "ocr_value": "Y:s",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19/06/2018",
+        "ocr_value": "19/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "152.90",
+        "ocr_value": "13.90",
+        "gt_similarity": 73,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 4, JALAN PERMAS 10/5. BANDAR BARU PERMAS JAYA, 81750 JOHOR BAHRU, JOHOR.",
+        "ocr_value": "10/5. Bardar Barn Permas Jaya, V 81750 Johor Bahru, Johor. Tel : 07-380 8402 103800 \" GST ID No. : 000517836800 INVOICE Ref No. 00032375 Table 09 \" Cashier 1 Price Qty Description Amount : : 70.00 70.00 1 M(Budae Jjigae) 16.00 16.00 x 1 (Kimbab) 25.00 25.00 1 (Seafood Pancake) (PorkCutlet) 20.00 20.00 1 (SteamedRice) 4.00 8.00 2 1 4 139.00 • Sub-Total : RM 13.90 Service Charges 10% 152.90 Total : RM Paid by CASH 152.90 Total Qty: 6 Change 0.00 *## Thank You **#**##…#* 7 ### Please come again *# 19/06/2018 06:56:10 PM + D - 4 1 . \" 4 : + i : 4 9",
+        "gt_similarity": 72,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 1,
+      "avg_similarity": 55.6
+    }
+  },
+  "errors": []
+}

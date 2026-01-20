@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005447841.jpg",
+  "image_name": "X51005447841.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 63,
+    "extracted_fields": {
+      "date": "09/03/2018",
+      "total": null,
+      "tax": null,
+      "company": "PASARAYA BORONG PINTAR",
+      "address": "124525-H) NO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4. MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 09/03/2018 4:21:23PM TAX INVOICE TRN: CR0008252 COUNTER 3 CASHIER: 2 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code A&M SARSAP 330ML 1 WALK 1.20 1.20 1.20 ZRL 100PLUS REGULAR 500ML 1 WALK 1.90 1.90 1.90 ZRL Loacker wafer milk 45g 1 WALK 2.70 2.70 2.70 ZRL fishermans.f s/free lemon 25g 1 WALK 4.60 4.60 4.60 ZRL *Total Qty: 4.00 10.40 Total Includes GST 0% 10.40 Customer's Payment Cash 10.50 Change 0.10 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 10.40 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD"
+    },
+    "full_text_length": 689
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PASARAYA BORONG PINTAR SDN BHD",
+        "ocr_value": "PASARAYA BORONG PINTAR",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/03/2018",
+        "ocr_value": "09/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "10.40",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ocr_value": "124525-H) NO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4. MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 09/03/2018 4:21:23PM TAX INVOICE TRN: CR0008252 COUNTER 3 CASHIER: 2 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code A&M SARSAP 330ML 1 WALK 1.20 1.20 1.20 ZRL 100PLUS REGULAR 500ML 1 WALK 1.90 1.90 1.90 ZRL Loacker wafer milk 45g 1 WALK 2.70 2.70 2.70 ZRL fishermans.f s/free lemon 25g 1 WALK 4.60 4.60 4.60 ZRL *Total Qty: 4.00 10.40 Total Includes GST 0% 10.40 Customer's Payment Cash 10.50 Change 0.10 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 10.40 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 59.4
+    }
+  },
+  "errors": []
+}

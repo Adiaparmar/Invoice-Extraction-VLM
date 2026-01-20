@@ -1,0 +1,371 @@
+{
+  "image_path": "data/test/img/X51008042787.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Fish Farm Thai Restaurant S/B",
+      "date": "01/05/2018",
+      "address": "KM 4, Jln Ampang, Hulu Langat, 68000 Ampang, Selangor.",
+      "total": 412.9,
+      "tax": 23.37,
+      "category": "meals",
+      "items": [
+        {
+          "name": "FRIED KAMPUNG CHICKEN (1 EKOR)",
+          "quantity": 1,
+          "unit_price": 80.0,
+          "total": 80.0
+        },
+        {
+          "name": "TOMYAM SEAFOOD (MERAH)",
+          "quantity": 1,
+          "unit_price": 40.0,
+          "total": 40.0
+        },
+        {
+          "name": "WATERMELON JUICE (BIG)",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        },
+        {
+          "name": "ORANGE JUICE (BIG)",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        },
+        {
+          "name": "LALA CHILI PASTE (B)",
+          "quantity": 1,
+          "unit_price": 21.0,
+          "total": 21.0
+        },
+        {
+          "name": "NASI PUTIH",
+          "quantity": 1,
+          "unit_price": 84.0,
+          "total": 84.0
+        },
+        {
+          "name": "BBQ TALAFIA",
+          "quantity": 1,
+          "unit_price": 36.0,
+          "total": 36.0
+        },
+        {
+          "name": "SOTONG STEAM LIME SAUCE",
+          "quantity": 1,
+          "unit_price": 15.0,
+          "total": 15.0
+        },
+        {
+          "name": "KACANG BOTOL B PUTIH (B)",
+          "quantity": 1,
+          "unit_price": 12.0,
+          "total": 12.0
+        },
+        {
+          "name": "TELUR GORENG BAWANG (B)",
+          "quantity": 1,
+          "unit_price": 28.0,
+          "total": 28.0
+        },
+        {
+          "name": "BUTTER PRAWN (S)",
+          "quantity": 1,
+          "unit_price": 28.0,
+          "total": 28.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"Fish Farm Thai Restaurant S/B\",\n  \"date\": \"01/05/2018\",\n  \"address\": \"KM 4, Jln Ampang, Hulu Langat, 68000 Ampang, Selangor.\",\n  \"total\": 412.90,\n  \"tax\": 23.37,\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"FRIED KAMPUNG CHICKEN (1 EKOR)\", \"quantity\": 1, \"unit_price\": 80.00, \"total\": 80.00},\n    {\"name\": \"TOMYAM SEAFOOD (MERAH)\", \"quantity\": 1, \"unit_price\": 40.00, \"total\": 40.00},\n    {\"name\": \"WATERMELON JUICE (BIG)\", \"quantity\": 1, \"unit_price\": 20.00, \"total\": 20.00},\n    {\"name\": \"ORANGE JUICE (BIG)\", \"quantity\": 1, \"unit_price\": 20.00, \"total\": 20.00},\n    {\"name\": \"LALA CHILI PASTE (B)\", \"quantity\": 1, \"unit_price\": 21.00, \"total\": 21.00},\n    {\"name\": \"NASI PUTIH\", \"quantity\": 1, \"unit_price\": 84.00, \"total\": 84.00},\n    {\"name\": \"BBQ TALAFIA\", \"quantity\": 1, \"unit_price\": 36.00, \"total\": 36.00},\n    {\"name\": \"SOTONG STEAM LIME SAUCE\", \"quantity\": 1, \"unit_price\": 15.00, \"total\": 15.00},\n    {\"name\": \"KACANG BOTOL B PUTIH (B)\", \"quantity\": 1, \"unit_price\": 12.00, \"total\": 12.00},\n    {\"name\": \"TELUR GORENG BAWANG (B)\", \"quantity\": 1, \"unit_price\": 28.00, \"total\": 28.00},\n    {\"name\": \"BUTTER PRAWN (S)\", \"quantity\": 1, \"unit_price\": 28.00, \"total\": 28.00}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "FRIED KAMPUNG CHICKEN (1 EKOR)",
+        "quantity": 1.0,
+        "unit_price": 80.0,
+        "total": 80.0,
+        "valid": true,
+        "calculated_total": 80.0
+      },
+      {
+        "name": "TOMYAM SEAFOOD (MERAH)",
+        "quantity": 1.0,
+        "unit_price": 40.0,
+        "total": 40.0,
+        "valid": true,
+        "calculated_total": 40.0
+      },
+      {
+        "name": "WATERMELON JUICE (BIG)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "ORANGE JUICE (BIG)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "LALA CHILI PASTE (B)",
+        "quantity": 1.0,
+        "unit_price": 21.0,
+        "total": 21.0,
+        "valid": true,
+        "calculated_total": 21.0
+      },
+      {
+        "name": "NASI PUTIH",
+        "quantity": 1.0,
+        "unit_price": 84.0,
+        "total": 84.0,
+        "valid": true,
+        "calculated_total": 84.0
+      },
+      {
+        "name": "BBQ TALAFIA",
+        "quantity": 1.0,
+        "unit_price": 36.0,
+        "total": 36.0,
+        "valid": true,
+        "calculated_total": 36.0
+      },
+      {
+        "name": "SOTONG STEAM LIME SAUCE",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "KACANG BOTOL B PUTIH (B)",
+        "quantity": 1.0,
+        "unit_price": 12.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "TELUR GORENG BAWANG (B)",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      },
+      {
+        "name": "BUTTER PRAWN (S)",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      }
+    ],
+    "calculated_total": 384.0,
+    "invoice_total": 412.9,
+    "totals_match": false,
+    "item_count": 11,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 28.899999999999977,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Fish Farm Thai Restaurant S/B",
+        "ground_truth": "VEG FISH FARM THAI RESTAURANT S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/05/2018",
+        "ground_truth": "01/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 412.9,
+        "ground_truth": "412.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 23.37,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "KM 4, Jln Ampang, Hulu Langat, 68000 Ampang, Selangor.",
+        "ground_truth": "KM 4, JLN AMPANG, HULU LANGAT, 68000 AMAPNG, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Fish Farm Thai Restaurant S/B",
+    "date": "01/05/2018",
+    "address": "KM 4, Jln Ampang, Hulu Langat, 68000 Ampang, Selangor.",
+    "total": 412.9,
+    "tax": 23.37,
+    "category": "meals",
+    "items": [
+      {
+        "name": "FRIED KAMPUNG CHICKEN (1 EKOR)",
+        "quantity": 1.0,
+        "unit_price": 80.0,
+        "total": 80.0,
+        "valid": true,
+        "calculated_total": 80.0
+      },
+      {
+        "name": "TOMYAM SEAFOOD (MERAH)",
+        "quantity": 1.0,
+        "unit_price": 40.0,
+        "total": 40.0,
+        "valid": true,
+        "calculated_total": 40.0
+      },
+      {
+        "name": "WATERMELON JUICE (BIG)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "ORANGE JUICE (BIG)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "LALA CHILI PASTE (B)",
+        "quantity": 1.0,
+        "unit_price": 21.0,
+        "total": 21.0,
+        "valid": true,
+        "calculated_total": 21.0
+      },
+      {
+        "name": "NASI PUTIH",
+        "quantity": 1.0,
+        "unit_price": 84.0,
+        "total": 84.0,
+        "valid": true,
+        "calculated_total": 84.0
+      },
+      {
+        "name": "BBQ TALAFIA",
+        "quantity": 1.0,
+        "unit_price": 36.0,
+        "total": 36.0,
+        "valid": true,
+        "calculated_total": 36.0
+      },
+      {
+        "name": "SOTONG STEAM LIME SAUCE",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "KACANG BOTOL B PUTIH (B)",
+        "quantity": 1.0,
+        "unit_price": 12.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "TELUR GORENG BAWANG (B)",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      },
+      {
+        "name": "BUTTER PRAWN (S)",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 11,
+    "totals_match": false,
+    "calculated_total": 384.0
+  }
+}

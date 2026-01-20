@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005806695.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "JUWITA WEDDINGS",
+      "date": "28/02/2018",
+      "address": "LOT G18 & G19, JLN 8/27A, WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR",
+      "total": "4.10",
+      "tax": "0.23",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "MEASUREMENTTAPE",
+          "quantity": 2,
+          "unit_price": 4.1,
+          "total": 4.1
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"JUWITA WEDDINGS\",\n  \"date\": \"28/02/2018\",\n  \"address\": \"LOT G18 & G19, JLN 8/27A, WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR\",\n  \"total\": \"4.10\",\n  \"tax\": \"0.23\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"MEASUREMENTTAPE\",\n      \"quantity\": 2,\n      \"unit_price\": 4.10,\n      \"total\": 4.10\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "MEASUREMENTTAPE",
+        "quantity": 2.0,
+        "unit_price": 4.1,
+        "total": 4.1,
+        "valid": false,
+        "calculated_total": 8.2
+      }
+    ],
+    "calculated_total": 4.1,
+    "invoice_total": 4.1,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "JUWITA WEDDINGS",
+        "ground_truth": "SAYANG YOU STATION SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/02/2018",
+        "ground_truth": "28-FEB-2018",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "4.10",
+        "ground_truth": "4.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.23",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT G18 & G19, JLN 8/27A, WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR",
+        "ground_truth": "LOT G18 & G19, JLN 8/27A WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 61.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "JUWITA WEDDINGS",
+    "date": "28/02/2018",
+    "address": "LOT G18 & G19, JLN 8/27A, WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR",
+    "total": "4.10",
+    "tax": "0.23",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "MEASUREMENTTAPE",
+        "quantity": 2.0,
+        "unit_price": 4.1,
+        "total": 4.1,
+        "valid": false,
+        "calculated_total": 8.2
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 4.1
+  }
+}

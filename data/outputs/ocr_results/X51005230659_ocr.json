@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005230659.jpg",
+  "image_name": "X51005230659.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 35,
+    "extracted_fields": {
+      "date": "08/01/2018",
+      "total": "0.45",
+      "tax": null,
+      "company": "SWC ENTERPRISE SDN BHD",
+      "address": "03-6057 1377 TAX INVOICE (GST ID No. : 002017808384) 08/01/2018 Cashier: 123 11:07:06 No:0100080332 Item/Desc. Qty Price Amt. 20X30 BEG 1KG91X30) 20X30 1KG td 8.00 8.00 Total Qty: + TOTAL AMOUNT 8.00 CASH 10.00 CHANGE 2.00 G P6%6 Inciuded In Total 0.45 Thank You ! Please Come Again ! Goods Sold Only Exchangable Within 3 Days"
+    },
+    "full_text_length": 450
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SWC ENTERPRISE SDN BHD",
+        "ocr_value": "SWC ENTERPRISE SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "08/01/2018",
+        "ocr_value": "08/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.00",
+        "ocr_value": "0.45",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 5-7, JALAN MAHAGONI 7/1, SEKYSEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR.",
+        "ocr_value": "03-6057 1377 TAX INVOICE (GST ID No. : 002017808384) 08/01/2018 Cashier: 123 11:07:06 No:0100080332 Item/Desc. Qty Price Amt. 20X30 BEG 1KG91X30) 20X30 1KG td 8.00 8.00 Total Qty: + TOTAL AMOUNT 8.00 CASH 10.00 CHANGE 2.00 G P6%6 Inciuded In Total 0.45 Thank You ! Please Come Again ! Goods Sold Only Exchangable Within 3 Days",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 56.8
+    }
+  },
+  "errors": []
+}

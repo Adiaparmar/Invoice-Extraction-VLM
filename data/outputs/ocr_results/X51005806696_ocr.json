@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005806696.jpg",
+  "image_name": "X51005806696.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 41,
+    "extracted_fields": {
+      "date": "23/02/2018",
+      "total": "7.20",
+      "tax": null,
+      "company": "IMAGE PRINTEC (M) SDN BHD",
+      "address": "416123-U GST: 001241862144 No. 12A-G, Jalan Wangsa Delima 11. D'wangsa Wangsa Maju. 53300 Kuala Lumpur. T: +(603) 4141 9822 F:+(603) 4141 9722 TAX INVOICE CB# : 61967 23/02/2018 7:44:16 Salesperson : Qty Desc Price Total 2 COLOR COPY A4 1.00 2.00 SR 2 PHOTOCOPY A4 0.10 0.20 SR 2 LAMINATE A4 2.50 5.00 SR 6 Type: 3 SubTotal: 7.20 GST 6% 0.43 Rounding Adj : 0.02 NET TOTAL: 7.65 CASH 10.00 Change: 2.35 Thank you. Please come again."
+    },
+    "full_text_length": 465
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "IMAGE PRINTEC (M) SDN BHD",
+        "ocr_value": "IMAGE PRINTEC (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "23/02/2018",
+        "ocr_value": "23/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.20",
+        "ocr_value": "7.20",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 12A-G, JALAN WANGSA DELIMA 11, D'WANGSA WANGSA MAJU, 53300 KUALA LUMPUR.",
+        "ocr_value": "416123-U GST: 001241862144 No. 12A-G, Jalan Wangsa Delima 11. D'wangsa Wangsa Maju. 53300 Kuala Lumpur. T: +(603) 4141 9822 F:+(603) 4141 9722 TAX INVOICE CB# : 61967 23/02/2018 7:44:16 Salesperson : Qty Desc Price Total 2 COLOR COPY A4 1.00 2.00 SR 2 PHOTOCOPY A4 0.10 0.20 SR 2 LAMINATE A4 2.50 5.00 SR 6 Type: 3 SubTotal: 7.20 GST 6% 0.43 Rounding Adj : 0.02 NET TOTAL: 7.65 CASH 10.00 Change: 2.35 Thank you. Please come again.",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": []
+}

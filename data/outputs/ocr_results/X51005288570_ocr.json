@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005288570.jpg",
+  "image_name": "X51005288570.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 34,
+    "extracted_fields": {
+      "date": null,
+      "total": null,
+      "tax": "0.06",
+      "company": "SECURE PARKING",
+      "address": "51200 KL. GSTNo.000296652800 TEL No: 1300881698 RECEIPT C13 Receipt Number: K0131800235697 ENTRY TIME: 23.03.18 14:59 EXIT TIME: 23.03.18 15:27 PARK-DUR.: D:HH:MM 0:00:28 KIND OF PAYMENT: CASH Parking Fee RM 0.94 Add GST RM 0.06 *AMT RM 1.00 *Rate incl. 6% GST THANK YOU FOR YOUR VISIT"
+    },
+    "full_text_length": 361
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SECURE PARKING CORPORATION S/B",
+        "ocr_value": "SECURE PARKING",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "23.03.18",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "1.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.06",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "RIVERWALK VILLAGE BATU 3, JALAN IPOH 51200 KL.",
+        "ocr_value": "51200 KL. GSTNo.000296652800 TEL No: 1300881698 RECEIPT C13 Receipt Number: K0131800235697 ENTRY TIME: 23.03.18 14:59 EXIT TIME: 23.03.18 15:27 PARK-DUR.: D:HH:MM 0:00:28 KIND OF PAYMENT: CASH Parking Fee RM 0.94 Add GST RM 0.06 *AMT RM 1.00 *Rate incl. 6% GST THANK YOU FOR YOUR VISIT",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 26.6
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005568889.jpg",
+  "image_name": "X51005568889.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 49,
+    "extracted_fields": {
+      "date": "11/02/2017",
+      "total": null,
+      "tax": "19.60",
+      "company": "HON HWA HARDWARE TRADING",
+      "address": "603-9130 2672 GST Reg : 001125220352 TAX INVOICE CB#: 69379 11/02/2017 9:35:48 AM M# : C1-0 Cashier : cash3- Qly Descriplion Price Tolal(RM; 1.38 3/4\" ALUMINIUM ROD 5.80 19.60 SR Item Discount 0.00 1.38 Type: 1 Tolal 19.60 Discount: 0.00 Rounding Adj 0.00 Total Inclusive GST: 19.60 CASH 19.60 GST Summary Code % Net Amt GST Total(RM) SR SR 18.49 1.11 19.60 Tofal 18.49 1.11 19.60 Thank you ! & Please come again !! Goods sold are not returnable for relund or exchange II"
+    },
+    "full_text_length": 590
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "HON HWA HARDWARE TRADING",
+        "ocr_value": "HON HWA HARDWARE TRADING",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11/02/2017",
+        "ocr_value": "11/02/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "19.60",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "19.60",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR.",
+        "ocr_value": "603-9130 2672 GST Reg : 001125220352 TAX INVOICE CB#: 69379 11/02/2017 9:35:48 AM M# : C1-0 Cashier : cash3- Qly Descriplion Price Tolal(RM; 1.38 3/4\" ALUMINIUM ROD 5.80 19.60 SR Item Discount 0.00 1.38 Type: 1 Tolal 19.60 Discount: 0.00 Rounding Adj 0.00 Total Inclusive GST: 19.60 CASH 19.60 GST Summary Code % Net Amt GST Total(RM) SR SR 18.49 1.11 19.60 Tofal 18.49 1.11 19.60 Thank you ! & Please come again !! Goods sold are not returnable for relund or exchange II",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 47.4
+    }
+  },
+  "errors": []
+}

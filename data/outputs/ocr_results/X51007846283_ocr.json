@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846283.jpg",
+  "image_name": "X51007846283.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 179,
+    "extracted_fields": {
+      "date": "03/06/2018",
+      "total": "147.45",
+      "tax": "147.45",
+      "company": "AEON CO. (M) BHD (126926-H)",
+      "address": "126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2230 HRS FRI-SAT:1000 HRS - 2300 HRS 2 1x 000000135412 15.00SR SUSHI SET-PTC 15.56SR 1x 000001038556 - CHEK HUP 2IN1 -2.57 Item promo @12.99 - 1x 000007670558 12.73SR LUCOZADE SPORT 1x 000008294692 22.50SR JAPAN SUN FUJI 1x 000007773877 7.90SR CHILE ANGELENO 10.90SR 1x 000008626349 AUS SEEKA KIWI -1.41 Item promo @9.49 1x 000002003191 8.00SR BLUEBERRY 1x 000004291008 4.80SR T. CHERRY HONEY 1x 000005073689 5.40SR 2 TOMATO PLUM 1x 000000388658 2.50SR CUT FRUITS 1.99 1x 000000389273 9.14SR 3 GUAVA KING 1x 000000381000 5.18SR CAVANDISH BANAN 14.85SR 1x 000000812627 US RED GLOBE 1x 000000380980 5.75SR PAPAYA 1x 000007857430 11.22SR E-1150 POWERFUL π Sub-total 147.45 Total Sales Incl GST 147.45 Total After Adj Incl GST 147.45 CASH 200.00 Item Count 15 Change Amt 52.55 Invoice No: 2018060310100050084 GST Summary Amount Tax SR @ OX 147.45 0.00 Total 147.45 0.00 03/06/2018 12:42 1010 005 0050084 9 0306651 PJ NUR AYU { t* REGULAR STAMP(S) : 4 . BONUS STAMP(S) 0 . 2 k : TOTAL STAMP(S) 4 3 A *"
+    },
+    "full_text_length": 1559
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "AEON CO. (M) BHD (126926-H)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03/06/2018",
+        "ocr_value": "03/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "147.45",
+        "ocr_value": "147.45",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "147.45",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2230 HRS FRI-SAT:1000 HRS - 2300 HRS 2 1x 000000135412 15.00SR SUSHI SET-PTC 15.56SR 1x 000001038556 - CHEK HUP 2IN1 -2.57 Item promo @12.99 - 1x 000007670558 12.73SR LUCOZADE SPORT 1x 000008294692 22.50SR JAPAN SUN FUJI 1x 000007773877 7.90SR CHILE ANGELENO 10.90SR 1x 000008626349 AUS SEEKA KIWI -1.41 Item promo @9.49 1x 000002003191 8.00SR BLUEBERRY 1x 000004291008 4.80SR T. CHERRY HONEY 1x 000005073689 5.40SR 2 TOMATO PLUM 1x 000000388658 2.50SR CUT FRUITS 1.99 1x 000000389273 9.14SR 3 GUAVA KING 1x 000000381000 5.18SR CAVANDISH BANAN 14.85SR 1x 000000812627 US RED GLOBE 1x 000000380980 5.75SR PAPAYA 1x 000007857430 11.22SR E-1150 POWERFUL π Sub-total 147.45 Total Sales Incl GST 147.45 Total After Adj Incl GST 147.45 CASH 200.00 Item Count 15 Change Amt 52.55 Invoice No: 2018060310100050084 GST Summary Amount Tax SR @ OX 147.45 0.00 Total 147.45 0.00 03/06/2018 12:42 1010 005 0050084 9 0306651 PJ NUR AYU { t* REGULAR STAMP(S) : 4 . BONUS STAMP(S) 0 . 2 k : TOTAL STAMP(S) 4 3 A *",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": []
+}

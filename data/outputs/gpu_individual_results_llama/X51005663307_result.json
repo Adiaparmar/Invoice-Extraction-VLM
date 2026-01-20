@@ -1,0 +1,283 @@
+{
+  "image_path": "data/test/img/X51005663307.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "LA STATIONERY SDN BHD (640899-P)",
+      "date": "09/02/2018",
+      "address": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+      "total": 56.8,
+      "tax": 0.01,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "GELPEN REFILL PILOT G2 0.5 BLACK",
+          "quantity": 5,
+          "unit_price": 2.86,
+          "total": 14.3
+        },
+        {
+          "name": "GELPEN REFILL PILOT G2 0.5 BLUE",
+          "quantity": 5,
+          "unit_price": 2.86,
+          "total": 14.3
+        },
+        {
+          "name": "GELPEN REFILL PILOT G2 0.5 RED",
+          "quantity": 2,
+          "unit_price": 2.86,
+          "total": 5.72
+        },
+        {
+          "name": "GLUE - CLEAR GLUE 1000ML",
+          "quantity": 1,
+          "unit_price": 7.42,
+          "total": 7.42
+        },
+        {
+          "name": "LIQUID PAPER - PAPERMATE NP10 7ml.",
+          "quantity": 2,
+          "unit_price": 3.71,
+          "total": 7.42
+        },
+        {
+          "name": "PERMANENT MARKER SHARPIE FINE BLACK 30051",
+          "quantity": 1,
+          "unit_price": 2.33,
+          "total": 2.33
+        },
+        {
+          "name": "BALLPEN PILOT FRIXION 0.5 BLACK",
+          "quantity": 1,
+          "unit_price": 5.3,
+          "total": 5.3
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"LA STATIONERY SDN BHD (640899-P)\", \"date\": \"09/02/2018\", \"address\": \"NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.\", \"total\": 56.80, \"tax\": 0.01, \"category\": \"supplies\", \"items\": [ { \"name\": \"GELPEN REFILL PILOT G2 0.5 BLACK\", \"quantity\": 5, \"unit_price\": 2.86, \"total\": 14.30 }, { \"name\": \"GELPEN REFILL PILOT G2 0.5 BLUE\", \"quantity\": 5, \"unit_price\": 2.86, \"total\": 14.30 }, { \"name\": \"GELPEN REFILL PILOT G2 0.5 RED\", \"quantity\": 2, \"unit_price\": 2.86, \"total\": 5.72 }, { \"name\": \"GLUE - CLEAR GLUE 1000ML\", \"quantity\": 1, \"unit_price\": 7.42, \"total\": 7.42 }, { \"name\": \"LIQUID PAPER - PAPERMATE NP10 7ml.\", \"quantity\": 2, \"unit_price\": 3.71, \"total\": 7.42 }, { \"name\": \"PERMANENT MARKER SHARPIE FINE BLACK 30051\", \"quantity\": 1, \"unit_price\": 2.33, \"total\": 2.33 }, { \"name\": \"BALLPEN PILOT FRIXION 0.5 BLACK\", \"quantity\": 1, \"unit_price\": 5.30, \"total\": 5.30 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 BLACK",
+        "quantity": 5.0,
+        "unit_price": 2.86,
+        "total": 14.3,
+        "valid": true,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 BLUE",
+        "quantity": 5.0,
+        "unit_price": 2.86,
+        "total": 14.3,
+        "valid": true,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 RED",
+        "quantity": 2.0,
+        "unit_price": 2.86,
+        "total": 5.72,
+        "valid": true,
+        "calculated_total": 5.72
+      },
+      {
+        "name": "GLUE - CLEAR GLUE 1000ML",
+        "quantity": 1.0,
+        "unit_price": 7.42,
+        "total": 7.42,
+        "valid": true,
+        "calculated_total": 7.42
+      },
+      {
+        "name": "LIQUID PAPER - PAPERMATE NP10 7ml.",
+        "quantity": 2.0,
+        "unit_price": 3.71,
+        "total": 7.42,
+        "valid": true,
+        "calculated_total": 7.42
+      },
+      {
+        "name": "PERMANENT MARKER SHARPIE FINE BLACK 30051",
+        "quantity": 1.0,
+        "unit_price": 2.33,
+        "total": 2.33,
+        "valid": true,
+        "calculated_total": 2.33
+      },
+      {
+        "name": "BALLPEN PILOT FRIXION 0.5 BLACK",
+        "quantity": 1.0,
+        "unit_price": 5.3,
+        "total": 5.3,
+        "valid": true,
+        "calculated_total": 5.3
+      }
+    ],
+    "calculated_total": 56.79,
+    "invoice_total": 56.8,
+    "totals_match": true,
+    "item_count": 7,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.00999999999999801,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "LA STATIONERY SDN BHD (640899-P)",
+        "ground_truth": "LA STATIONERY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/02/2018",
+        "ground_truth": "09/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 56.8,
+        "ground_truth": "56.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.01,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+        "ground_truth": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "LA STATIONERY SDN BHD (640899-P)",
+    "date": "09/02/2018",
+    "address": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+    "total": 56.8,
+    "tax": 0.01,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 BLACK",
+        "quantity": 5.0,
+        "unit_price": 2.86,
+        "total": 14.3,
+        "valid": true,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 BLUE",
+        "quantity": 5.0,
+        "unit_price": 2.86,
+        "total": 14.3,
+        "valid": true,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "GELPEN REFILL PILOT G2 0.5 RED",
+        "quantity": 2.0,
+        "unit_price": 2.86,
+        "total": 5.72,
+        "valid": true,
+        "calculated_total": 5.72
+      },
+      {
+        "name": "GLUE - CLEAR GLUE 1000ML",
+        "quantity": 1.0,
+        "unit_price": 7.42,
+        "total": 7.42,
+        "valid": true,
+        "calculated_total": 7.42
+      },
+      {
+        "name": "LIQUID PAPER - PAPERMATE NP10 7ml.",
+        "quantity": 2.0,
+        "unit_price": 3.71,
+        "total": 7.42,
+        "valid": true,
+        "calculated_total": 7.42
+      },
+      {
+        "name": "PERMANENT MARKER SHARPIE FINE BLACK 30051",
+        "quantity": 1.0,
+        "unit_price": 2.33,
+        "total": 2.33,
+        "valid": true,
+        "calculated_total": 2.33
+      },
+      {
+        "name": "BALLPEN PILOT FRIXION 0.5 BLACK",
+        "quantity": 1.0,
+        "unit_price": 5.3,
+        "total": 5.3,
+        "valid": true,
+        "calculated_total": 5.3
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 7,
+    "totals_match": true,
+    "calculated_total": 56.79
+  }
+}

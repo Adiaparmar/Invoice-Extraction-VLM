@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006008090.jpg",
+  "image_name": "X51006008090.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 66,
+    "extracted_fields": {
+      "date": "05/03/18",
+      "total": "30.50",
+      "tax": "30.48",
+      "company": "POPULAR BOOK",
+      "address": "113825-W) (GST Reg No. 001492992000) No 8, Jalan 7/ll8B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia EMPIRE SHOPPING GALLERY Tel : 03-56319320 05/03/18 13:56 Slip No.: 1020313836 Hanum Trans: 261486 Member Card No: 1001016668849 Card Expiry: 31/05/18 Description Amount No Plastic Bag Campai 0.20 T Spring Issue 20% Reba PB 2D R/FILE A4 40MM 2pc @ 7.99 15.98 T Stat-Buy 2•RM 13 -2.98 PB 1H SHRP PB8172-GY 1.50 T Member Discount -0.15 PLASTIC RULER 20CM 0.80 T - Member Discount -0.08 PB SHT/P 11H A4 50'S 16.90 T Member Discount -1.89 Total RM Incl. of GST 30.48 Rounding Ad.j 0.02 Total RM 30.50 Cash -50.50 CHANGE 20.00 Item Count 7 GST Summary Amount (RM) Tax (RM) T @ 6% 28.75 1.73 7. @ 0% 0.00 0.00 Total Savings -4.90 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. www.popular.com.my Buy Chinese books online www.popularonline. com. my"
+    },
+    "full_text_length": 915
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": "POPULAR BOOK",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05/03/18",
+        "ocr_value": "05/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "30.50",
+        "ocr_value": "30.50",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "30.48",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": "113825-W) (GST Reg No. 001492992000) No 8, Jalan 7/ll8B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia EMPIRE SHOPPING GALLERY Tel : 03-56319320 05/03/18 13:56 Slip No.: 1020313836 Hanum Trans: 261486 Member Card No: 1001016668849 Card Expiry: 31/05/18 Description Amount No Plastic Bag Campai 0.20 T Spring Issue 20% Reba PB 2D R/FILE A4 40MM 2pc @ 7.99 15.98 T Stat-Buy 2•RM 13 -2.98 PB 1H SHRP PB8172-GY 1.50 T Member Discount -0.15 PLASTIC RULER 20CM 0.80 T - Member Discount -0.08 PB SHT/P 11H A4 50'S 16.90 T Member Discount -1.89 Total RM Incl. of GST 30.48 Rounding Ad.j 0.02 Total RM 30.50 Cash -50.50 CHANGE 20.00 Item Count 7 GST Summary Amount (RM) Tax (RM) T @ 6% 28.75 1.73 7. @ 0% 0.00 0.00 Total Savings -4.90 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. www.popular.com.my Buy Chinese books online www.popularonline. com. my",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": []
+}

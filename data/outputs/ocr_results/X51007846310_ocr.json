@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846310.jpg",
+  "image_name": "X51007846310.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 94,
+    "extracted_fields": {
+      "date": "11/06/2018",
+      "total": null,
+      "tax": null,
+      "company": "7x",
+      "address": "7x 4 C. * U MOONLIGHT CAKE HOUSE SDN BHD 862725-U (GST Reg No: 001559298048) \"... , 4 No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya 81750 Johor Bahru"
+    },
+    "full_text_length": 866
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MOONLIGHT CAKE HOUSE SDN BHD",
+        "ocr_value": "7x",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11/06/2018",
+        "ocr_value": "11/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM28.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.1, JALAN PERMAS 10/5, BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU, JOHOR.",
+        "ocr_value": "7x 4 C. * U MOONLIGHT CAKE HOUSE SDN BHD 862725-U (GST Reg No: 001559298048) \"... , 4 No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya 81750 Johor Bahru",
+        "gt_similarity": 94,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 38.8
+    }
+  },
+  "errors": []
+}

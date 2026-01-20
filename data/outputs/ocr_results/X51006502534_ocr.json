@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006502534.jpg",
+  "image_name": "X51006502534.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 36,
+    "extracted_fields": {
+      "date": "10/04/2018",
+      "total": null,
+      "tax": null,
+      "company": "Welcome to the Family",
+      "address": "000468594688 #0004 Gateway@KLIA 2 (L3-1 Tel No: TAX INVOICE 10/04/2018 18:31 #000420693 POS: 02 CSH: 00004108 Staff: ECAH Desc Amt (RM) F/Friend S/F Original 2 5.80SP SUB TOTAL (Inc GST) TOTAL 5.c CASH 6.00 CHANGE U.20 # ITEMS SOLD 1 Tax Code Amt(RM) Tax(RM) SR (6%) 5.47 0.33 THANK YOU & PLEASE COME AGAIN *** BE A PART OF OUR FAMILY TODAY! FACEBOOK : FamilyMartMY www.famnilymart.com.my"
+    },
+    "full_text_length": 540
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MAXINCOME RESOURCES SDN BHD",
+        "ocr_value": "Welcome to the Family",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10/04/2018",
+        "ocr_value": "10/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "5.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 16A, JALAN ASTAKA U8/83, BUKIT JELUTONG, 40150 SHAH ALAM, SELANGOR, D.E.",
+        "ocr_value": "000468594688 #0004 Gateway@KLIA 2 (L3-1 Tel No: TAX INVOICE 10/04/2018 18:31 #000420693 POS: 02 CSH: 00004108 Staff: ECAH Desc Amt (RM) F/Friend S/F Original 2 5.80SP SUB TOTAL (Inc GST) TOTAL 5.c CASH 6.00 CHANGE U.20 # ITEMS SOLD 1 Tax Code Amt(RM) Tax(RM) SR (6%) 5.47 0.33 THANK YOU & PLEASE COME AGAIN *** BE A PART OF OUR FAMILY TODAY! FACEBOOK : FamilyMartMY www.famnilymart.com.my",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 34.8
+    }
+  },
+  "errors": []
+}

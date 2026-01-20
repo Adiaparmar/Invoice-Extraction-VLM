@@ -1,0 +1,261 @@
+{
+  "image_path": "data/test/img/X51005337867.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "OLDTOWN WHITE COFFEE",
+      "date": "22/03/2018",
+      "address": "Old Town Kopitiam Sdn Bhd (716269-X) Sri Rampai Tel: 03-4148 1876",
+      "total": 30.25,
+      "tax": 0.0,
+      "category": "meals",
+      "items": [
+        {
+          "name": "ST30",
+          "quantity": 1,
+          "unit_price": 13.87,
+          "total": 13.87
+        },
+        {
+          "name": "BR10 Stm Ginger R",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "TF2 (H) Teh Tarik",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "HS4",
+          "quantity": 1,
+          "unit_price": 12.07,
+          "total": 12.07
+        },
+        {
+          "name": "SN5 Curry Mee",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "TF7 (C) Lemon T",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"OLDTOWN WHITE COFFEE\", \"date\": \"22/03/2018\", \"address\": \"Old Town Kopitiam Sdn Bhd (716269-X) Sri Rampai Tel: 03-4148 1876\", \"total\": 30.25, \"tax\": 0.00, \"category\": \"meals\", \"items\": [ { \"name\": \"ST30\", \"quantity\": 1, \"unit_price\": 13.87, \"total\": 13.87 }, { \"name\": \"BR10 Stm Ginger R\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"TF2 (H) Teh Tarik\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"HS4\", \"quantity\": 1, \"unit_price\": 12.07, \"total\": 12.07 }, { \"name\": \"SN5 Curry Mee\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"TF7 (C) Lemon T\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ST30",
+        "quantity": 1.0,
+        "unit_price": 13.87,
+        "total": 13.87,
+        "valid": true,
+        "calculated_total": 13.87
+      },
+      {
+        "name": "BR10 Stm Ginger R",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "TF2 (H) Teh Tarik",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "HS4",
+        "quantity": 1.0,
+        "unit_price": 12.07,
+        "total": 12.07,
+        "valid": true,
+        "calculated_total": 12.07
+      },
+      {
+        "name": "SN5 Curry Mee",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "TF7 (C) Lemon T",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 25.94,
+    "invoice_total": 30.25,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.310000000000002,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "coffee"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "OLDTOWN WHITE COFFEE",
+        "ground_truth": "OLD TOWN KOPITAM SND BHD",
+        "ocr_value": null,
+        "gt_similarity": 55,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/03/2018",
+        "ground_truth": "22 MAR 18",
+        "ocr_value": null,
+        "gt_similarity": 53,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 30.25,
+        "ground_truth": "30.25",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Old Town Kopitiam Sdn Bhd (716269-X) Sri Rampai Tel: 03-4148 1876",
+        "ground_truth": "SRI RAMPAI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 61.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "OLDTOWN WHITE COFFEE",
+    "date": "22/03/2018",
+    "address": "Old Town Kopitiam Sdn Bhd (716269-X) Sri Rampai Tel: 03-4148 1876",
+    "total": 30.25,
+    "tax": 0.0,
+    "category": "meals",
+    "items": [
+      {
+        "name": "ST30",
+        "quantity": 1.0,
+        "unit_price": 13.87,
+        "total": 13.87,
+        "valid": true,
+        "calculated_total": 13.87
+      },
+      {
+        "name": "BR10 Stm Ginger R",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "TF2 (H) Teh Tarik",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "HS4",
+        "quantity": 1.0,
+        "unit_price": 12.07,
+        "total": 12.07,
+        "valid": true,
+        "calculated_total": 12.07
+      },
+      {
+        "name": "SN5 Curry Mee",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "TF7 (C) Lemon T",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 25.94
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51006647933.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "RESTORAN HOETIM",
+      "date": "28/05/2018",
+      "address": "1-G, JALAN OS 1/3, ONE SELAYANG, OFF JALAN RAWANG 68100 B. CAVES",
+      "total": 83.0,
+      "tax": 4.7,
+      "category": "meals",
+      "items": [
+        {
+          "name": "SQUID S",
+          "quantity": 1,
+          "unit_price": 25.0,
+          "total": 25.0
+        },
+        {
+          "name": "NOODLES S",
+          "quantity": 1,
+          "unit_price": 8.0,
+          "total": 8.0
+        },
+        {
+          "name": "VEGETABLE S",
+          "quantity": 1,
+          "unit_price": 12.0,
+          "total": 12.0
+        },
+        {
+          "name": "MEAT S",
+          "quantity": 1,
+          "unit_price": 22.0,
+          "total": 22.0
+        },
+        {
+          "name": "RICE S",
+          "quantity": 1,
+          "unit_price": 4.5,
+          "total": 4.5
+        },
+        {
+          "name": "OTHERS S",
+          "quantity": 1,
+          "unit_price": 6.8,
+          "total": 6.8
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"RESTORAN HOETIM\",\n  \"date\": \"28/05/2018\",\n  \"address\": \"1-G, JALAN OS 1/3, ONE SELAYANG, OFF JALAN RAWANG 68100 B. CAVES\",\n  \"total\": 83.00,\n  \"tax\": 4.70,\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"SQUID S\", \"quantity\": 1, \"unit_price\": 25.00, \"total\": 25.00},\n    {\"name\": \"NOODLES S\", \"quantity\": 1, \"unit_price\": 8.00, \"total\": 8.00},\n    {\"name\": \"VEGETABLE S\", \"quantity\": 1, \"unit_price\": 12.00, \"total\": 12.00},\n    {\"name\": \"MEAT S\", \"quantity\": 1, \"unit_price\": 22.00, \"total\": 22.00},\n    {\"name\": \"RICE S\", \"quantity\": 1, \"unit_price\": 4.50, \"total\": 4.50},\n    {\"name\": \"OTHERS S\", \"quantity\": 1, \"unit_price\": 6.80, \"total\": 6.80}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SQUID S",
+        "quantity": 1.0,
+        "unit_price": 25.0,
+        "total": 25.0,
+        "valid": true,
+        "calculated_total": 25.0
+      },
+      {
+        "name": "NOODLES S",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "VEGETABLE S",
+        "quantity": 1.0,
+        "unit_price": 12.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "MEAT S",
+        "quantity": 1.0,
+        "unit_price": 22.0,
+        "total": 22.0,
+        "valid": true,
+        "calculated_total": 22.0
+      },
+      {
+        "name": "RICE S",
+        "quantity": 1.0,
+        "unit_price": 4.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "OTHERS S",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      }
+    ],
+    "calculated_total": 78.3,
+    "invoice_total": 83.0,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.700000000000003,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTORAN HOETIM",
+        "ground_truth": "RESTORAN HOETIM",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/05/2018",
+        "ground_truth": "28/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 83.0,
+        "ground_truth": "RM83.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 4.7,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "1-G, JALAN OS 1/3, ONE SELAYANG, OFF JALAN RAWANG 68100 B. CAVES",
+        "ground_truth": "1-G,JALAN OS 1/3,ONE SELAYANG OFF JALAN RAWANG 68100 B.CAVES",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTORAN HOETIM",
+    "date": "28/05/2018",
+    "address": "1-G, JALAN OS 1/3, ONE SELAYANG, OFF JALAN RAWANG 68100 B. CAVES",
+    "total": 83.0,
+    "tax": 4.7,
+    "category": "meals",
+    "items": [
+      {
+        "name": "SQUID S",
+        "quantity": 1.0,
+        "unit_price": 25.0,
+        "total": 25.0,
+        "valid": true,
+        "calculated_total": 25.0
+      },
+      {
+        "name": "NOODLES S",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "VEGETABLE S",
+        "quantity": 1.0,
+        "unit_price": 12.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "MEAT S",
+        "quantity": 1.0,
+        "unit_price": 22.0,
+        "total": 22.0,
+        "valid": true,
+        "calculated_total": 22.0
+      },
+      {
+        "name": "RICE S",
+        "quantity": 1.0,
+        "unit_price": 4.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "OTHERS S",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 78.3
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619766.jpg",
+  "image_name": "X51006619766.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 77,
+    "extracted_fields": {
+      "date": "22/3-42",
+      "total": "3.35",
+      "tax": null,
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "address": "000306020352) (MUTIARA KOMPLEKS) -TAX INVOICE- PLACEMAT 30*45CM *S MB41/2 - 12/144 9067425 4 X 3.50 14.00 COLANDER 12610#*VS *S IA0O - 6/96 6934091490607 2 X 5.90 11.80 PLACEMAT 145# *S IF31 - 20/300 9062301 3 X 1.90 5.70 MOUSE PAD T1*VS *S RH21 - 12/480 9084980 1 X 3.30 3.30 ANTI SLIP MAT 820# 30*50CM*VS *S MH22/3 - 6/120 9067301 3 X 2.70 8.10 ANTI SLIP MAT 820N 45*100CM *s MF22/3-42 - 6/72 9067303 1 X 7.50 7.50 SHOWER CAP SET*VS *S PB42 - 24/360 9053374 1 X 6.50 6.50 PLACEMAT 30*45CM *VS *s MC21 - 12/300 9067423 1 X 2.30 2.30 Item(s) : 8 Qty(s) : 16 TOTAL INCL. GST@6% RM 59.20 CASH RM 60.20 CHANGE RM 1.00 GST @6% included in total RM 3.35 10-01-16 14:01 SH01 ZJ19 T1 R000193288 OPERATOR MTRC - KARKI HARI BAHADUR EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 943
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10-01-16",
+        "ocr_value": "22/3-42",
+        "gt_similarity": 27,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 59.20",
+        "ocr_value": "3.35",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (MUTIARA KOMPLEKS) -TAX INVOICE- PLACEMAT 30*45CM *S MB41/2 - 12/144 9067425 4 X 3.50 14.00 COLANDER 12610#*VS *S IA0O - 6/96 6934091490607 2 X 5.90 11.80 PLACEMAT 145# *S IF31 - 20/300 9062301 3 X 1.90 5.70 MOUSE PAD T1*VS *S RH21 - 12/480 9084980 1 X 3.30 3.30 ANTI SLIP MAT 820# 30*50CM*VS *S MH22/3 - 6/120 9067301 3 X 2.70 8.10 ANTI SLIP MAT 820N 45*100CM *s MF22/3-42 - 6/72 9067303 1 X 7.50 7.50 SHOWER CAP SET*VS *S PB42 - 24/360 9053374 1 X 6.50 6.50 PLACEMAT 30*45CM *VS *s MC21 - 12/300 9067423 1 X 2.30 2.30 Item(s) : 8 Qty(s) : 16 TOTAL INCL. GST@6% RM 59.20 CASH RM 60.20 CHANGE RM 1.00 GST @6% included in total RM 3.35 10-01-16 14:01 SH01 ZJ19 T1 R000193288 OPERATOR MTRC - KARKI HARI BAHADUR EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 39.0
+    }
+  },
+  "errors": []
+}

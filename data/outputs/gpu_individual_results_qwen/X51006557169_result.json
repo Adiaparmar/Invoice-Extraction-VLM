@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006557169.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "01/09/2017",
+      "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+      "total": "5.00",
+      "tax": "0.35",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 2,
+          "unit_price": 2.13,
+          "total": 4.26
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 5,
+          "unit_price": 2.78,
+          "total": -8.34
+        },
+        {
+          "name": "O.C JUMBO",
+          "quantity": 1,
+          "unit_price": 2.97,
+          "total": 2.97
+        },
+        {
+          "name": "CR-CHOCLT",
+          "quantity": 8,
+          "unit_price": 0.72,
+          "total": 5.76
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"01/09/2017\",\n  \"address\": \"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.\",\n  \"total\": \"5.00\",\n  \"tax\": \"0.35\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"O.C. WHITE\",\n      \"quantity\": 2,\n      \"unit_price\": 2.13,\n      \"total\": 4.26\n    },\n    {\n      \"name\": \"WHOLEMEAL\",\n      \"quantity\": 5,\n      \"unit_price\": 2.78,\n      \"total\": -8.34\n    },\n    {\n      \"name\": \"O.C JUMBO\",\n      \"quantity\": 1,\n      \"unit_price\": 2.97,\n      \"total\": 2.97\n    },\n    {\n      \"name\": \"CR-CHOCLT\",\n      \"quantity\": 8,\n      \"unit_price\": 0.72,\n      \"total\": 5.76\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.0,
+        "unit_price": 2.13,
+        "total": 4.26,
+        "valid": true,
+        "calculated_total": 4.26
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 5.0,
+        "unit_price": 2.78,
+        "total": -8.34,
+        "valid": false,
+        "calculated_total": 13.9
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 1.0,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": true,
+        "calculated_total": 2.97
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 8.0,
+        "unit_price": 0.72,
+        "total": 5.76,
+        "valid": true,
+        "calculated_total": 5.76
+      }
+    ],
+    "calculated_total": 4.65,
+    "invoice_total": 5.0,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.34999999999999964,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/09/2017",
+        "ground_truth": "01/09/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "5.00",
+        "ground_truth": "5.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.35",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "01/09/2017",
+    "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+    "total": "5.00",
+    "tax": "0.35",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.0,
+        "unit_price": 2.13,
+        "total": 4.26,
+        "valid": true,
+        "calculated_total": 4.26
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 5.0,
+        "unit_price": 2.78,
+        "total": -8.34,
+        "valid": false,
+        "calculated_total": 13.9
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 1.0,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": true,
+        "calculated_total": 2.97
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 8.0,
+        "unit_price": 0.72,
+        "total": 5.76,
+        "valid": true,
+        "calculated_total": 5.76
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 4.65
+  }
+}

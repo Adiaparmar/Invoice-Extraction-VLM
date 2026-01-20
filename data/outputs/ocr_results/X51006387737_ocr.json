@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006387737.jpg",
+  "image_name": "X51006387737.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 44,
+    "extracted_fields": {
+      "date": null,
+      "total": "165.00",
+      "tax": "165.00",
+      "company": "BEMED (SP) SON. BHD.",
+      "address": "03-7845 8155 GST R0g : 001734164480 CASH RECEIPT CB# : 67978725142 01/Apr/2017 01:25:02 Cashler : nurul () Oty Code&Desc Price Total ALPHA LIPID LIFE LINE SR 1 184310 165.00 165.00 1 Type: 1 SubTotal: 165.00 Rounding Adj : 0.00 Total Inclusive GST: 165.00 MASTER 165.00 ST Summary: Amount Tax (MYR) (MYR) SR 155.66 9.34 ONG GUAT CHYE Ot Points : 525 Thank you. Please come again. 165-00"
+    },
+    "full_text_length": 481
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BEMED (SP) SDN. BHD.",
+        "ocr_value": "BEMED (SP) SON. BHD.",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01/APR/2017",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "165.00",
+        "ocr_value": "165.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "165.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.",
+        "ocr_value": "03-7845 8155 GST R0g : 001734164480 CASH RECEIPT CB# : 67978725142 01/Apr/2017 01:25:02 Cashler : nurul () Oty Code&Desc Price Total ALPHA LIPID LIFE LINE SR 1 184310 165.00 165.00 1 Type: 1 SubTotal: 165.00 Rounding Adj : 0.00 Total Inclusive GST: 165.00 MASTER 165.00 ST Summary: Amount Tax (MYR) (MYR) SR 155.66 9.34 ONG GUAT CHYE Ot Points : 525 Thank you. Please come again. 165-00",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 46.4
+    }
+  },
+  "errors": []
+}

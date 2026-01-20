@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51006329183.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SEMBOYAN TEGAS SDN BHD",
+      "date": "06/03/2018",
+      "address": "Taman Subang Jaya, Kg. Baru Subang, 40150 Shah Alam, Selangor Darul Ehsan",
+      "total": 27.0,
+      "tax": 0.78,
+      "category": "retail",
+      "items": [
+        {
+          "name": "taucu kisar",
+          "quantity": 2,
+          "unit_price": 13.0,
+          "total": 26.0
+        },
+        {
+          "name": "Teh wangi ros 180g",
+          "quantity": 2,
+          "unit_price": 4.2,
+          "total": 8.4
+        },
+        {
+          "name": "ASAM JAWA 1KG",
+          "quantity": 1,
+          "unit_price": 4.8,
+          "total": 4.8
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"SEMBOYAN TEGAS SDN BHD\", \"date\": \"06/03/2018\", \"address\": \"Taman Subang Jaya, Kg. Baru Subang, 40150 Shah Alam, Selangor Darul Ehsan\", \"total\": 27.00, \"tax\": 0.78, \"category\": \"retail\", \"items\": [ { \"name\": \"taucu kisar\", \"quantity\": 2, \"unit_price\": 13.00, \"total\": 26.00 }, { \"name\": \"Teh wangi ros 180g\", \"quantity\": 2, \"unit_price\": 4.20, \"total\": 8.40 }, { \"name\": \"ASAM JAWA 1KG\", \"quantity\": 1, \"unit_price\": 4.80, \"total\": 4.80 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "taucu kisar",
+        "quantity": 2.0,
+        "unit_price": 13.0,
+        "total": 26.0,
+        "valid": true,
+        "calculated_total": 26.0
+      },
+      {
+        "name": "Teh wangi ros 180g",
+        "quantity": 2.0,
+        "unit_price": 4.2,
+        "total": 8.4,
+        "valid": true,
+        "calculated_total": 8.4
+      },
+      {
+        "name": "ASAM JAWA 1KG",
+        "quantity": 1.0,
+        "unit_price": 4.8,
+        "total": 4.8,
+        "valid": true,
+        "calculated_total": 4.8
+      }
+    ],
+    "calculated_total": 39.2,
+    "invoice_total": 27.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 12.199999999999996,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SEMBOYAN TEGAS SDN BHD",
+        "ground_truth": "SEMBOYAN TEGAS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/03/2018",
+        "ground_truth": "06-03-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 27.0,
+        "ground_truth": "27.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.78,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Taman Subang Jaya, Kg. Baru Subang, 40150 Shah Alam, Selangor Darul Ehsan",
+        "ground_truth": "NO.5 & 7 , JALAN TSJ 2. TAMAN SUBANG JASA KG. BARU SUBANG. 40150 SHAH ALAM SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SEMBOYAN TEGAS SDN BHD",
+    "date": "06/03/2018",
+    "address": "Taman Subang Jaya, Kg. Baru Subang, 40150 Shah Alam, Selangor Darul Ehsan",
+    "total": 27.0,
+    "tax": 0.78,
+    "category": "retail",
+    "items": [
+      {
+        "name": "taucu kisar",
+        "quantity": 2.0,
+        "unit_price": 13.0,
+        "total": 26.0,
+        "valid": true,
+        "calculated_total": 26.0
+      },
+      {
+        "name": "Teh wangi ros 180g",
+        "quantity": 2.0,
+        "unit_price": 4.2,
+        "total": 8.4,
+        "valid": true,
+        "calculated_total": 8.4
+      },
+      {
+        "name": "ASAM JAWA 1KG",
+        "quantity": 1.0,
+        "unit_price": 4.8,
+        "total": 4.8,
+        "valid": true,
+        "calculated_total": 4.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 39.2
+  }
+}

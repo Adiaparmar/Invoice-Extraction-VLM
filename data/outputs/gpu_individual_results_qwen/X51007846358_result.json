@@ -1,0 +1,239 @@
+{
+  "image_path": "data/test/img/X51007846358.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "OLD TOWN WHITE COFFEE",
+      "date": "03/06/2018",
+      "address": "LOT NO R134,GIANT HYPERMARKET PLENTONG\nNO3, JALAN MASAI LAMA\n81750 MASAI. JOHOR BAHRU",
+      "total": "28.00",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "SN2 Soup Pan Mee",
+          "quantity": 1,
+          "unit_price": 10.9,
+          "total": 10.9
+        },
+        {
+          "name": "ST8",
+          "quantity": 1,
+          "unit_price": 12.97,
+          "total": 12.97
+        },
+        {
+          "name": "SN8 Sp Nod Special",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "WC1 (C) WC",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "VA9 French Fries Bkt",
+          "quantity": 1,
+          "unit_price": 4.15,
+          "total": 4.15
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"OLD TOWN WHITE COFFEE\",\n  \"date\": \"03/06/2018\",\n  \"address\": \"LOT NO R134,GIANT HYPERMARKET PLENTONG\\nNO3, JALAN MASAI LAMA\\n81750 MASAI. JOHOR BAHRU\",\n  \"total\": \"28.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"SN2 Soup Pan Mee\", \"quantity\": 1, \"unit_price\": 10.90, \"total\": 10.90},\n    {\"name\": \"ST8\", \"quantity\": 1, \"unit_price\": 12.97, \"total\": 12.97},\n    {\"name\": \"SN8 Sp Nod Special\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00},\n    {\"name\": \"WC1 (C) WC\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00},\n    {\"name\": \"VA9 French Fries Bkt\", \"quantity\": 1, \"unit_price\": 4.15, \"total\": 4.15}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SN2 Soup Pan Mee",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "ST8",
+        "quantity": 1.0,
+        "unit_price": 12.97,
+        "total": 12.97,
+        "valid": true,
+        "calculated_total": 12.97
+      },
+      {
+        "name": "SN8 Sp Nod Special",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "WC1 (C) WC",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "VA9 French Fries Bkt",
+        "quantity": 1.0,
+        "unit_price": 4.15,
+        "total": 4.15,
+        "valid": true,
+        "calculated_total": 4.15
+      }
+    ],
+    "calculated_total": 28.02,
+    "invoice_total": 28.0,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.020000000000003126,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "coffee"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "OLD TOWN WHITE COFFEE",
+        "ground_truth": "EXQUISITE GARDEN SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 27,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/06/2018",
+        "ground_truth": "03 JUN 18",
+        "ocr_value": null,
+        "gt_similarity": 53,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "28.00",
+        "ground_truth": "28.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT NO R134,GIANT HYPERMARKET PLENTONG\nNO3, JALAN MASAI LAMA\n81750 MASAI. JOHOR BAHRU",
+        "ground_truth": "LOT NO R134,GIANT HYPERMARKET PLENTONG NO3, JALAN MASAI LAMA 81750 MASAI. JAHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 55.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "OLD TOWN WHITE COFFEE",
+    "date": "03/06/2018",
+    "address": "LOT NO R134,GIANT HYPERMARKET PLENTONG\nNO3, JALAN MASAI LAMA\n81750 MASAI. JOHOR BAHRU",
+    "total": "28.00",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "SN2 Soup Pan Mee",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "ST8",
+        "quantity": 1.0,
+        "unit_price": 12.97,
+        "total": 12.97,
+        "valid": true,
+        "calculated_total": 12.97
+      },
+      {
+        "name": "SN8 Sp Nod Special",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "WC1 (C) WC",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "VA9 French Fries Bkt",
+        "quantity": 1.0,
+        "unit_price": 4.15,
+        "total": 4.15,
+        "valid": true,
+        "calculated_total": 4.15
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 28.02
+  }
+}

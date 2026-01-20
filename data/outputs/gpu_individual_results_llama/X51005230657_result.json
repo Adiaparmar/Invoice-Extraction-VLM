@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005230657.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Cross Channel Network Sdn. Bhd.",
+      "date": "31/12/2017",
+      "address": "47, Jalan Meranti 1, Sek. 3, Bandar Utama Batang Kali, 44300 Batang Kali, Selangor.",
+      "total": "7.50",
+      "tax": "0.45",
+      "category": "Supplies",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n* **Company:** Cross Channel Network Sdn. Bhd.\n* **Date:** 31/12/2017\n* **Address:** 47, Jalan Meranti 1, Sek. 3, Bandar Utama Batang Kali, 44300 Batang Kali, Selangor.\n* **Total:** 7.50\n* **Tax:** 0.45\n* **Category:** Supplies\n* **Items:**\n\t+ **20MM HERO PVC CONDUIT PIPE**\n\t\t- **Quantity:** 1\n\t\t- **Unit Price:** 1.80\n\t\t- **Total:** 1.80\n\t+ **15A PVC CONNECTOR**\n\t\t- **Quantity:** 1\n\t\t- **Unit Price:** 1.91\n\t\t- **Total:** 1.91\n\t+ **R & B-C/CLIP 8MM X 100PCS**\n\t\t- **Quantity:** 1\n\t\t- **Unit Price:** 3.71\n\t\t- **Total:** 3.71\n\t+ **CABLE CLIPS @ 35000**\n\t\t- **Quantity:** 1\n\t\t- **Unit Price:** 0.53\n\t\t- **Total:** 0.53\n\t+ **3\" X 3\" 2862 A1 PVC NUT BOX**\n\t\t- **Quantity:** 1\n\t\t- **Unit Price:** 0.50\n\t\t- **Total:** 0.50",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 7.5,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Cross Channel Network Sdn. Bhd.",
+        "ground_truth": "CROSS CHANNEL NETWORK SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "31/12/2017",
+        "ground_truth": "31/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "7.50",
+        "ground_truth": "7.95",
+        "ocr_value": null,
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.45",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "47, Jalan Meranti 1, Sek. 3, Bandar Utama Batang Kali, 44300 Batang Kali, Selangor.",
+        "ground_truth": "47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 75.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Cross Channel Network Sdn. Bhd.",
+    "date": "31/12/2017",
+    "address": "47, Jalan Meranti 1, Sek. 3, Bandar Utama Batang Kali, 44300 Batang Kali, Selangor.",
+    "total": "7.50",
+    "tax": "0.45",
+    "category": "supplies",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

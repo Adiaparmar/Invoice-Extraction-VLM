@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005442382.jpg",
+  "image_name": "X51005442382.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 38,
+    "extracted_fields": {
+      "date": null,
+      "total": "6.60",
+      "tax": null,
+      "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+      "address": "18032002170471 Item aty Total SR 100100000061-5 Vege $6.60 1 $6.60 Total Amount: $6.60 GST @6%: $0.37 Nett Total: $6.60 Payment Mode Amount CASH $6.60 Change $0.00 QST Summary Amount($) Tax($) SR = GST @6% 6.73 0 37 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA (Price Inclusive Of GST) Thank You & Come Again! Like and Foliow Us on Facebook! Facebook.com/BarWangRice 4 . --"
+    },
+    "full_text_length": 533
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "ocr_value": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "20 MAR 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "$6.60",
+        "ocr_value": "6.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+        "ocr_value": "18032002170471 Item aty Total SR 100100000061-5 Vege $6.60 1 $6.60 Total Amount: $6.60 GST @6%: $0.37 Nett Total: $6.60 Payment Mode Amount CASH $6.60 Change $0.00 QST Summary Amount($) Tax($) SR = GST @6% 6.73 0 37 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA (Price Inclusive Of GST) Thank You & Come Again! Like and Foliow Us on Facebook! Facebook.com/BarWangRice 4 . --",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 46.8
+    }
+  },
+  "errors": []
+}

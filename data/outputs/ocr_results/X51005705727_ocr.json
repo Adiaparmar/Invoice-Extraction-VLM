@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005705727.jpg",
+  "image_name": "X51005705727.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 66,
+    "extracted_fields": {
+      "date": "28/12/2017",
+      "total": "40.00",
+      "tax": "2.16",
+      "company": "KEDAI BUKU NEW ACHEIVERS",
+      "address": "603-51910643 FAX : 603-51910643 GST NO : 001729572864 FULL TAX INVOICE Bill To : Receipt #: CS00310146 Salesperson: 0 Date: 28/12/2017 Cashier: USER Time: 10:50:00 (GST) (GST) Item Qty RSP RSP Amount 9555078912508 1 40.00 42.16 42.40 O SR: CRE ASTAR LAMINATING FILM A4 100STS 0 TOT QTY: 4 42.16 B 4505 (Excluded GST) Sub Total : 40.00 Discount : 4.00 Total GST : 2.16 Rounding : -0.01 Total : 38.15 CASH : 50.00 Change : 11.85 T 6 6 GST SUMMARY Tax Code % Amount GST SR 6 36.00 2.16 Total : 36.00 2.16 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 689
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI BUKU NEW ACHEIVERS",
+        "ocr_value": "KEDAI BUKU NEW ACHEIVERS",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "28/12/2017",
+        "ocr_value": "28/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "38.15",
+        "ocr_value": "40.00",
+        "gt_similarity": 20,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "2.16",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+        "ocr_value": "603-51910643 FAX : 603-51910643 GST NO : 001729572864 FULL TAX INVOICE Bill To : Receipt #: CS00310146 Salesperson: 0 Date: 28/12/2017 Cashier: USER Time: 10:50:00 (GST) (GST) Item Qty RSP RSP Amount 9555078912508 1 40.00 42.16 42.40 O SR: CRE ASTAR LAMINATING FILM A4 100STS 0 TOT QTY: 4 42.16 B 4505 (Excluded GST) Sub Total : 40.00 Discount : 4.00 Total GST : 2.16 Rounding : -0.01 Total : 38.15 CASH : 50.00 Change : 11.85 T 6 6 GST SUMMARY Tax Code % Amount GST SR 6 36.00 2.16 Total : 36.00 2.16 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 51.4
+    }
+  },
+  "errors": []
+}

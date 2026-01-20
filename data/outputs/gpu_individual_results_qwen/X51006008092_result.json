@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006008092.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "POPULAR BOOK CO. (M) SDN BHD",
+      "date": "06/03/18",
+      "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+      "total": "30.70",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "No Plastic Bag Campai",
+          "quantity": 1,
+          "unit_price": 0.2,
+          "total": 0.2
+        },
+        {
+          "name": "70g P.Copy 450'S Stat-Great Saving",
+          "quantity": 1,
+          "unit_price": 13.69,
+          "total": 13.69
+        },
+        {
+          "name": "PB O/TAPE 48X40X45BX3 2pc @ 7.99 Stat-Buy 2@RM 12",
+          "quantity": 2,
+          "unit_price": 7.99,
+          "total": 15.98
+        },
+        {
+          "name": "PB S/Tape 18x40 4IN1",
+          "quantity": 1,
+          "unit_price": 5.99,
+          "total": 5.99
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"POPULAR BOOK CO. (M) SDN BHD\",\n  \"date\": \"06/03/18\",\n  \"address\": \"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA\",\n  \"total\": \"30.70\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"No Plastic Bag Campai\", \"quantity\": 1, \"unit_price\": 0.20, \"total\": 0.20},\n    {\"name\": \"70g P.Copy 450'S Stat-Great Saving\", \"quantity\": 1, \"unit_price\": 13.69, \"total\": 13.69},\n    {\"name\": \"PB O/TAPE 48X40X45BX3 2pc @ 7.99 Stat-Buy 2@RM 12\", \"quantity\": 2, \"unit_price\": 7.99, \"total\": 15.98},\n    {\"name\": \"PB S/Tape 18x40 4IN1\", \"quantity\": 1, \"unit_price\": 5.99, \"total\": 5.99}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "No Plastic Bag Campai",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "70g P.Copy 450'S Stat-Great Saving",
+        "quantity": 1.0,
+        "unit_price": 13.69,
+        "total": 13.69,
+        "valid": true,
+        "calculated_total": 13.69
+      },
+      {
+        "name": "PB O/TAPE 48X40X45BX3 2pc @ 7.99 Stat-Buy 2@RM 12",
+        "quantity": 2.0,
+        "unit_price": 7.99,
+        "total": 15.98,
+        "valid": true,
+        "calculated_total": 15.98
+      },
+      {
+        "name": "PB S/Tape 18x40 4IN1",
+        "quantity": 1.0,
+        "unit_price": 5.99,
+        "total": 5.99,
+        "valid": true,
+        "calculated_total": 5.99
+      }
+    ],
+    "calculated_total": 35.86,
+    "invoice_total": 30.7,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 5.16,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "POPULAR BOOK CO. (M) SDN BHD",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/03/18",
+        "ground_truth": "06/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "30.70",
+        "ground_truth": "30.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "POPULAR BOOK CO. (M) SDN BHD",
+    "date": "06/03/18",
+    "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+    "total": "30.70",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "No Plastic Bag Campai",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "70g P.Copy 450'S Stat-Great Saving",
+        "quantity": 1.0,
+        "unit_price": 13.69,
+        "total": 13.69,
+        "valid": true,
+        "calculated_total": 13.69
+      },
+      {
+        "name": "PB O/TAPE 48X40X45BX3 2pc @ 7.99 Stat-Buy 2@RM 12",
+        "quantity": 2.0,
+        "unit_price": 7.99,
+        "total": 15.98,
+        "valid": true,
+        "calculated_total": 15.98
+      },
+      {
+        "name": "PB S/Tape 18x40 4IN1",
+        "quantity": 1.0,
+        "unit_price": 5.99,
+        "total": 5.99,
+        "valid": true,
+        "calculated_total": 5.99
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 35.86
+  }
+}

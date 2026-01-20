@@ -1,4 +1,6 @@
-EXTRACTION_PROMPT = """Extract the following information from this invoice image and return as JSON:
+EXTRACTION_PROMPT = """Extract the following information from this invoice image.
+
+CRITICAL: You MUST respond with ONLY a valid JSON object. Do not include any explanatory text, markdown formatting, or additional commentary. Just the JSON.
 
 Required fields:
 - company: vendor/business name
@@ -35,9 +37,9 @@ Important:
 - If quantity is not shown, use 1
 - If unit_price is not shown, use the total
 - Choose the most appropriate category based on context
-- Return ONLY valid JSON, no additional text
+- Return ONLY valid JSON, no additional text, no markdown, no explanations
 
-Example output:
+Example output format (respond with ONLY this structure):
 {
   "company": "STARBUCKS STORE #10208",
   "date": "30/03/2018",

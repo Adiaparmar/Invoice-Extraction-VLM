@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51006619346.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Mr. D.I.Y. (M) SDN BHD",
+      "date": "18/04/2016",
+      "address": "LOT 1851-A & 1851-B, JALAN KPR 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+      "total": 96.9,
+      "tax": 5.48,
+      "category": "retail",
+      "items": [
+        {
+          "name": "WALL PENDULUM CLOCK HM5 WPC 14P",
+          "quantity": 1,
+          "unit_price": 64.0,
+          "total": 64.0
+        },
+        {
+          "name": "TOILET PAPER HOLDER RMJ-2503#",
+          "quantity": 2,
+          "unit_price": 32.0,
+          "total": 64.0
+        },
+        {
+          "name": "BAG JR-SCXL 45*37*14CM",
+          "quantity": 1,
+          "unit_price": 17.5,
+          "total": 17.5
+        },
+        {
+          "name": "UK41/3 - 6/120",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        },
+        {
+          "name": "MAGIC SEALER 6PC",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        },
+        {
+          "name": "VA22 - 12/144",
+          "quantity": 1,
+          "unit_price": 7.9,
+          "total": 7.9
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"Mr. D.I.Y. (M) SDN BHD\",\n  \"date\": \"18/04/2016\",\n  \"address\": \"LOT 1851-A & 1851-B, JALAN KPR 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": 96.90,\n  \"tax\": 5.48,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"WALL PENDULUM CLOCK HM5 WPC 14P\",\n      \"quantity\": 1,\n      \"unit_price\": 64.00,\n      \"total\": 64.00\n    },\n    {\n      \"name\": \"TOILET PAPER HOLDER RMJ-2503#\",\n      \"quantity\": 2,\n      \"unit_price\": 32.00,\n      \"total\": 64.00\n    },\n    {\n      \"name\": \"BAG JR-SCXL 45*37*14CM\",\n      \"quantity\": 1,\n      \"unit_price\": 17.50,\n      \"total\": 17.50\n    },\n    {\n      \"name\": \"UK41/3 - 6/120\",\n      \"quantity\": 1,\n      \"unit_price\": 7.50,\n      \"total\": 7.50\n    },\n    {\n      \"name\": \"MAGIC SEALER 6PC\",\n      \"quantity\": 1,\n      \"unit_price\": 7.50,\n      \"total\": 7.50\n    },\n    {\n      \"name\": \"VA22 - 12/144\",\n      \"quantity\": 1,\n      \"unit_price\": 7.90,\n      \"total\": 7.90\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "WALL PENDULUM CLOCK HM5 WPC 14P",
+        "quantity": 1.0,
+        "unit_price": 64.0,
+        "total": 64.0,
+        "valid": true,
+        "calculated_total": 64.0
+      },
+      {
+        "name": "TOILET PAPER HOLDER RMJ-2503#",
+        "quantity": 2.0,
+        "unit_price": 32.0,
+        "total": 64.0,
+        "valid": true,
+        "calculated_total": 64.0
+      },
+      {
+        "name": "BAG JR-SCXL 45*37*14CM",
+        "quantity": 1.0,
+        "unit_price": 17.5,
+        "total": 17.5,
+        "valid": true,
+        "calculated_total": 17.5
+      },
+      {
+        "name": "UK41/3 - 6/120",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "MAGIC SEALER 6PC",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "VA22 - 12/144",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      }
+    ],
+    "calculated_total": 168.4,
+    "invoice_total": 96.9,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 71.5,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Mr. D.I.Y. (M) SDN BHD",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "18/04/2016",
+        "ground_truth": "18-04-16",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 96.9,
+        "ground_truth": "RM 96.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 5.48,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1851-A & 1851-B, JALAN KPR 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 73.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Mr. D.I.Y. (M) SDN BHD",
+    "date": "18/04/2016",
+    "address": "LOT 1851-A & 1851-B, JALAN KPR 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+    "total": 96.9,
+    "tax": 5.48,
+    "category": "retail",
+    "items": [
+      {
+        "name": "WALL PENDULUM CLOCK HM5 WPC 14P",
+        "quantity": 1.0,
+        "unit_price": 64.0,
+        "total": 64.0,
+        "valid": true,
+        "calculated_total": 64.0
+      },
+      {
+        "name": "TOILET PAPER HOLDER RMJ-2503#",
+        "quantity": 2.0,
+        "unit_price": 32.0,
+        "total": 64.0,
+        "valid": true,
+        "calculated_total": 64.0
+      },
+      {
+        "name": "BAG JR-SCXL 45*37*14CM",
+        "quantity": 1.0,
+        "unit_price": 17.5,
+        "total": 17.5,
+        "valid": true,
+        "calculated_total": 17.5
+      },
+      {
+        "name": "UK41/3 - 6/120",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "MAGIC SEALER 6PC",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "VA22 - 12/144",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 168.4
+  }
+}

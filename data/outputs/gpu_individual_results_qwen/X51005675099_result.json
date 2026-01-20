@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51005675099.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Super Terminal Sdn Bhd",
+      "date": "20/01/2018",
+      "address": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+      "total": "132.50",
+      "tax": "7.50",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "LED 11 SIGNAL",
+          "quantity": 1,
+          "unit_price": 58.3,
+          "total": 58.3
+        },
+        {
+          "name": "KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT)",
+          "quantity": 1,
+          "unit_price": 19.08,
+          "total": 19.08
+        },
+        {
+          "name": "YAMLUBE (SEMI) MOTOR OIL",
+          "quantity": 1,
+          "unit_price": 31.8,
+          "total": 31.8
+        },
+        {
+          "name": "OIL FILTER LC135",
+          "quantity": 1,
+          "unit_price": 13.78,
+          "total": 13.78
+        },
+        {
+          "name": "BULB SIGNAL 12V8 RXZ G18.5",
+          "quantity": 1,
+          "unit_price": 3.18,
+          "total": 3.18
+        },
+        {
+          "name": "NUMBER PLASTIC",
+          "quantity": 6,
+          "unit_price": 1.0,
+          "total": 6.36
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Super Terminal Sdn Bhd\",\n  \"date\": \"20/01/2018\",\n  \"address\": \"No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur\",\n  \"total\": \"132.50\",\n  \"tax\": \"7.50\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"LED 11 SIGNAL\", \"quantity\": 1, \"unit_price\": 58.30, \"total\": 58.30},\n    {\"name\": \"KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT)\", \"quantity\": 1, \"unit_price\": 19.08, \"total\": 19.08},\n    {\"name\": \"YAMLUBE (SEMI) MOTOR OIL\", \"quantity\": 1, \"unit_price\": 31.80, \"total\": 31.80},\n    {\"name\": \"OIL FILTER LC135\", \"quantity\": 1, \"unit_price\": 13.78, \"total\": 13.78},\n    {\"name\": \"BULB SIGNAL 12V8 RXZ G18.5\", \"quantity\": 1, \"unit_price\": 3.18, \"total\": 3.18},\n    {\"name\": \"NUMBER PLASTIC\", \"quantity\": 6, \"unit_price\": 1.00, \"total\": 6.36}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "LED 11 SIGNAL",
+        "quantity": 1.0,
+        "unit_price": 58.3,
+        "total": 58.3,
+        "valid": true,
+        "calculated_total": 58.3
+      },
+      {
+        "name": "KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT)",
+        "quantity": 1.0,
+        "unit_price": 19.08,
+        "total": 19.08,
+        "valid": true,
+        "calculated_total": 19.08
+      },
+      {
+        "name": "YAMLUBE (SEMI) MOTOR OIL",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "OIL FILTER LC135",
+        "quantity": 1.0,
+        "unit_price": 13.78,
+        "total": 13.78,
+        "valid": true,
+        "calculated_total": 13.78
+      },
+      {
+        "name": "BULB SIGNAL 12V8 RXZ G18.5",
+        "quantity": 1.0,
+        "unit_price": 3.18,
+        "total": 3.18,
+        "valid": true,
+        "calculated_total": 3.18
+      },
+      {
+        "name": "NUMBER PLASTIC",
+        "quantity": 6.0,
+        "unit_price": 1.0,
+        "total": 6.36,
+        "valid": false,
+        "calculated_total": 6.0
+      }
+    ],
+    "calculated_total": 132.5,
+    "invoice_total": 132.5,
+    "totals_match": true,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Super Terminal Sdn Bhd",
+        "ground_truth": "SUPER TERMINAL SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20/01/2018",
+        "ground_truth": "20/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "132.50",
+        "ground_truth": "132.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "7.50",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+        "ground_truth": "NO. 18 & 19, TAMAN CITY, JALAN KUCHING, 52100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Super Terminal Sdn Bhd",
+    "date": "20/01/2018",
+    "address": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+    "total": "132.50",
+    "tax": "7.50",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "LED 11 SIGNAL",
+        "quantity": 1.0,
+        "unit_price": 58.3,
+        "total": 58.3,
+        "valid": true,
+        "calculated_total": 58.3
+      },
+      {
+        "name": "KZ SIGNAL CONDENSOR (KOZI) 12V (MODEL:SC1201)(MT)",
+        "quantity": 1.0,
+        "unit_price": 19.08,
+        "total": 19.08,
+        "valid": true,
+        "calculated_total": 19.08
+      },
+      {
+        "name": "YAMLUBE (SEMI) MOTOR OIL",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "OIL FILTER LC135",
+        "quantity": 1.0,
+        "unit_price": 13.78,
+        "total": 13.78,
+        "valid": true,
+        "calculated_total": 13.78
+      },
+      {
+        "name": "BULB SIGNAL 12V8 RXZ G18.5",
+        "quantity": 1.0,
+        "unit_price": 3.18,
+        "total": 3.18,
+        "valid": true,
+        "calculated_total": 3.18
+      },
+      {
+        "name": "NUMBER PLASTIC",
+        "quantity": 6.0,
+        "unit_price": 1.0,
+        "total": 6.36,
+        "valid": false,
+        "calculated_total": 6.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": true,
+    "calculated_total": 132.5
+  }
+}

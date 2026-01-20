@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005442343.jpg",
+  "image_name": "X51005442343.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 64,
+    "extracted_fields": {
+      "date": "13/03/2018",
+      "total": "67.92",
+      "tax": "4.08",
+      "company": "YONG TAT HARDWARE TRADING",
+      "address": "07-2514733 FAX:07-2514733 YONGTAT99@YAHOO.COM.MY GST ID : 001570349056 TAX INVOICE Doc No. : C50D035862 Date: 13/03/2018 Cashier : USER Time: 12:41:00 Salesperson: Ref.: (GST) (GST) Item cty S/Price S/Price Amount Tax 8603 1.00 SHTS 67.92 72.00 72.00 SR 0.8MM X 50* X 60\" AR RED GASKET G41PO1 Total Qly: 1 72.00 Total Sales (Excluding GST): 67.92 Discount : 0.00 Total GST : 4.08 Rounding: 0.00 Total Sales (Inclusive of GST): 72.00 CASH : 102.00 Change ; 30.00 GST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 67.92 4.08 Total: 67.92 4.03 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 691
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "YONG TAT HARDWARE TRADING",
+        "ocr_value": "YONG TAT HARDWARE TRADING",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/03/2018",
+        "ocr_value": "13/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "72.00",
+        "ocr_value": "67.92",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "4.08",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 4,JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+        "ocr_value": "07-2514733 FAX:07-2514733 YONGTAT99@YAHOO.COM.MY GST ID : 001570349056 TAX INVOICE Doc No. : C50D035862 Date: 13/03/2018 Cashier : USER Time: 12:41:00 Salesperson: Ref.: (GST) (GST) Item cty S/Price S/Price Amount Tax 8603 1.00 SHTS 67.92 72.00 72.00 SR 0.8MM X 50* X 60\" AR RED GASKET G41PO1 Total Qly: 1 72.00 Total Sales (Excluding GST): 67.92 Discount : 0.00 Total GST : 4.08 Rounding: 0.00 Total Sales (Inclusive of GST): 72.00 CASH : 102.00 Change ; 30.00 GST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 67.92 4.08 Total: 67.92 4.03 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 55.0
+    }
+  },
+  "errors": []
+}

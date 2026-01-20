@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719889.jpg",
+  "image_name": "X51005719889.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 57,
+    "extracted_fields": {
+      "date": "04/01/2018",
+      "total": "42.00",
+      "tax": "2.00",
+      "company": "HENG KEE DELIGHTS BAK KUT TEH.",
+      "address": "52100 KUALA LUMPUR GSTNO:000403890176 H/P : 016-6555553 2223220222028200008022 TAX INVOICE :TBO11530 TABLE:TAKE AWAY DATE:04/01/2018 7:42:10 AM Transaction By:admin EMs Reference: 180104074210 TB011530 djf8537854+23 DESCRIPTION AMOUNT TAX 2.00 X 17.00 34.00 SR Bak Kut Teh Soup ( 2.00 x 1.50 3.00 SR White Rice (B) 1.00 X 4.00 4.00 SR Tofu (B) 2.00 x 0.50 1.00 SR Chinese Tea/ Water Subtotal (GsT Inal) 42.00 Voucher Discount 0.00 Redeem Point Discount 0.00 Deposit 0.00 Rounding 0.00 Total: RM 42.00 --Payment Summary-- Cash 42.00 Change 0.00 --GsT Summary-- Amount(SR) 39.62 Tax(SR) 2.38 THANK YOU PLEASE COME AGAIN"
+    },
+    "full_text_length": 692
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "HENG KEE DELIGHTS BAK KUT TEH.",
+        "ocr_value": "HENG KEE DELIGHTS BAK KUT TEH.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/01/2018",
+        "ocr_value": "04/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "42.00",
+        "ocr_value": "42.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "2.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO31 , JALAN 3/62A , BANDAR MENJALARA KEPONG. 52100 KUALA LUMPUR",
+        "ocr_value": "52100 KUALA LUMPUR GSTNO:000403890176 H/P : 016-6555553 2223220222028200008022 TAX INVOICE :TBO11530 TABLE:TAKE AWAY DATE:04/01/2018 7:42:10 AM Transaction By:admin EMs Reference: 180104074210 TB011530 djf8537854+23 DESCRIPTION AMOUNT TAX 2.00 X 17.00 34.00 SR Bak Kut Teh Soup ( 2.00 x 1.50 3.00 SR White Rice (B) 1.00 X 4.00 4.00 SR Tofu (B) 2.00 x 0.50 1.00 SR Chinese Tea/ Water Subtotal (GsT Inal) 42.00 Voucher Discount 0.00 Redeem Point Discount 0.00 Deposit 0.00 Rounding 0.00 Total: RM 42.00 --Payment Summary-- Cash 42.00 Change 0.00 --GsT Summary-- Amount(SR) 39.62 Tax(SR) 2.38 THANK YOU PLEASE COME AGAIN",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 66.6
+    }
+  },
+  "errors": []
+}

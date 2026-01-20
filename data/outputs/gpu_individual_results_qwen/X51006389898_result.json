@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006389898.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "RESTORAN WAN SHE",
+      "date": "29/09/2017",
+      "address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+      "total": "164.40",
+      "tax": "9.31",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Tiger (B)",
+          "quantity": 6,
+          "unit_price": 12.0,
+          "total": 72.0
+        },
+        {
+          "name": "Guiness Stout (B) Promotion",
+          "quantity": 6,
+          "unit_price": 15.4,
+          "total": 92.4
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"RESTORAN WAN SHE\",\n  \"date\": \"29/09/2017\",\n  \"address\": \"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR\",\n  \"total\": \"164.40\",\n  \"tax\": \"9.31\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Tiger (B)\", \"quantity\": 6, \"unit_price\": 12.00, \"total\": 72.00},\n    {\"name\": \"Guiness Stout (B) Promotion\", \"quantity\": 6, \"unit_price\": 15.40, \"total\": 92.40}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Tiger (B)",
+        "quantity": 6.0,
+        "unit_price": 12.0,
+        "total": 72.0,
+        "valid": true,
+        "calculated_total": 72.0
+      },
+      {
+        "name": "Guiness Stout (B) Promotion",
+        "quantity": 6.0,
+        "unit_price": 15.4,
+        "total": 92.4,
+        "valid": true,
+        "calculated_total": 92.4
+      }
+    ],
+    "calculated_total": 164.4,
+    "invoice_total": 164.4,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTORAN WAN SHE",
+        "ground_truth": "RESTORAN WAN SHE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "29/09/2017",
+        "ground_truth": "29-09-2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "164.40",
+        "ground_truth": "164.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "9.31",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ground_truth": "NO. 2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTORAN WAN SHE",
+    "date": "29/09/2017",
+    "address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+    "total": "164.40",
+    "tax": "9.31",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Tiger (B)",
+        "quantity": 6.0,
+        "unit_price": 12.0,
+        "total": 72.0,
+        "valid": true,
+        "calculated_total": 72.0
+      },
+      {
+        "name": "Guiness Stout (B) Promotion",
+        "quantity": 6.0,
+        "unit_price": 15.4,
+        "total": 92.4,
+        "valid": true,
+        "calculated_total": 92.4
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 164.4
+  }
+}

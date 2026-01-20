@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005757292.jpg",
+  "image_name": "X51005757292.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 32,
+    "extracted_fields": {
+      "date": "18-03-18",
+      "total": "0.37",
+      "tax": null,
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "address": "000306020352) (IOI PUCHONG) -TAX INVOICE- PP WATER FILTER CARTRIOGE INDOOR 1S *S WA38 - 100 9690059 2 X 3.30 6.60 Item(s) : 1 Qty(s) : 2 Total Incl. GST@6% RM E.60 CASH RM 50.00 CHANGE RM 43.40 GST @6% included in total RM 0.37 18-03-18 12:09 SH01 ZJ86 T3 R000060580 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 524
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "18-03-18",
+        "ocr_value": "18-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "6.60",
+        "ocr_value": "0.37",
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (IOI PUCHONG) -TAX INVOICE- PP WATER FILTER CARTRIOGE INDOOR 1S *S WA38 - 100 9690059 2 X 3.30 6.60 Item(s) : 1 Qty(s) : 2 Total Incl. GST@6% RM E.60 CASH RM 50.00 CHANGE RM 43.40 GST @6% included in total RM 0.37 18-03-18 12:09 SH01 ZJ86 T3 R000060580 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 52.6
+    }
+  },
+  "errors": []
+}

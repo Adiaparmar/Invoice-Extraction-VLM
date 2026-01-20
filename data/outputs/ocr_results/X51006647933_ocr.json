@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006647933.jpg",
+  "image_name": "X51006647933.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 45,
+    "extracted_fields": {
+      "date": "28/05/2018",
+      "total": "78.30",
+      "tax": null,
+      "company": "RESTORAN HOETIM",
+      "address": "68100 B.CAVES GST NO:000119910400 (TAX INVOICE) DATE 28/05/2018 MON TIME 20:15 TABLE #12 SQUID S RM25.00 NOODLES S RM8.00 VEGETABLE S RM12.00 MEAT S RM22.00 3X @ 1.50 RICE S RM4.50 4X @ 1.70 oTHERS S RM6.80 11.00XITEMS SUBTOTAL RM78.30 TTL RM78.30 GST 6% RM4.70 CHECKS PAID RM83.00 TOTAL RM83.00 CASH RM100.00 CHANGE RM17.00 CHK # : 2 CIEDK 1 No 000105 M"
+    },
+    "full_text_length": 431
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN HOETIM",
+        "ocr_value": "RESTORAN HOETIM",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "28/05/2018",
+        "ocr_value": "28/05/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM83.00",
+        "ocr_value": "78.30",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "1-G,JALAN OS 1/3,ONE SELAYANG OFF JALAN RAWANG 68100 B.CAVES",
+        "ocr_value": "68100 B.CAVES GST NO:000119910400 (TAX INVOICE) DATE 28/05/2018 MON TIME 20:15 TABLE #12 SQUID S RM25.00 NOODLES S RM8.00 VEGETABLE S RM12.00 MEAT S RM22.00 3X @ 1.50 RICE S RM4.50 4X @ 1.70 oTHERS S RM6.80 11.00XITEMS SUBTOTAL RM78.30 TTL RM78.30 GST 6% RM4.70 CHECKS PAID RM83.00 TOTAL RM83.00 CASH RM100.00 CHANGE RM17.00 CHK # : 2 CIEDK 1 No 000105 M",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 58.6
+    }
+  },
+  "errors": []
+}

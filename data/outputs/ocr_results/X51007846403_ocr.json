@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846403.jpg",
+  "image_name": "X51007846403.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 83,
+    "extracted_fields": {
+      "date": "02/06/2018",
+      "total": "13.10",
+      "tax": null,
+      "company": "4",
+      "address": "4 17 4 4 ' Aob!D * • **Royaltea** + (1237365-V) GST NO :000000241664 - KSL City GF-S03B NO.33 , Jalan Seladang Taman Abad, 80250 Johor Bahru, . Johor"
+    },
+    "full_text_length": 630
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ROYALTEA",
+        "ocr_value": "4",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/06/2018",
+        "ocr_value": "02/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "13.10",
+        "ocr_value": "13.10",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.33,JALAN SELADANG TAMAN ABAD, 80250 JOHOR BAHRU, JOHOR ,MALAYSIA.",
+        "ocr_value": "4 17 4 4 ' Aob!D * • **Royaltea** + (1237365-V) GST NO :000000241664 - KSL City GF-S03B NO.33 , Jalan Seladang Taman Abad, 80250 Johor Bahru, . Johor",
+        "gt_similarity": 88,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 57.6
+    }
+  },
+  "errors": []
+}

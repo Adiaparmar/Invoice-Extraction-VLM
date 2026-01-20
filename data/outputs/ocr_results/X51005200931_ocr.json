@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005200931.jpg",
+  "image_name": "X51005200931.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 88,
+    "extracted_fields": {
+      "date": "09/02/2018",
+      "total": "411.50",
+      "tax": null,
+      "company": "PERNIAGAAN ZHENG HUI",
+      "address": "0325955-V NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU TEL : 07-386 7524 FAX : 07-388 3793 GST NO : 000800689824 SIMPLIFIED TAX INVOICE GOGIANT ENGINEERING (M) SDN BHD Recelpt #: Cso0082258 Salesperson: Date. 09/02/2018 Cashier: USER Time: 08:32:00 (RM) ${R\\M} Item Qty RSP Amoun! 6783 1809 5 3.50 17.5C SR: CERAMIC CAP 2954 1809 30 3.80 114.0C SR: S/STEEL 1/2\" STREET ELBOW 1760 GA τ 55.00 55.0C SR: 2.4MM STARWELD RED HEAD TUNGSTEN ROD 3496 GA 3 33.00 99.0c SR: ESICUT 4\" CUTTING DISC (1BOX)-5OPCS 2460 GA 2 43.00 86.0C SR: WELDRO PICKLING GEL 1KG 9428 GB 4 10.00 40.0C SR: 13.5\" WELDING GLOVE - GREEN (GS) TOT QTY: 45 411.5C (Excluded GST) Sub Total (RM): 411.50 Discount (RM): 0.00 Total GST (RM) : 24.69 Rounding (RM) : 0.01 Total (RM) : 436.20 CASH : 436.20 Ghange (RM) : 0.00 GST SUMMARY Tax Code % Amount GST SR 6 411.50 24.69 Total 411.50 24.69 GOODS SOLD ARE NOT RETURNABLE. THANK YOU."
+    },
+    "full_text_length": 938
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PERNIAGAAN ZHENG HUI",
+        "ocr_value": "PERNIAGAAN ZHENG HUI",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/02/2018",
+        "ocr_value": "09/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "436.20",
+        "ocr_value": "411.50",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+        "ocr_value": "0325955-V NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU TEL : 07-386 7524 FAX : 07-388 3793 GST NO : 000800689824 SIMPLIFIED TAX INVOICE GOGIANT ENGINEERING (M) SDN BHD Recelpt #: Cso0082258 Salesperson: Date. 09/02/2018 Cashier: USER Time: 08:32:00 (RM) ${R\\M} Item Qty RSP Amoun! 6783 1809 5 3.50 17.5C SR: CERAMIC CAP 2954 1809 30 3.80 114.0C SR: S/STEEL 1/2\" STREET ELBOW 1760 GA τ 55.00 55.0C SR: 2.4MM STARWELD RED HEAD TUNGSTEN ROD 3496 GA 3 33.00 99.0c SR: ESICUT 4\" CUTTING DISC (1BOX)-5OPCS 2460 GA 2 43.00 86.0C SR: WELDRO PICKLING GEL 1KG 9428 GB 4 10.00 40.0C SR: 13.5\" WELDING GLOVE - GREEN (GS) TOT QTY: 45 411.5C (Excluded GST) Sub Total (RM): 411.50 Discount (RM): 0.00 Total GST (RM) : 24.69 Rounding (RM) : 0.01 Total (RM) : 436.20 CASH : 436.20 Ghange (RM) : 0.00 GST SUMMARY Tax Code % Amount GST SR 6 411.50 24.69 Total 411.50 24.69 GOODS SOLD ARE NOT RETURNABLE. THANK YOU.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 70.0
+    }
+  },
+  "errors": []
+}

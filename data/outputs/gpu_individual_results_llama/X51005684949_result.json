@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005684949.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": null,
+      "date": null,
+      "address": null,
+      "total": null,
+      "tax": null,
+      "category": null,
+      "items": []
+    },
+    "raw_response": "Here is the JSON object extracted from the invoice:\n\n{\n  \"company\": \"Western Eastern Stationery Sdn. Bhd.\",\n  \"date\": \"26/02/2018\",\n  \"address\": \"42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR\",\n  \"total\": 7.40,\n  \"tax\": 0.02,\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"CLR P.S A4/A3 S\", \"quantity\": 1, \"unit_price\": 7.42, \"total\": 7.42}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 0.0,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "other",
+    "confidence": "low",
+    "source": "default",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": null,
+        "ground_truth": "WESTERN EASTERN STATIONERY SDN. BHD",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": null,
+        "ground_truth": "26-02-2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": null,
+        "ground_truth": "7.42",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": null,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": null,
+        "ground_truth": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 0,
+      "accuracy": 0.0,
+      "hallucinations": 0,
+      "avg_similarity": 0.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": null,
+    "date": null,
+    "address": null,
+    "total": null,
+    "tax": null,
+    "category": "other",
+    "items": [],
+    "category_confidence": "low",
+    "category_source": "default",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

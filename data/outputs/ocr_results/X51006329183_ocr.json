@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006329183.jpg",
+  "image_name": "X51006329183.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 71,
+    "extracted_fields": {
+      "date": "06-03-2018",
+      "total": "27.00",
+      "tax": null,
+      "company": "SEMBOYAN TEGAS SDN BHD",
+      "address": "5 & 7 . Jalan TSJ 2. Taman Subang Jasa Kg. Baru Subang. yoiso Sh.ah Alam Selangor Darul Ehsan Tel 03-7846 1113 Fax 03-7832 1368 Hp: 012-396 1688 012-353 7738 www. semboyan com Email: semboyantegas@gmail com (GST Reg No : 001538965504) Tax Invoice Check # 549146 Pax(s): 5 Date : 06-03-2018 07:24:06 Cashier: CASHIeR 4 Description Qty U.price Total TAX taucu kisar 2 x 6.50 13.00 SA Teh wangi ros 180g 2 x 4.20 8.40 ZA ASAM JAWA IKG 1x 4.80 4.80 ZRL Total (Excluding GST) 26 20 GST Payable: 0.78 Total (Inclusive of GSt) 26.98 Rounding Adj 0.02 TOTAL : 27.00x Closed 06-03-2018 07:24.44 CASH: 52.00 CHANGE : 25.00 GST Summary Amourit(RM) Tax(AM) SA (0 6%) 13.00 078 ZA (0 %) 8 40 0.00 ZAL (@ 0%) 4.80 0.00 ** Thank You *.. Please Come Again"
+    },
+    "full_text_length": 765
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SEMBOYAN TEGAS SDN BHD",
+        "ocr_value": "SEMBOYAN TEGAS SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "06-03-2018",
+        "ocr_value": "06-03-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "27.00",
+        "ocr_value": "27.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.5 & 7 , JALAN TSJ 2. TAMAN SUBANG JASA KG. BARU SUBANG. 40150 SHAH ALAM SELANGOR DARUL EHSAN",
+        "ocr_value": "5 & 7 . Jalan TSJ 2. Taman Subang Jasa Kg. Baru Subang. yoiso Sh.ah Alam Selangor Darul Ehsan Tel 03-7846 1113 Fax 03-7832 1368 Hp: 012-396 1688 012-353 7738 www. semboyan com Email: semboyantegas@gmail com (GST Reg No : 001538965504) Tax Invoice Check # 549146 Pax(s): 5 Date : 06-03-2018 07:24:06 Cashier: CASHIeR 4 Description Qty U.price Total TAX taucu kisar 2 x 6.50 13.00 SA Teh wangi ros 180g 2 x 4.20 8.40 ZA ASAM JAWA IKG 1x 4.80 4.80 ZRL Total (Excluding GST) 26 20 GST Payable: 0.78 Total (Inclusive of GSt) 26.98 Rounding Adj 0.02 TOTAL : 27.00x Closed 06-03-2018 07:24.44 CASH: 52.00 CHANGE : 25.00 GST Summary Amourit(RM) Tax(AM) SA (0 6%) 13.00 078 ZA (0 %) 8 40 0.00 ZAL (@ 0%) 4.80 0.00 ** Thank You *.. Please Come Again",
+        "gt_similarity": 91,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.2
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51005764154.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "PANA JAYA ENTERPRISE",
+      "date": "25/01/2018",
+      "address": "NO.10-G, GROUND FLOOR, JALAN DINAR D. U3/D TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR",
+      "total": "205.50",
+      "tax": "11.63",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CRYSTAL CATERING FOIL 1.15KG 450X18\"",
+          "quantity": 1,
+          "unit_price": 35.0,
+          "total": 35.0
+        },
+        {
+          "name": "EC 7 PP PLATE (50PCS)",
+          "quantity": 10,
+          "unit_price": 6.25,
+          "total": 62.5
+        },
+        {
+          "name": "EC 9 PP PLATE (500PCS) CTN",
+          "quantity": 1,
+          "unit_price": 108.0,
+          "total": 108.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"PANA JAYA ENTERPRISE\",\n  \"date\": \"25/01/2018\",\n  \"address\": \"NO.10-G, GROUND FLOOR, JALAN DINAR D. U3/D TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR\",\n  \"total\": \"205.50\",\n  \"tax\": \"11.63\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CRYSTAL CATERING FOIL 1.15KG 450X18\\\"\",\n      \"quantity\": 1,\n      \"unit_price\": 35.00,\n      \"total\": 35.00\n    },\n    {\n      \"name\": \"EC 7 PP PLATE (50PCS)\",\n      \"quantity\": 10,\n      \"unit_price\": 6.25,\n      \"total\": 62.50\n    },\n    {\n      \"name\": \"EC 9 PP PLATE (500PCS) CTN\",\n      \"quantity\": 1,\n      \"unit_price\": 108.00,\n      \"total\": 108.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CRYSTAL CATERING FOIL 1.15KG 450X18\"",
+        "quantity": 1.0,
+        "unit_price": 35.0,
+        "total": 35.0,
+        "valid": true,
+        "calculated_total": 35.0
+      },
+      {
+        "name": "EC 7 PP PLATE (50PCS)",
+        "quantity": 10.0,
+        "unit_price": 6.25,
+        "total": 62.5,
+        "valid": true,
+        "calculated_total": 62.5
+      },
+      {
+        "name": "EC 9 PP PLATE (500PCS) CTN",
+        "quantity": 1.0,
+        "unit_price": 108.0,
+        "total": 108.0,
+        "valid": true,
+        "calculated_total": 108.0
+      }
+    ],
+    "calculated_total": 205.5,
+    "invoice_total": 205.5,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PANA JAYA ENTERPRISE",
+        "ground_truth": "PANA JAYA ENTERPRISE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "25/01/2018",
+        "ground_truth": "25-01-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "205.50",
+        "ground_truth": "205.5",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "11.63",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.10-G, GROUND FLOOR, JALAN DINAR D. U3/D TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR",
+        "ground_truth": "NO . 10-G. GROUND FLOOR. JALAN DINAR D. U3/D TAMAN SUBANG PERDANA. SEK U3. 40150 SHAH ALAM. SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PANA JAYA ENTERPRISE",
+    "date": "25/01/2018",
+    "address": "NO.10-G, GROUND FLOOR, JALAN DINAR D. U3/D TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR",
+    "total": "205.50",
+    "tax": "11.63",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CRYSTAL CATERING FOIL 1.15KG 450X18\"",
+        "quantity": 1.0,
+        "unit_price": 35.0,
+        "total": 35.0,
+        "valid": true,
+        "calculated_total": 35.0
+      },
+      {
+        "name": "EC 7 PP PLATE (50PCS)",
+        "quantity": 10.0,
+        "unit_price": 6.25,
+        "total": 62.5,
+        "valid": true,
+        "calculated_total": 62.5
+      },
+      {
+        "name": "EC 9 PP PLATE (500PCS) CTN",
+        "quantity": 1.0,
+        "unit_price": 108.0,
+        "total": 108.0,
+        "valid": true,
+        "calculated_total": 108.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 205.5
+  }
+}

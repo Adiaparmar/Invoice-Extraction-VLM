@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005710963.jpg",
+  "image_name": "X51005710963.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 53,
+    "extracted_fields": {
+      "date": null,
+      "total": "7.00",
+      "tax": "0.00",
+      "company": "TS TOOLS HARDVARE A NACHIRERY SIR LHD",
+      "address": "03-58790352 GST NO: 000761802752 TAX INVOICE ReCEIPT #: CS00032256 DATE: 21703/2018 SALESPERSON a1 TIME: 13:40:00 CASHIER : USER ITEM QTY U/P AMOUNT (RM) (RM) 2017 1 7.00 7.00 SR:(UNIT) 29HSAMURAI SPRAY PAINT TOTAL QUANTITY 1 SUB-TOTAL 7.00 DISC 0.00 TAX 0.00 ROUNDING -0.02 TOTAL 7-40 CASH 8.00 CHANGE 0-60 GST SUmMArY CODE AMOUNT % TAX/AMT SR 7.00 6 0.42 TAX TOTAL: 0.42 GOoDS SOLD aRE NOT RETUrnaBle, THANK YOU."
+    },
+    "full_text_length": 536
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "TS TOOLS HARDWARE & MACHINERY SDN BHD",
+        "ocr_value": "TS TOOLS HARDVARE A NACHIRERY SIR LHD",
+        "gt_similarity": 81,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.40",
+        "ocr_value": "7.00",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "59, JALAN BANDAR SATU, PUSAT BANDAR PUCHONG 47160, PUCHONG, SELANGOR",
+        "ocr_value": "03-58790352 GST NO: 000761802752 TAX INVOICE ReCEIPT #: CS00032256 DATE: 21703/2018 SALESPERSON a1 TIME: 13:40:00 CASHIER : USER ITEM QTY U/P AMOUNT (RM) (RM) 2017 1 7.00 7.00 SR:(UNIT) 29HSAMURAI SPRAY PAINT TOTAL QUANTITY 1 SUB-TOTAL 7.00 DISC 0.00 TAX 0.00 ROUNDING -0.02 TOTAL 7-40 CASH 8.00 CHANGE 0-60 GST SUmMArY CODE AMOUNT % TAX/AMT SR 7.00 6 0.42 TAX TOTAL: 0.42 GOoDS SOLD aRE NOT RETUrnaBle, THANK YOU.",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 38.0
+    }
+  },
+  "errors": []
+}

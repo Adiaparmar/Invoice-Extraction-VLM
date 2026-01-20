@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005230605.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Petron BKT Lanjan SB",
+      "date": "01/02/2018",
+      "address": "KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN, SG BULOH 47000 SUNGAI BUL",
+      "total": "4.90",
+      "tax": "0.28",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Petron BKT Lanjan SB\n*   **Date:** 01/02/2018\n*   **Address:** KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN, SG BULOH 47000 SUNGAI BUL\n*   **Total:** 4.90\n*   **Tax:** 0.28\n*   **Category:** meals\n*   **Items:**\n\n    *   **2 double, mint tea**\n        *   **Quantity:** 2\n        *   **Unit Price:** 3.00\n        *   **Total:** 6.00\n    *   **1 sandwich vanilla**\n        *   **Quantity:** 1\n        *   **Unit Price:** 1.90\n        *   **Total:** 1.90",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 4.9,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Petron BKT Lanjan SB",
+        "ground_truth": "PETRON BKT LANJAN SB",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/02/2018",
+        "ground_truth": "01/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "4.90",
+        "ground_truth": "4.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.28",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN, SG BULOH 47000 SUNGAI BUL",
+        "ground_truth": "KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN,SG BULOH 47000 SUNGAI BUL",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Petron BKT Lanjan SB",
+    "date": "01/02/2018",
+    "address": "KM 458.4 BKT LANJAN UTARA, L/RAYA UTARA SELATAN, SG BULOH 47000 SUNGAI BUL",
+    "total": "4.90",
+    "tax": "0.28",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

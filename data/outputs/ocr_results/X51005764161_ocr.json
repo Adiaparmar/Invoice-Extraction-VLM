@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005764161.jpg",
+  "image_name": "X51005764161.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 32,
+    "extracted_fields": {
+      "date": "28-01-18",
+      "total": null,
+      "tax": null,
+      "company": "99 5PEED MART 5/8 (519537-X)",
+      "address": "1313-SUBANG BESTARI GST ID, NO : 000181747712 INVOICE NO : 18291/102/T0380 06:04FM 569004 28-01-18 5593 LEA 8 PERRIN5 505 WORC RM98.89 ≤ ei1 X RM 8.99 Total Sales (Inclusive Gst) RN 98.89 Rounding Adjustment RM .01 Rounding RM 98.90 CREDIT RM 98.90 CHANGE RM .00 GST Summary Acount(RM) Tax(RM) s = 67. 93.28 5.61 989 Thank You. Please come aoain Keep the invoice for applicatle returns"
+    },
+    "full_text_length": 479
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 5PEED MART 5/8 (519537-X)",
+        "gt_similarity": 82,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "28-01-18",
+        "ocr_value": "28-01-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "98.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI",
+        "ocr_value": "1313-SUBANG BESTARI GST ID, NO : 000181747712 INVOICE NO : 18291/102/T0380 06:04FM 569004 28-01-18 5593 LEA 8 PERRIN5 505 WORC RM98.89 ≤ ei1 X RM 8.99 Total Sales (Inclusive Gst) RN 98.89 Rounding Adjustment RM .01 Rounding RM 98.90 CREDIT RM 98.90 CHANGE RM .00 GST Summary Acount(RM) Tax(RM) s = 67. 93.28 5.61 989 Thank You. Please come aoain Keep the invoice for applicatle returns",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 43.8
+    }
+  },
+  "errors": []
+}

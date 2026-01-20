@@ -104,6 +104,10 @@ class VLMExtractorGPU:
             
             inputs = inputs.to(self.device)
             
+            # Remove token_type_ids if present (Qwen2-VL doesn't use it)
+            if 'token_type_ids' in inputs:
+                inputs.pop('token_type_ids')
+            
             with torch.no_grad():
                 generated_ids = self.model.generate(
                     **inputs,
@@ -145,6 +149,7 @@ class VLMExtractorGPU:
         try:
             content = response_text.strip()
             
+            # Try to extract JSON from markdown code blocks first
             if content.startswith("```json"):
                 content = content[7:]
             if content.startswith("```"):
@@ -152,13 +157,82 @@ class VLMExtractorGPU:
             if content.endswith("```"):
                 content = content[:-3]
             content = content.strip()
-         
-            return json.loads(content)
+            
+            # Try parsing as JSON
+            try:
+                return json.loads(content)
+            except json.JSONDecodeError:
+                # If JSON parsing fails, try to parse markdown format
+                logger.warning("JSON parsing failed, attempting to parse markdown format")
+                return self._parse_markdown_response(content)
         
-        except json.JSONDecodeError as e:
+        except Exception as e:
             logger.error(f"Failed to parse response: {str(e)}")
             logger.error(f"Response text: {response_text}")
             raise ValueError(f"Invalid response format: {str(e)}")
+    
+    def _parse_markdown_response(self, text: str) -> Dict[str, Any]:
+        """Parse markdown-formatted response from models like Llama"""
+        import re
+        
+        data = {
+            "company": None,
+            "date": None,
+            "address": None,
+            "total": None,
+            "tax": None,
+            "category": None,
+            "items": []
+        }
+        
+        # Extract company
+        company_match = re.search(r'\*\*Company:\*\*\s*(.+?)(?:\n|$)', text)
+        if company_match:
+            data["company"] = company_match.group(1).strip()
+        
+        # Extract date
+        date_match = re.search(r'\*\*Date:\*\*\s*(.+?)(?:\n|$)', text)
+        if date_match:
+            data["date"] = date_match.group(1).strip()
+        
+        # Extract address
+        address_match = re.search(r'\*\*Address:\*\*\s*(.+?)(?:\n|$)', text)
+        if address_match:
+            data["address"] = address_match.group(1).strip()
+        
+        # Extract total
+        total_match = re.search(r'\*\*Total:\*\*\s*(?:RM\s*)?(\d+\.?\d*)', text)
+        if total_match:
+            data["total"] = total_match.group(1)
+        
+        # Extract tax
+        tax_match = re.search(r'\*\*Tax:\*\*\s*(?:RM\s*)?(\d+\.?\d*)', text)
+        if tax_match:
+            data["tax"] = tax_match.group(1)
+        
+        # Extract category
+        category_match = re.search(r'\*\*Category:\*\*\s*(.+?)(?:\n|$)', text)
+        if category_match:
+            data["category"] = category_match.group(1).strip()
+        
+        # Extract items
+        items_section = re.search(r'\*\*Items:\*\*\s*\n((?:.*\n)*)', text)
+        if items_section:
+            items_text = items_section.group(1)
+            # Match lines like: - **Item Name**: quantity unit, price, total
+            item_pattern = r'-\s*\*\*(.+?)\*\*:\s*(\d+)\s*unit[s]?,\s*(?:RM\s*)?(\d+\.?\d*),\s*(?:RM\s*)?(\d+\.?\d*)'
+            
+            for match in re.finditer(item_pattern, items_text):
+                item = {
+                    "name": match.group(1).strip(),
+                    "quantity": float(match.group(2)),
+                    "unit_price": float(match.group(3)),
+                    "total": float(match.group(4))
+                }
+                data["items"].append(item)
+        
+        logger.info(f"Parsed markdown response: {data}")
+        return data
     
     def clear_cache(self):
         if torch.cuda.is_available():

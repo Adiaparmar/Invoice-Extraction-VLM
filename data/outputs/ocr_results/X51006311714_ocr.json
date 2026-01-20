@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006311714.jpg",
+  "image_name": "X51006311714.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 43,
+    "extracted_fields": {
+      "date": "01/01/18",
+      "total": "22.44",
+      "tax": null,
+      "company": "980u09-268",
+      "address": "980u09-268 Guardian Health And Beauty Sdn Bhd SOlaRIS MounT KIArA NO.8 & 10. Gf SOlARIS MOUNT KUARA JlN SOlArIS 5 Tel:03-62037941 Company Re9 #1101083-T GST Re9 #000899874816 RM 121092943 FrEEMAN BK/CH 60Z 22.44 S SUBTOTAL 22.44 ROUNDING ADJUSTNENTS 0.01 TOTAL (GST INCL) 22.45 Visa Card 22.45 Trace No. 016036 CARD NO. 461772******2105 Owner Name YOUR SAVINGS FOr TODAY 3.96 GST - Rate ---GST Excl - GST Ant Co 6% 21.17 1.27 Promo price items Thank You For Shopping At Guardian All Aounts Are in RM Goods sold are non-refundable. Dispensed medicines sold are not returnable. All exchanges and returns including Guardian brand products must be made within 7days with original receipts and product in original condition. St:8300 Ctr2 ID:2005 TaxInv:53488 12:23 01/01/18"
+    },
+    "full_text_length": 768
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+        "ocr_value": "980u09-268",
+        "gt_similarity": 10,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01/01/18",
+        "ocr_value": "01/01/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "22.45",
+        "ocr_value": "22.44",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "SOLARIS MOUNT KIARA NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5",
+        "ocr_value": "980u09-268 Guardian Health And Beauty Sdn Bhd SOlaRIS MounT KIArA NO.8 & 10. Gf SOlARIS MOUNT KUARA JlN SOlArIS 5 Tel:03-62037941 Company Re9 #1101083-T GST Re9 #000899874816 RM 121092943 FrEEMAN BK/CH 60Z 22.44 S SUBTOTAL 22.44 ROUNDING ADJUSTNENTS 0.01 TOTAL (GST INCL) 22.45 Visa Card 22.45 Trace No. 016036 CARD NO. 461772******2105 Owner Name YOUR SAVINGS FOr TODAY 3.96 GST - Rate ---GST Excl - GST Ant Co 6% 21.17 1.27 Promo price items Thank You For Shopping At Guardian All Aounts Are in RM Goods sold are non-refundable. Dispensed medicines sold are not returnable. All exchanges and returns including Guardian brand products must be made within 7days with original receipts and product in original condition. St:8300 Ctr2 ID:2005 TaxInv:53488 12:23 01/01/18",
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 57.8
+    }
+  },
+  "errors": []
+}

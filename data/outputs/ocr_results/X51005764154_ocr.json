@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005764154.jpg",
+  "image_name": "X51005764154.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 56,
+    "extracted_fields": {
+      "date": "25-01-2018",
+      "total": "205.50",
+      "tax": null,
+      "company": "PANA JAYA ENTERPRISE",
+      "address": "1O-G. GAOUND FLOOR. JALaN DiNAR D. U3'D TAMAN SUBANG PERDANA. SEK U3. 4OISO SHAH ALAM, SELANGOH TEL:03-7847 2376 FAX 03-7847 2378 (GST 8ag. No : 002069438464) Tax Invoice INV No. : 537422 Qty(s): 12 Date : 25-01-2018 18 10:28 Cashier:CaShIER2 rescription Qly U price Total TAX CAYSTAL CATERING FOIL 1.1SKG 4SOX18' 1 x 35.00 35.00 SA EC 7 PP PLATE (5OPCS) 10 x 6.25 62.50 SA EC 9 PP PLATE(SOOPCS)CIN 1 x 108.00 108.00 SA Total (Excluding GST): 193 87 GST payable (6%): 11.63 Total (Inclusive of GST): 205.50 TOTAL : 205.50 205- CASH 205.50 GST Surmary Amount(RM) Tax(RM) SR ( 6%) 193 87 11.63 A •* Thank You Please Come Again Goods Sold Are Not Refundable"
+    },
+    "full_text_length": 679
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PANA JAYA ENTERPRISE",
+        "ocr_value": "PANA JAYA ENTERPRISE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25-01-2018",
+        "ocr_value": "25-01-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "205.5",
+        "ocr_value": "205.50",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO . 10-G. GROUND FLOOR. JALAN DINAR D. U3/D TAMAN SUBANG PERDANA. SEK U3. 40150 SHAH ALAM. SELANGOR",
+        "ocr_value": "1O-G. GAOUND FLOOR. JALaN DiNAR D. U3'D TAMAN SUBANG PERDANA. SEK U3. 4OISO SHAH ALAM, SELANGOH TEL:03-7847 2376 FAX 03-7847 2378 (GST 8ag. No : 002069438464) Tax Invoice INV No. : 537422 Qty(s): 12 Date : 25-01-2018 18 10:28 Cashier:CaShIER2 rescription Qly U price Total TAX CAYSTAL CATERING FOIL 1.1SKG 4SOX18' 1 x 35.00 35.00 SA EC 7 PP PLATE (5OPCS) 10 x 6.25 62.50 SA EC 9 PP PLATE(SOOPCS)CIN 1 x 108.00 108.00 SA Total (Excluding GST): 193 87 GST payable (6%): 11.63 Total (Inclusive of GST): 205.50 TOTAL : 205.50 205- CASH 205.50 GST Surmary Amount(RM) Tax(RM) SR ( 6%) 193 87 11.63 A •* Thank You Please Come Again Goods Sold Are Not Refundable",
+        "gt_similarity": 86,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.2
+    }
+  },
+  "errors": []
+}

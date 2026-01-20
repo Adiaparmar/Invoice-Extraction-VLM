@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006414600.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "AEON CO. (M) BHD",
+      "date": "14/04/2018",
+      "address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+      "total": "50.90",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "MAMEE MONSTER",
+          "quantity": 3,
+          "unit_price": 3.45,
+          "total": 10.35
+        },
+        {
+          "name": "CL FROZEN EDAMA",
+          "quantity": 3,
+          "unit_price": 10.9,
+          "total": 32.7
+        },
+        {
+          "name": "YAKULT ACE LIG",
+          "quantity": 1,
+          "unit_price": 9.15,
+          "total": 9.15
+        },
+        {
+          "name": "PLASTICS BAG",
+          "quantity": 2,
+          "unit_price": 0.2,
+          "total": 0.4
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"AEON CO. (M) BHD\",\n  \"date\": \"14/04/2018\",\n  \"address\": \"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR\",\n  \"total\": \"50.90\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"MAMEE MONSTER\", \"quantity\": 3, \"unit_price\": 3.45, \"total\": 10.35},\n    {\"name\": \"CL FROZEN EDAMA\", \"quantity\": 3, \"unit_price\": 10.90, \"total\": 32.70},\n    {\"name\": \"YAKULT ACE LIG\", \"quantity\": 1, \"unit_price\": 9.15, \"total\": 9.15},\n    {\"name\": \"PLASTICS BAG\", \"quantity\": 2, \"unit_price\": 0.20, \"total\": 0.40}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "MAMEE MONSTER",
+        "quantity": 3.0,
+        "unit_price": 3.45,
+        "total": 10.35,
+        "valid": true,
+        "calculated_total": 10.35
+      },
+      {
+        "name": "CL FROZEN EDAMA",
+        "quantity": 3.0,
+        "unit_price": 10.9,
+        "total": 32.7,
+        "valid": true,
+        "calculated_total": 32.7
+      },
+      {
+        "name": "YAKULT ACE LIG",
+        "quantity": 1.0,
+        "unit_price": 9.15,
+        "total": 9.15,
+        "valid": true,
+        "calculated_total": 9.15
+      },
+      {
+        "name": "PLASTICS BAG",
+        "quantity": 2.0,
+        "unit_price": 0.2,
+        "total": 0.4,
+        "valid": true,
+        "calculated_total": 0.4
+      }
+    ],
+    "calculated_total": 52.6,
+    "invoice_total": 50.9,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.7000000000000028,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "AEON CO. (M) BHD",
+        "ground_truth": "AEON CO. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "14/04/2018",
+        "ground_truth": "14/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "50.90",
+        "ground_truth": "50.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "AEON CO. (M) BHD",
+    "date": "14/04/2018",
+    "address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+    "total": "50.90",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "MAMEE MONSTER",
+        "quantity": 3.0,
+        "unit_price": 3.45,
+        "total": 10.35,
+        "valid": true,
+        "calculated_total": 10.35
+      },
+      {
+        "name": "CL FROZEN EDAMA",
+        "quantity": 3.0,
+        "unit_price": 10.9,
+        "total": 32.7,
+        "valid": true,
+        "calculated_total": 32.7
+      },
+      {
+        "name": "YAKULT ACE LIG",
+        "quantity": 1.0,
+        "unit_price": 9.15,
+        "total": 9.15,
+        "valid": true,
+        "calculated_total": 9.15
+      },
+      {
+        "name": "PLASTICS BAG",
+        "quantity": 2.0,
+        "unit_price": 0.2,
+        "total": 0.4,
+        "valid": true,
+        "calculated_total": 0.4
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 52.6
+  }
+}

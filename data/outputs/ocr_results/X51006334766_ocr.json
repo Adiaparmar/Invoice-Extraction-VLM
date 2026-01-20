@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006334766.jpg",
+  "image_name": "X51006334766.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 53,
+    "extracted_fields": {
+      "date": "12/01/2017",
+      "total": "56.00",
+      "tax": null,
+      "company": "MEI LET RESTAURANT",
+      "address": "03-7859 :863 NO GST: 0010 9273 4976 TAX INVOICE TABLE : 31 BILL NO: 00014603 / 10P01 CASHIER: ADMINISTRATOR BILL DT: 12/01/2017 08:44:46 PM RM 1 TALAPIA - JIU PAI STEAM (S) 25.00 SR C01 (S) 1 STEAMED GINGER CHICKEN 15.00 SR L05 1 BEAN CURD WITH FRIED EGG (S) 10.00 SR M05 (S) 3 WATER / TEA @O.50 1 50 SR 3 RICE (L) 1.50 4.50 SR (L) 9 SUB TOTAL 56.00 GST 6% 3.36 ROUNDING ADJ -0.01 59.35 NET TOTAL Cash 100.00 40.65 CHANGE Tax Summary Amount Tax SR GST 6% 56.00 3.36 THANK YOU, PLEASE COME AGAIN"
+    },
+    "full_text_length": 584
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MEI LET RESTAURANT",
+        "ocr_value": "MEI LET RESTAURANT",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "12/01/2017",
+        "ocr_value": "12/01/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "59.35",
+        "ocr_value": "56.00",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+        "ocr_value": "03-7859 :863 NO GST: 0010 9273 4976 TAX INVOICE TABLE : 31 BILL NO: 00014603 / 10P01 CASHIER: ADMINISTRATOR BILL DT: 12/01/2017 08:44:46 PM RM 1 TALAPIA - JIU PAI STEAM (S) 25.00 SR C01 (S) 1 STEAMED GINGER CHICKEN 15.00 SR L05 1 BEAN CURD WITH FRIED EGG (S) 10.00 SR M05 (S) 3 WATER / TEA @O.50 1 50 SR 3 RICE (L) 1.50 4.50 SR (L) 9 SUB TOTAL 56.00 GST 6% 3.36 ROUNDING ADJ -0.01 59.35 NET TOTAL Cash 100.00 40.65 CHANGE Tax Summary Amount Tax SR GST 6% 56.00 3.36 THANK YOU, PLEASE COME AGAIN",
+        "gt_similarity": 43,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 56.6
+    }
+  },
+  "errors": []
+}

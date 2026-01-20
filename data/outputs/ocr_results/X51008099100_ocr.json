@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51008099100.jpg",
+  "image_name": "X51008099100.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 54,
+    "extracted_fields": {
+      "date": null,
+      "total": "42.64",
+      "tax": null,
+      "company": "PappaRich BMC",
+      "address": "19 & 21 JALAN TEMENGGUNG 23/9 BANDAR MAHKOTA CHERAs 43200 SELANGOR DARUL EHSAN, MALaYSIA TAX INVOICE GST ID:0 00 16427008 0 2 COUNTER1 2003 saiful Chk 276703 Guest 1 29 Jun 18 06:01:34 PM TBL35 / 1 1 N22 SPRG NOL+su+cr E 9.34 S 1 R02 N' LMK+CC+st E 20.66 S 1 D27 MILO (I) E 5.19 S 1 D31 MOCHA (I) E 7.45 S CASH 56.90 42.64 Subtotal 42.64 10% Srv Chg 4.25 Total: 46.89 RND ADJ 0.01 TTL ATF RND 46.90 Payment 56.90 Change Due 10.00 -2003 CLOSED 29 Jun 18 06:25:04 PM-- THANK YOU! PLEASE COME AGAIN! GST AT 0% GSTSummary Amount(RM) GST(RM) S=GST @0%: 46.90 0.00 Z=GST @0%: 0.00 0.00"
+    },
+    "full_text_length": 596
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PAPPARICH BMC",
+        "ocr_value": "PappaRich BMC",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29 JUN 18",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "46.90",
+        "ocr_value": "42.64",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.19 & 21 JALAN TEMENGGUNG 23/9 BANDAR MAHKOTA CHERAS 43200 SELANGOR DARUL EHSAN, MALAYSIA",
+        "ocr_value": "19 & 21 JALAN TEMENGGUNG 23/9 BANDAR MAHKOTA CHERAs 43200 SELANGOR DARUL EHSAN, MALaYSIA TAX INVOICE GST ID:0 00 16427008 0 2 COUNTER1 2003 saiful Chk 276703 Guest 1 29 Jun 18 06:01:34 PM TBL35 / 1 1 N22 SPRG NOL+su+cr E 9.34 S 1 R02 N' LMK+CC+st E 20.66 S 1 D27 MILO (I) E 5.19 S 1 D31 MOCHA (I) E 7.45 S CASH 56.90 42.64 Subtotal 42.64 10% Srv Chg 4.25 Total: 46.89 RND ADJ 0.01 TTL ATF RND 46.90 Payment 56.90 Change Due 10.00 -2003 CLOSED 29 Jun 18 06:25:04 PM-- THANK YOU! PLEASE COME AGAIN! GST AT 0% GSTSummary Amount(RM) GST(RM) S=GST @0%: 46.90 0.00 Z=GST @0%: 0.00 0.00",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006856982.jpg",
+  "image_name": "X51006856982.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 64,
+    "extracted_fields": {
+      "date": "16/08/17",
+      "total": "108.21",
+      "tax": null,
+      "company": "Guardian Health And Beauty Sdn Bhd",
+      "address": "1 The Starling Mall Jalan SS21/60, Damansara Utama. Tel: 03-7662 5489 Company Reg #1101083-T GST Reg #000899874816 RM 121066051 **OPTICARE 500X3 A 13.78 0o 0o 0o 121066051 \"*OPTICARE 500X3 ^ 13.78 121066051 **OPTICARE 500X3 13.78 121066051 *\"OPTICARE 500X3 A 13.78 CO 126093669 GDN PLASTIC BAG 0.20 Cso 121096616 HASK COND335 CHA A 39.01 00 00 0O 121010604 COUNTERPAIN 30G < 8.88 121002847 SALONPAS 1x10S A 5.00 SUBTOTAL 108.21 TOTAL (GST INCL) 108.21 CASH 110.00 ROUNDING ADJUSTMENTS 0.01- CHANGE DUE 1.80 YOU SAVINGS FOR TODAY 22.99 GST - Rate --GSt Excl —- GSt Amt Co 6% 102.08 6.13 A Promo price items Thank You For Shopping At Guardian All Amounts Are in RM Goods sold are non-refundable. All exchanges and returns including Guardian brand products must be made within 7days with original receipts and product in original condition. St:8541 Ctr3 ID:3006 TaxInv:18742 21:52 16/08/17"
+    },
+    "full_text_length": 951
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+        "ocr_value": "Guardian Health And Beauty Sdn Bhd",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "16/08/17",
+        "ocr_value": "16/08/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "108.21",
+        "ocr_value": "108.21",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA.",
+        "ocr_value": "1 The Starling Mall Jalan SS21/60, Damansara Utama. Tel: 03-7662 5489 Company Reg #1101083-T GST Reg #000899874816 RM 121066051 **OPTICARE 500X3 A 13.78 0o 0o 0o 121066051 \"*OPTICARE 500X3 ^ 13.78 121066051 **OPTICARE 500X3 13.78 121066051 *\"OPTICARE 500X3 A 13.78 CO 126093669 GDN PLASTIC BAG 0.20 Cso 121096616 HASK COND335 CHA A 39.01 00 00 0O 121010604 COUNTERPAIN 30G < 8.88 121002847 SALONPAS 1x10S A 5.00 SUBTOTAL 108.21 TOTAL (GST INCL) 108.21 CASH 110.00 ROUNDING ADJUSTMENTS 0.01- CHANGE DUE 1.80 YOU SAVINGS FOR TODAY 22.99 GST - Rate --GSt Excl —- GSt Amt Co 6% 102.08 6.13 A Promo price items Thank You For Shopping At Guardian All Amounts Are in RM Goods sold are non-refundable. All exchanges and returns including Guardian brand products must be made within 7days with original receipts and product in original condition. St:8541 Ctr3 ID:3006 TaxInv:18742 21:52 16/08/17",
+        "gt_similarity": 51,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 70.2
+    }
+  },
+  "errors": []
+}

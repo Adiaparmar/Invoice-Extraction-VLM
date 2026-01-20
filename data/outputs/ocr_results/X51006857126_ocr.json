@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006857126.jpg",
+  "image_name": "X51006857126.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 54,
+    "extracted_fields": {
+      "date": "28/07/17",
+      "total": null,
+      "tax": null,
+      "company": "SKL DAMANSARA ENTERPRISE",
+      "address": "001327053-U (GST ID No : 000784498688) 69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA"
+    },
+    "full_text_length": 574
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SKL DAMANSARA ENTERPRISE",
+        "ocr_value": "SKL DAMANSARA ENTERPRISE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "28/07/17",
+        "ocr_value": "28/07/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "28.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR.",
+        "ocr_value": "001327053-U (GST ID No : 000784498688) 69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA",
+        "gt_similarity": 91,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 58.2
+    }
+  },
+  "errors": []
+}

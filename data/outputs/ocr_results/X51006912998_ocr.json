@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006912998.jpg",
+  "image_name": "X51006912998.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 45,
+    "extracted_fields": {
+      "date": "08-05-2018",
+      "total": null,
+      "tax": null,
+      "company": "BHPetrol Permas Jaya 2",
+      "address": "2 •• LOT PTD 101051 Jalan Permas 10/10 81750 Masai, Johor 7 PREPAY CHIT NUMBER 44961 THIS IS NOT A RECEIPT A Tax Invoice will be issued upon the completion of the sale transaction u 08-05-2018 08:17:16 Cashier: 465 Transaction No: 1-546045 Item U\\Price Qnty Amount PPF P7 1.000 50 50.00 TOTAL AMOUNT CASH RM 50.00 * Thank You For Shopping At BHPetromart Customer Service 1-300-22-2828 π $ A 4 o * t * \". ** * i : 1 ."
+    },
+    "full_text_length": 441
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BHPETROL PERMAS JAYA 2",
+        "ocr_value": "BHPetrol Permas Jaya 2",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "08-05-2018",
+        "ocr_value": "08-05-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 50.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT PTD 101051 JALAN PERMAS 10/10 81750 MASAI, JOHOR",
+        "ocr_value": "2 •• LOT PTD 101051 Jalan Permas 10/10 81750 Masai, Johor 7 PREPAY CHIT NUMBER 44961 THIS IS NOT A RECEIPT A Tax Invoice will be issued upon the completion of the sale transaction u 08-05-2018 08:17:16 Cashier: 465 Transaction No: 1-546045 Item U\\Price Qnty Amount PPF P7 1.000 50 50.00 TOTAL AMOUNT CASH RM 50.00 * Thank You For Shopping At BHPetromart Customer Service 1-300-22-2828 π $ A 4 o * t * \". ** * i : 1 .",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

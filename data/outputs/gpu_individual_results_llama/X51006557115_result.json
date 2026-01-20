@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51006557115.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Gardenia Bakeries (KL) Sdn Bhd",
+      "date": "02/10/2017",
+      "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+      "total": "35.58",
+      "tax": "1.23",
+      "category": "Supplies",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Gardenia Bakeries (KL) Sdn Bhd\n*   **Date:** 02/10/2017\n*   **Address:** Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor\n*   **Total:** 35.58\n*   **Tax:** 1.23\n*   **Category:** Supplies\n*   **Items:**\n\n    *   **O.C. White**\n        *   **Quantity:** 2.13\n        *   **Unit Price:** 2.13\n        *   **Total:** 2.13\n    *   **Wholemeal**\n        *   **Quantity:** 2.78\n        *   **Unit Price:** 2.78\n        *   **Total:** 2.78\n    *   **O.C. Jumbo**\n        *   **Quantity:** 2.97\n        *   **Unit Price:** 2.97\n        *   **Total:** 2.97\n    *   **Delicia-B/Scotch**\n        *   **Quantity:** 3.72\n        *   **Unit Price:** 3.72\n        *   **Total:** 3.72\n    *   **Cr-Choclt**\n        *   **Quantity:** 0.72\n        *   **Unit Price:** 0.72\n        *   **Total:** 0.72\n    *   **Cr-B' Scotch**\n        *   **Quantity:** 0.72\n        *   **Unit Price:** 0.72\n        *   **Total:** 0.72",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 35.58,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gardenia Bakeries (KL) Sdn Bhd",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/10/2017",
+        "ground_truth": "02/10/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "35.58",
+        "ground_truth": "35.58",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.23",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gardenia Bakeries (KL) Sdn Bhd",
+    "date": "02/10/2017",
+    "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+    "total": "35.58",
+    "tax": "1.23",
+    "category": "supplies",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

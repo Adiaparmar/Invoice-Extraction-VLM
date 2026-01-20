@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005741929.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "MYMYDIN SDN BHD",
+      "date": "15/01/2018",
+      "address": "NO 13, 15, 17 & 19 JALAN NOVA Q-U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALAM SELANGOR DARUL EHSAN",
+      "total": "5.50",
+      "tax": "0.31",
+      "category": "retail",
+      "items": [
+        {
+          "name": "EVEREADY BAT S/H/D 1212BP4 AAAEA",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"MYMYDIN SDN BHD\",\n  \"date\": \"15/01/2018\",\n  \"address\": \"NO 13, 15, 17 & 19 JALAN NOVA Q-U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALAM SELANGOR DARUL EHSAN\",\n  \"total\": \"5.50\",\n  \"tax\": \"0.31\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"EVEREADY BAT S/H/D 1212BP4 AAAEA\",\n      \"quantity\": 1,\n      \"unit_price\": 5.50,\n      \"total\": 5.50\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "EVEREADY BAT S/H/D 1212BP4 AAAEA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "calculated_total": 5.5,
+    "invoice_total": 5.5,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MYMYDIN SDN BHD",
+        "ground_truth": "MY MYDIN SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "15/01/2018",
+        "ground_truth": "15/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "5.50",
+        "ground_truth": "5.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.31",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 13, 15, 17 & 19 JALAN NOVA Q-U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALAM SELANGOR DARUL EHSAN",
+        "ground_truth": "NO 13, 15, 17 & 19 JALAN NOVA Q U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALA SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MYMYDIN SDN BHD",
+    "date": "15/01/2018",
+    "address": "NO 13, 15, 17 & 19 JALAN NOVA Q-U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALAM SELANGOR DARUL EHSAN",
+    "total": "5.50",
+    "tax": "0.31",
+    "category": "retail",
+    "items": [
+      {
+        "name": "EVEREADY BAT S/H/D 1212BP4 AAAEA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 5.5
+  }
+}

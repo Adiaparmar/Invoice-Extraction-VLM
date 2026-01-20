@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51008030561.jpg",
+  "image_name": "X51008030561.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "09-04-2018",
+      "total": "17.60",
+      "tax": null,
+      "company": "restoran Wan Sheng",
+      "address": "60 3.20 SR Chesterfield (Red) 1 x 12.00 12.00 SR Take Away 1 x 0.20 0.20 SR Total QTY: 5 Total (Excluding GST): 16.61 GST payable (6%): 0.99 Total (Inclusive of GST): 17.60 TOTAL : 17.60 CASH : 17.60 GST Summary Amount(RM) Tax(RM) SR ( 6%) 16.61 0.99"
+    },
+    "full_text_length": 541
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": "restoran Wan Sheng",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09-04-2018",
+        "ocr_value": "09-04-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "17.60",
+        "ocr_value": "17.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": "60 3.20 SR Chesterfield (Red) 1 x 12.00 12.00 SR Take Away 1 x 0.20 0.20 SR Total QTY: 5 Total (Excluding GST): 16.61 GST payable (6%): 0.99 Total (Inclusive of GST): 17.60 TOTAL : 17.60 CASH : 17.60 GST Summary Amount(RM) Tax(RM) SR ( 6%) 16.61 0.99",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 66.6
+    }
+  },
+  "errors": []
+}

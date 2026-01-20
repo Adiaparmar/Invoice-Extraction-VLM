@@ -1,0 +1,217 @@
+{
+  "image_path": "data/test/img/X51007846396.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Gerbang Alaf Restaurants Sdn Bhd",
+      "date": "24/06/2018",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": 20.0,
+      "tax": 0.0,
+      "category": "meals",
+      "items": [
+        {
+          "name": "M Hot Choc",
+          "quantity": 1,
+          "unit_price": 7.35,
+          "total": 7.35
+        },
+        {
+          "name": "Eat-In Total (incl GST)",
+          "quantity": 1,
+          "unit_price": 7.35,
+          "total": 7.35
+        },
+        {
+          "name": "Cash Tendered",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        },
+        {
+          "name": "Change",
+          "quantity": 1,
+          "unit_price": 12.65,
+          "total": 12.65
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Gerbang Alaf Restaurants Sdn Bhd\", \"date\": \"24/06/2018\", \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor\", \"total\": 20.00, \"tax\": 0.00, \"category\": \"meals\", \"items\": [ { \"name\": \"M Hot Choc\", \"quantity\": 1, \"unit_price\": 7.35, \"total\": 7.35 }, { \"name\": \"Eat-In Total (incl GST)\", \"quantity\": 1, \"unit_price\": 7.35, \"total\": 7.35 }, { \"name\": \"Cash Tendered\", \"quantity\": 1, \"unit_price\": 20.00, \"total\": 20.00 }, { \"name\": \"Change\", \"quantity\": 1, \"unit_price\": 12.65, \"total\": 12.65 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "M Hot Choc",
+        "quantity": 1.0,
+        "unit_price": 7.35,
+        "total": 7.35,
+        "valid": true,
+        "calculated_total": 7.35
+      },
+      {
+        "name": "Eat-In Total (incl GST)",
+        "quantity": 1.0,
+        "unit_price": 7.35,
+        "total": 7.35,
+        "valid": true,
+        "calculated_total": 7.35
+      },
+      {
+        "name": "Cash Tendered",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "Change",
+        "quantity": 1.0,
+        "unit_price": 12.65,
+        "total": 12.65,
+        "valid": true,
+        "calculated_total": 12.65
+      }
+    ],
+    "calculated_total": 47.35,
+    "invoice_total": 20.0,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 27.35,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "24/06/2018",
+        "ground_truth": "24/06/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 20.0,
+        "ground_truth": "7.35",
+        "ocr_value": null,
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gerbang Alaf Restaurants Sdn Bhd",
+    "date": "24/06/2018",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": 20.0,
+    "tax": 0.0,
+    "category": "meals",
+    "items": [
+      {
+        "name": "M Hot Choc",
+        "quantity": 1.0,
+        "unit_price": 7.35,
+        "total": 7.35,
+        "valid": true,
+        "calculated_total": 7.35
+      },
+      {
+        "name": "Eat-In Total (incl GST)",
+        "quantity": 1.0,
+        "unit_price": 7.35,
+        "total": 7.35,
+        "valid": true,
+        "calculated_total": 7.35
+      },
+      {
+        "name": "Cash Tendered",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "Change",
+        "quantity": 1.0,
+        "unit_price": 12.65,
+        "total": 12.65,
+        "valid": true,
+        "calculated_total": 12.65
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 47.35
+  }
+}

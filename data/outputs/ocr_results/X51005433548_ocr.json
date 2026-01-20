@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005433548.jpg",
+  "image_name": "X51005433548.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 54,
+    "extracted_fields": {
+      "date": "03/03/18",
+      "total": "33.80",
+      "tax": "0.77",
+      "company": "- PASAR MINI JIN SENG",
+      "address": "07-3874904 (CO. NO. JM0195368-D) (GST NO. 000150511616) TAXINV:001-1541798 03/03/18 Cashier : CASHIER VEGETABLES 16.00 ZRL TELUR / TELUR NASIN 2.40 ZRL 1 1 VEGETABLES 1.80 ZRL 1 GL STEWED PORK 256G 6.80 SR BOTAN IKAN SARDIN 425G 6.80 SR 7 Iten Count 5 SUBTOTAL: 33.80 TL:RM 33.80 6% GST 0.77 Payment Details CASH 50,00 CASH CHANGE 16.20 03/03/18 10:18 #001-1541798# CASHIER GST Summary Amount(RM) Tax(RM) SR (@6%) 13.60 0.77 ZRI. (80%) 20.20 0.00 Thank you Please come again GOODS SOLD ARE NOT REFUNDABLE"
+    },
+    "full_text_length": 604
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PASAR MINI JIN SENG",
+        "ocr_value": "- PASAR MINI JIN SENG",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03/03/18",
+        "ocr_value": "03/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "33.80",
+        "ocr_value": "33.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.77",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",
+        "ocr_value": "07-3874904 (CO. NO. JM0195368-D) (GST NO. 000150511616) TAXINV:001-1541798 03/03/18 Cashier : CASHIER VEGETABLES 16.00 ZRL TELUR / TELUR NASIN 2.40 ZRL 1 1 VEGETABLES 1.80 ZRL 1 GL STEWED PORK 256G 6.80 SR BOTAN IKAN SARDIN 425G 6.80 SR 7 Iten Count 5 SUBTOTAL: 33.80 TL:RM 33.80 6% GST 0.77 Payment Details CASH 50,00 CASH CHANGE 16.20 03/03/18 10:18 #001-1541798# CASHIER GST Summary Amount(RM) Tax(RM) SR (@6%) 13.60 0.77 ZRI. (80%) 20.20 0.00 Thank you Please come again GOODS SOLD ARE NOT REFUNDABLE",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 66.8
+    }
+  },
+  "errors": []
+}

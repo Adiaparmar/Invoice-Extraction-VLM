@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006857540.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Becon Enterprise Sdn Bhd",
+      "date": "13-11-2017",
+      "address": "Damansara Utama Outlet No. 41G, Jln SS21/60, Damansara Utama, 47400 PJ, Selangor.",
+      "total": 270.1,
+      "tax": 15.28,
+      "category": "retail",
+      "items": [
+        {
+          "name": "H/COVER F/SCAP BOOK 300PGS (NN) HFC309/HFC",
+          "quantity": 3,
+          "unit_price": 21.6,
+          "total": 21.6
+        },
+        {
+          "name": "TACK-IT 120pcs F/CASTELL 75GMS 187092/7057",
+          "quantity": 1,
+          "unit_price": 5.7,
+          "total": 5.7
+        },
+        {
+          "name": "NOTE BOOK SPIRAL 202 CROWN",
+          "quantity": 2,
+          "unit_price": 2.8,
+          "total": 2.8
+        },
+        {
+          "name": "DEAL074#5 REAMS IK PLUS Simili Paper A4 80",
+          "quantity": 4,
+          "unit_price": 60.0,
+          "total": 240.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Becon Enterprise Sdn Bhd\", \"date\": \"13-11-2017\", \"address\": \"Damansara Utama Outlet No. 41G, Jln SS21/60, Damansara Utama, 47400 PJ, Selangor.\", \"total\": 270.10, \"tax\": 15.28, \"category\": \"retail\", \"items\": [ { \"name\": \"H/COVER F/SCAP BOOK 300PGS (NN) HFC309/HFC\", \"quantity\": 3, \"unit_price\": 21.60, \"total\": 21.60 }, { \"name\": \"TACK-IT 120pcs F/CASTELL 75GMS 187092/7057\", \"quantity\": 1, \"unit_price\": 5.70, \"total\": 5.70 }, { \"name\": \"NOTE BOOK SPIRAL 202 CROWN\", \"quantity\": 2, \"unit_price\": 2.80, \"total\": 2.80 }, { \"name\": \"DEAL074#5 REAMS IK PLUS Simili Paper A4 80\", \"quantity\": 4, \"unit_price\": 60.00, \"total\": 240.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "H/COVER F/SCAP BOOK 300PGS (NN) HFC309/HFC",
+        "quantity": 3.0,
+        "unit_price": 21.6,
+        "total": 21.6,
+        "valid": false,
+        "calculated_total": 64.8
+      },
+      {
+        "name": "TACK-IT 120pcs F/CASTELL 75GMS 187092/7057",
+        "quantity": 1.0,
+        "unit_price": 5.7,
+        "total": 5.7,
+        "valid": true,
+        "calculated_total": 5.7
+      },
+      {
+        "name": "NOTE BOOK SPIRAL 202 CROWN",
+        "quantity": 2.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": false,
+        "calculated_total": 5.6
+      },
+      {
+        "name": "DEAL074#5 REAMS IK PLUS Simili Paper A4 80",
+        "quantity": 4.0,
+        "unit_price": 60.0,
+        "total": 240.0,
+        "valid": true,
+        "calculated_total": 240.0
+      }
+    ],
+    "calculated_total": 270.1,
+    "invoice_total": 270.1,
+    "totals_match": true,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Becon Enterprise Sdn Bhd",
+        "ground_truth": "BECON ENTERPRISE SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "13-11-2017",
+        "ground_truth": "13-11-2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 270.1,
+        "ground_truth": "270.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 15.28,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Damansara Utama Outlet No. 41G, Jln SS21/60, Damansara Utama, 47400 PJ, Selangor.",
+        "ground_truth": "NO.41G, JLN SS21/60, DAMANSARA UTAMA, 47400 PJ, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Becon Enterprise Sdn Bhd",
+    "date": "13-11-2017",
+    "address": "Damansara Utama Outlet No. 41G, Jln SS21/60, Damansara Utama, 47400 PJ, Selangor.",
+    "total": 270.1,
+    "tax": 15.28,
+    "category": "retail",
+    "items": [
+      {
+        "name": "H/COVER F/SCAP BOOK 300PGS (NN) HFC309/HFC",
+        "quantity": 3.0,
+        "unit_price": 21.6,
+        "total": 21.6,
+        "valid": false,
+        "calculated_total": 64.8
+      },
+      {
+        "name": "TACK-IT 120pcs F/CASTELL 75GMS 187092/7057",
+        "quantity": 1.0,
+        "unit_price": 5.7,
+        "total": 5.7,
+        "valid": true,
+        "calculated_total": 5.7
+      },
+      {
+        "name": "NOTE BOOK SPIRAL 202 CROWN",
+        "quantity": 2.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": false,
+        "calculated_total": 5.6
+      },
+      {
+        "name": "DEAL074#5 REAMS IK PLUS Simili Paper A4 80",
+        "quantity": 4.0,
+        "unit_price": 60.0,
+        "total": 240.0,
+        "valid": true,
+        "calculated_total": 240.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": true,
+    "calculated_total": 270.1
+  }
+}

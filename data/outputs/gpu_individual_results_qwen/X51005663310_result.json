@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51005663310.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "LIM SENG THO HARDWARE TRADING",
+      "date": "09/02/2018",
+      "address": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+      "total": "8.40",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "BEG GUNI",
+          "quantity": 12,
+          "unit_price": 0.7,
+          "total": 8.4
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"LIM SENG THO HARDWARE TRADING\",\n  \"date\": \"09/02/2018\",\n  \"address\": \"NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA\",\n  \"total\": \"8.40\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"BEG GUNI\",\n      \"quantity\": 12,\n      \"unit_price\": 0.70,\n      \"total\": 8.40\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "BEG GUNI",
+        "quantity": 12.0,
+        "unit_price": 0.7,
+        "total": 8.4,
+        "valid": true,
+        "calculated_total": 8.4
+      }
+    ],
+    "calculated_total": 8.4,
+    "invoice_total": 8.4,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "LIM SENG THO HARDWARE TRADING",
+        "ground_truth": "LIM SENG THO HARDWARE TRADING",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/02/2018",
+        "ground_truth": "09/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "8.40",
+        "ground_truth": "8.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+        "ground_truth": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "LIM SENG THO HARDWARE TRADING",
+    "date": "09/02/2018",
+    "address": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+    "total": "8.40",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "BEG GUNI",
+        "quantity": 12.0,
+        "unit_price": 0.7,
+        "total": 8.4,
+        "valid": true,
+        "calculated_total": 8.4
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 8.4
+  }
+}

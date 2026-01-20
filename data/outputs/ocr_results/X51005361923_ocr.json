@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005361923.jpg",
+  "image_name": "X51005361923.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 41,
+    "extracted_fields": {
+      "date": "02/01/2018",
+      "total": null,
+      "tax": null,
+      "company": "SWC ENTERPRISE SDN BHD",
+      "address": "20 Total Qty : TOTAL AMOUNT 4.20 CASH 50.20 CHANGE 46.00 GSt @6%6 Induded In Total 0 . 24 Thank You ! Please Come Again ! Goods Sold Only Exchangable Within 3 Days ! 5 20 022O562KA096042526R0060 I T −"
+    },
+    "full_text_length": 466
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SWC ENTERPRISE SDN BHD",
+        "ocr_value": "SWC ENTERPRISE SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/01/2018",
+        "ocr_value": "02/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "4.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "8 & 10, JALAN IJOK PERMAI 1, PUSAT NIAGA IJOK PERMAI, 48000 IJOK, SELANGOR.",
+        "ocr_value": "20 Total Qty : TOTAL AMOUNT 4.20 CASH 50.20 CHANGE 46.00 GSt @6%6 Induded In Total 0 . 24 Thank You ! Please Come Again ! Goods Sold Only Exchangable Within 3 Days ! 5 20 022O562KA096042526R0060 I T −",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.0
+    }
+  },
+  "errors": []
+}

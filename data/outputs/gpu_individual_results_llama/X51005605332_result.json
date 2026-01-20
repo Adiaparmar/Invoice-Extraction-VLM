@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005605332.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Popular Book Co. (M) Sdn Bhd",
+      "date": "14/03/18",
+      "address": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+      "total": 7.95,
+      "tax": 0.45,
+      "category": "retail",
+      "items": [
+        {
+          "name": "CBE Rubber Band200gm",
+          "quantity": 1,
+          "unit_price": 7.95,
+          "total": 7.95
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Popular Book Co. (M) Sdn Bhd\", \"date\": \"14/03/18\", \"address\": \"No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia\", \"total\": 7.95, \"tax\": 0.45, \"category\": \"retail\", \"items\": [ { \"name\": \"CBE Rubber Band200gm\", \"quantity\": 1, \"unit_price\": 7.95, \"total\": 7.95 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CBE Rubber Band200gm",
+        "quantity": 1.0,
+        "unit_price": 7.95,
+        "total": 7.95,
+        "valid": true,
+        "calculated_total": 7.95
+      }
+    ],
+    "calculated_total": 7.95,
+    "invoice_total": 7.95,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Popular Book Co. (M) Sdn Bhd",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "14/03/18",
+        "ground_truth": "14/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 7.95,
+        "ground_truth": "7.95",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.45,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Popular Book Co. (M) Sdn Bhd",
+    "date": "14/03/18",
+    "address": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+    "total": 7.95,
+    "tax": 0.45,
+    "category": "retail",
+    "items": [
+      {
+        "name": "CBE Rubber Band200gm",
+        "quantity": 1.0,
+        "unit_price": 7.95,
+        "total": 7.95,
+        "valid": true,
+        "calculated_total": 7.95
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 7.95
+  }
+}

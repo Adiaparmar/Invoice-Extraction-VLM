@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006414708.jpg",
+  "image_name": "X51006414708.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 85,
+    "extracted_fields": {
+      "date": "29/04/2018",
+      "total": "91.50",
+      "tax": null,
+      "company": "RESTORAN HWA MUI SUTERA SDN BHD",
+      "address": "81300 SKUDAI JOHOR TEL: 607-562 5613 [ GST ID : 001177063424 ] - Table TAX INVOICE 0 15 Inv No : 74865 Cashier : waiter-Waiter Date : 29/04/2018 - 1:65:30 PM Qty Description Total (RM)Tax F BLACK PEPPER 18.90 SR 1 CHEESY CHICKEN CHOP 20.90 SR 1 GRILLED BLACK PEPPER 20.90 SR . KEN CHOP FRIED KUEY TEOW 5. 9.00 SR BUTTER & KAYA TOAST 1 2.40 SR TEA (B) F 3.30 SR 2* APPLE JUICE (ICE) 5 8.80 SR 1 SOURSOP SMOOTHIES 7.30 SR Total Amt Incl. @ GST 6% : 91.50 ¸ Rounding Adjustment 0.00 TOTAL 91.50 CASH 101.50 Change Returned 10.00- Item Count : 8 $ GST Summary Arnount (RM) Tax (RM) SR 6% 86.32 5.18 4 11 - * * , •• + *5 1 on 4"
+    },
+    "full_text_length": 715
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN HWA MUI SUTERA SDN BHD",
+        "ocr_value": "RESTORAN HWA MUI SUTERA SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29/04/2018",
+        "ocr_value": "29/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "91.50",
+        "ocr_value": "91.50",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "50,JALAN SUTERA TANJUNG 5/4 TAMAN SUTERA UTAMA, 81300 SKUDAI ,JOHOR",
+        "ocr_value": "81300 SKUDAI JOHOR TEL: 607-562 5613 [ GST ID : 001177063424 ] - Table TAX INVOICE 0 15 Inv No : 74865 Cashier : waiter-Waiter Date : 29/04/2018 - 1:65:30 PM Qty Description Total (RM)Tax F BLACK PEPPER 18.90 SR 1 CHEESY CHICKEN CHOP 20.90 SR 1 GRILLED BLACK PEPPER 20.90 SR . KEN CHOP FRIED KUEY TEOW 5. 9.00 SR BUTTER & KAYA TOAST 1 2.40 SR TEA (B) F 3.30 SR 2* APPLE JUICE (ICE) 5 8.80 SR 1 SOURSOP SMOOTHIES 7.30 SR Total Amt Incl. @ GST 6% : 91.50 ¸ Rounding Adjustment 0.00 TOTAL 91.50 CASH 101.50 Change Returned 10.00- Item Count : 8 $ GST Summary Arnount (RM) Tax (RM) SR 6% 86.32 5.18 4 11 - * * , •• + *5 1 on 4",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.8
+    }
+  },
+  "errors": []
+}

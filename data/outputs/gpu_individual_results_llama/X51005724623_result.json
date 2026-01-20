@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005724623.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "PAN YEW CH JAN",
+      "date": "08/03/2018",
+      "address": "LOT 276 JALAN BANTING 300 DENAI SELANGOR",
+      "total": 295.0,
+      "tax": 17.7,
+      "category": "retail",
+      "items": [
+        {
+          "name": "SIME",
+          "quantity": 1,
+          "unit_price": 10.5,
+          "total": 10.5
+        },
+        {
+          "name": "PASIR HALUS (D)",
+          "quantity": 2,
+          "unit_price": 65.0,
+          "total": 68.9
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"PAN YEW CH JAN\", \"date\": \"08/03/2018\", \"address\": \"LOT 276 JALAN BANTING 300 DENAI SELANGOR\", \"total\": 295.00, \"tax\": 17.70, \"category\": \"retail\", \"items\": [ { \"name\": \"SIME\", \"quantity\": 1, \"unit_price\": 10.50, \"total\": 10.50 }, { \"name\": \"PASIR HALUS (D)\", \"quantity\": 2, \"unit_price\": 65.00, \"total\": 68.90 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SIME",
+        "quantity": 1.0,
+        "unit_price": 10.5,
+        "total": 10.5,
+        "valid": true,
+        "calculated_total": 10.5
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 2.0,
+        "unit_price": 65.0,
+        "total": 68.9,
+        "valid": false,
+        "calculated_total": 130.0
+      }
+    ],
+    "calculated_total": 79.4,
+    "invoice_total": 295.0,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 215.6,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PAN YEW CH JAN",
+        "ground_truth": "KEDA PAPAN YEW CHJAN",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "08/03/2018",
+        "ground_truth": "08/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 295.0,
+        "ground_truth": "312.70",
+        "ocr_value": null,
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 17.7,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 276 JALAN BANTING 300 DENAI SELANGOR",
+        "ground_truth": "LOT 276 JALAN BANTING 800 DEN SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PAN YEW CH JAN",
+    "date": "08/03/2018",
+    "address": "LOT 276 JALAN BANTING 300 DENAI SELANGOR",
+    "total": 295.0,
+    "tax": 17.7,
+    "category": "retail",
+    "items": [
+      {
+        "name": "SIME",
+        "quantity": 1.0,
+        "unit_price": 10.5,
+        "total": 10.5,
+        "valid": true,
+        "calculated_total": 10.5
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 2.0,
+        "unit_price": 65.0,
+        "total": 68.9,
+        "valid": false,
+        "calculated_total": 130.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 79.4
+  }
+}

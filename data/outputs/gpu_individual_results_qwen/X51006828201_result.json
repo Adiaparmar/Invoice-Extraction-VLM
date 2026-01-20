@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51006828201.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+      "date": "15/12/2017",
+      "address": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+      "total": "39.70",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "ICED CAFE LATTE -R",
+          "quantity": 1,
+          "unit_price": 12.08,
+          "total": 12.08
+        },
+        {
+          "name": "ICED DOUBLE CHOC-S",
+          "quantity": 1,
+          "unit_price": 11.14,
+          "total": 11.14
+        },
+        {
+          "name": "BLACKFOREST CHZ",
+          "quantity": 1,
+          "unit_price": 10.84,
+          "total": 10.84
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.\",\n  \"date\": \"15/12/2017\",\n  \"address\": \"UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR\",\n  \"total\": \"39.70\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"ICED CAFE LATTE -R\", \"quantity\": 1, \"unit_price\": 12.08, \"total\": 12.08},\n    {\"name\": \"ICED DOUBLE CHOC-S\", \"quantity\": 1, \"unit_price\": 11.14, \"total\": 11.14},\n    {\"name\": \"BLACKFOREST CHZ\", \"quantity\": 1, \"unit_price\": 10.84, \"total\": 10.84}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ICED CAFE LATTE -R",
+        "quantity": 1.0,
+        "unit_price": 12.08,
+        "total": 12.08,
+        "valid": true,
+        "calculated_total": 12.08
+      },
+      {
+        "name": "ICED DOUBLE CHOC-S",
+        "quantity": 1.0,
+        "unit_price": 11.14,
+        "total": 11.14,
+        "valid": true,
+        "calculated_total": 11.14
+      },
+      {
+        "name": "BLACKFOREST CHZ",
+        "quantity": 1.0,
+        "unit_price": 10.84,
+        "total": 10.84,
+        "valid": true,
+        "calculated_total": 10.84
+      }
+    ],
+    "calculated_total": 34.06,
+    "invoice_total": 39.7,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 5.640000000000001,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "coffee"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+        "ground_truth": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "15/12/2017",
+        "ground_truth": "15/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "39.70",
+        "ground_truth": "39.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+        "ground_truth": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+    "date": "15/12/2017",
+    "address": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+    "total": "39.70",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "ICED CAFE LATTE -R",
+        "quantity": 1.0,
+        "unit_price": 12.08,
+        "total": 12.08,
+        "valid": true,
+        "calculated_total": 12.08
+      },
+      {
+        "name": "ICED DOUBLE CHOC-S",
+        "quantity": 1.0,
+        "unit_price": 11.14,
+        "total": 11.14,
+        "valid": true,
+        "calculated_total": 11.14
+      },
+      {
+        "name": "BLACKFOREST CHZ",
+        "quantity": 1.0,
+        "unit_price": 10.84,
+        "total": 10.84,
+        "valid": true,
+        "calculated_total": 10.84
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 34.06
+  }
+}

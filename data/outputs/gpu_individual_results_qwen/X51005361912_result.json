@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51005361912.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "TEO HENG STATIONERY & BOOKS",
+      "date": "29/01/2018",
+      "address": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+      "total": "1.05",
+      "tax": "0.06",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CARBON PAPER",
+          "quantity": 2,
+          "unit_price": 0.5,
+          "total": 1.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"TEO HENG STATIONERY & BOOKS\",\n  \"date\": \"29/01/2018\",\n  \"address\": \"NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN\",\n  \"total\": \"1.05\",\n  \"tax\": \"0.06\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CARBON PAPER\",\n      \"quantity\": 2,\n      \"unit_price\": 0.50,\n      \"total\": 1.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CARBON PAPER",
+        "quantity": 2.0,
+        "unit_price": 0.5,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      }
+    ],
+    "calculated_total": 1.0,
+    "invoice_total": 1.05,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.050000000000000044,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "TEO HENG STATIONERY & BOOKS",
+        "ground_truth": "TEO HENG STATIONERY & BOOKS",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "29/01/2018",
+        "ground_truth": "29/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "1.05",
+        "ground_truth": "1.05",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.06",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+        "ground_truth": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "TEO HENG STATIONERY & BOOKS",
+    "date": "29/01/2018",
+    "address": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+    "total": "1.05",
+    "tax": "0.06",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CARBON PAPER",
+        "quantity": 2.0,
+        "unit_price": 0.5,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 1.0
+  }
+}

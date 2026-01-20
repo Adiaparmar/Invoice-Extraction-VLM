@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006556610.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "PINGHWAI TRADING SDN BHD",
+      "date": "22/08/2017",
+      "address": "NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR",
+      "total": "393.00",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "UDANG KERING",
+          "quantity": 20,
+          "unit_price": 16.0,
+          "total": 320.0
+        },
+        {
+          "name": "FISH MAW (SWIMMING BLADDER)",
+          "quantity": 1,
+          "unit_price": 73.0,
+          "total": 73.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"PINGHWAI TRADING SDN BHD\",\n  \"date\": \"22/08/2017\",\n  \"address\": \"NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR\",\n  \"total\": \"393.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"UDANG KERING\",\n      \"quantity\": 20,\n      \"unit_price\": 16.00,\n      \"total\": 320.00\n    },\n    {\n      \"name\": \"FISH MAW (SWIMMING BLADDER)\",\n      \"quantity\": 1,\n      \"unit_price\": 73.00,\n      \"total\": 73.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "UDANG KERING",
+        "quantity": 20.0,
+        "unit_price": 16.0,
+        "total": 320.0,
+        "valid": true,
+        "calculated_total": 320.0
+      },
+      {
+        "name": "FISH MAW (SWIMMING BLADDER)",
+        "quantity": 1.0,
+        "unit_price": 73.0,
+        "total": 73.0,
+        "valid": true,
+        "calculated_total": 73.0
+      }
+    ],
+    "calculated_total": 393.0,
+    "invoice_total": 393.0,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PINGHWAI TRADING SDN BHD",
+        "ground_truth": "PINGHWAI TRADING SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/08/2017",
+        "ground_truth": "22/08/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "393.00",
+        "ground_truth": "393.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR",
+        "ground_truth": "NO.2, JALAN METRO PERDANA TIMUR 11. KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG. 52100 KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PINGHWAI TRADING SDN BHD",
+    "date": "22/08/2017",
+    "address": "NO.2, JALAN METRO PERDANA TIMUR 11, KEPONG ENTERPRENUERS PARK, OFF JALAN KEPONG, 52100 KUALA LUMPUR",
+    "total": "393.00",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "UDANG KERING",
+        "quantity": 20.0,
+        "unit_price": 16.0,
+        "total": 320.0,
+        "valid": true,
+        "calculated_total": 320.0
+      },
+      {
+        "name": "FISH MAW (SWIMMING BLADDER)",
+        "quantity": 1.0,
+        "unit_price": 73.0,
+        "total": 73.0,
+        "valid": true,
+        "calculated_total": 73.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 393.0
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005361923.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SWC ENTERPRISE SDN BHD",
+      "date": "02/01/2018",
+      "address": "B & 10, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, 48000 Ijok, Selangor.",
+      "total": 50.2,
+      "tax": 0.24,
+      "category": "retail",
+      "items": [
+        {
+          "name": "5X8 500G (1X60)",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "5X8 500G",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"SWC ENTERPRISE SDN BHD\", \"date\": \"02/01/2018\", \"address\": \"B & 10, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, 48000 Ijok, Selangor.\", \"total\": 50.20, \"tax\": 0.24, \"category\": \"retail\", \"items\": [ { \"name\": \"5X8 500G (1X60)\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20 }, { \"name\": \"5X8 500G\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "5X8 500G (1X60)",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "5X8 500G",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      }
+    ],
+    "calculated_total": 8.4,
+    "invoice_total": 50.2,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 41.800000000000004,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SWC ENTERPRISE SDN BHD",
+        "ground_truth": "SWC ENTERPRISE SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/01/2018",
+        "ground_truth": "02/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 50.2,
+        "ground_truth": "4.20",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.24,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "B & 10, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, 48000 Ijok, Selangor.",
+        "ground_truth": "8 & 10, JALAN IJOK PERMAI 1, PUSAT NIAGA IJOK PERMAI, 48000 IJOK, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 69.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SWC ENTERPRISE SDN BHD",
+    "date": "02/01/2018",
+    "address": "B & 10, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, 48000 Ijok, Selangor.",
+    "total": 50.2,
+    "tax": 0.24,
+    "category": "retail",
+    "items": [
+      {
+        "name": "5X8 500G (1X60)",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "5X8 500G",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 8.4
+  }
+}

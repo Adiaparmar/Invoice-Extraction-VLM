@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005705729.jpg",
+  "image_name": "X51005705729.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 64,
+    "extracted_fields": {
+      "date": "13/10/2017",
+      "total": "89.26",
+      "tax": "5.36",
+      "company": "ASO ELECTRICAL TRADING SDN BHD",
+      "address": "51313091 FAX : 03-51215716 GST NO : 000683900928 TAX INVOICE Bill To : Receipt#: CS00088810 Salesperson: Date: 13/10/2017 Cashier: USER Time: 11:37:00 (GST) Item (GST) Qty RSP RSP 101861 Amount 10 1.43 1.51 15.12 SR: CABLE LUG 50MM(M10) 107645 1 75.00 79.50 SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM 79.50 TOT QTY: 11 94.62 (Excluded GsT) Sub Total : 89.26 Discount : 0.00 Total GST : 5.36 Rounding : -0.0:2 Total 94.60 CASH : 100.00 Change : 5.40 GST SUMMARY Tax Code % Amount SR GST 6 89.26 5.33 Total : 89.26 5.36 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 706
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ASO ELECTRICAL TRADING SDN BHD",
+        "ocr_value": "ASO ELECTRICAL TRADING SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/10/2017",
+        "ocr_value": "13/10/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "94.60",
+        "ocr_value": "89.26",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "5.36",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.",
+        "ocr_value": "51313091 FAX : 03-51215716 GST NO : 000683900928 TAX INVOICE Bill To : Receipt#: CS00088810 Salesperson: Date: 13/10/2017 Cashier: USER Time: 11:37:00 (GST) Item (GST) Qty RSP RSP 101861 Amount 10 1.43 1.51 15.12 SR: CABLE LUG 50MM(M10) 107645 1 75.00 79.50 SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM 79.50 TOT QTY: 11 94.62 (Excluded GsT) Sub Total : 89.26 Discount : 0.00 Total GST : 5.36 Rounding : -0.0:2 Total 94.60 CASH : 100.00 Change : 5.40 GST SUMMARY Tax Code % Amount SR GST 6 89.26 5.33 Total : 89.26 5.36 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 59.2
+    }
+  },
+  "errors": []
+}

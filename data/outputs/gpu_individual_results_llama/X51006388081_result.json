@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006388081.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "KING'S CONFECTIONERY S/B 273500-U (KJ1)",
+      "date": "21/05/17",
+      "address": "NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E.",
+      "total": 30.5,
+      "tax": 3.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "S/R COFFEE",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        },
+        {
+          "name": "S/R CHOCO",
+          "quantity": 2,
+          "unit_price": 5.5,
+          "total": 11.0
+        },
+        {
+          "name": "S/R PANDA",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        },
+        {
+          "name": "S/R VANIL",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"KING'S CONFECTIONERY S/B 273500-U (KJ1)\",\n  \"date\": \"21/05/17\",\n  \"address\": \"NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E.\",\n  \"total\": 30.50,\n  \"tax\": 3.00,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"S/R COFFEE\", \"quantity\": 1, \"unit_price\": 5.50, \"total\": 5.50},\n    {\"name\": \"S/R CHOCO\", \"quantity\": 2, \"unit_price\": 5.50, \"total\": 11.00},\n    {\"name\": \"S/R PANDA\", \"quantity\": 1, \"unit_price\": 5.50, \"total\": 5.50},\n    {\"name\": \"S/R VANIL\", \"quantity\": 1, \"unit_price\": 5.50, \"total\": 5.50}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "S/R COFFEE",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "S/R CHOCO",
+        "quantity": 2.0,
+        "unit_price": 5.5,
+        "total": 11.0,
+        "valid": true,
+        "calculated_total": 11.0
+      },
+      {
+        "name": "S/R PANDA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "S/R VANIL",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "calculated_total": 27.5,
+    "invoice_total": 30.5,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KING'S CONFECTIONERY S/B 273500-U (KJ1)",
+        "ground_truth": "KING'S CONFECTIONERY S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "21/05/17",
+        "ground_truth": "21/05/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 30.5,
+        "ground_truth": "27.50",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 3.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E.",
+        "ground_truth": "NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KING'S CONFECTIONERY S/B 273500-U (KJ1)",
+    "date": "21/05/17",
+    "address": "NO. 20-A1, JALAN SS6/3, KELANA JAYA, 47301 PETALING JAYA SELANGOR D.E.",
+    "total": 30.5,
+    "tax": 3.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "S/R COFFEE",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "S/R CHOCO",
+        "quantity": 2.0,
+        "unit_price": 5.5,
+        "total": 11.0,
+        "valid": true,
+        "calculated_total": 11.0
+      },
+      {
+        "name": "S/R PANDA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "S/R VANIL",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 27.5
+  }
+}

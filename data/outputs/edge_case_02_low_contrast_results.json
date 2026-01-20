@@ -1,0 +1,3516 @@
+{
+  "total_processed": 20,
+  "successful": 20,
+  "failed": 0,
+  "success_rate": 100.0,
+  "results": [
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005433556_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "YHM AEON TEBRAU CITY",
+          "date": "11/03/2018",
+          "address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+          "total": "49.70",
+          "tax": "2.80",
+          "category": "meals",
+          "items": [
+            {
+              "name": "FG-A00019 Green Tea",
+              "quantity": 1,
+              "unit_price": 1.5,
+              "total": 1.5
+            },
+            {
+              "name": "FG-Y00030 Yakiniku Bowl R",
+              "quantity": 1,
+              "unit_price": 12.8,
+              "total": 12.8
+            },
+            {
+              "name": "FG-Y00183 Negi Tama Beef Bowl R",
+              "quantity": 2,
+              "unit_price": 15.8,
+              "total": 31.6
+            },
+            {
+              "name": "FG-Y00102 Miso/Wakame+Green Tea",
+              "quantity": 1,
+              "unit_price": 3.8,
+              "total": 3.8
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154225-RA5IvfqYBokjI3aoU2LL",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154225,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"YHM AEON TEBRAU CITY\",\n  \"date\": \"11/03/2018\",\n  \"address\": \"S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.\",\n  \"total\": \"49.70\",\n  \"tax\": \"2.80\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"FG-A00019 Green Tea\",\n      \"quantity\": 1,\n      \"unit_price\": 1.50,\n      \"total\": 1.50\n    },\n    {\n      \"name\": \"FG-Y00030 Yakiniku Bowl R\",\n      \"quantity\": 1,\n      \"unit_price\": 12.80,\n      \"total\": 12.80\n    },\n    {\n      \"name\": \"FG-Y00183 Negi Tama Beef Bowl R\",\n      \"quantity\": 2,\n      \"unit_price\": 15.80,\n      \"total\": 31.60\n    },\n    {\n      \"name\": \"FG-Y00102 Miso/Wakame+Green Tea\",\n      \"quantity\": 1,\n      \"unit_price\": 3.80,\n      \"total\": 3.80\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2705,
+            "completion_tokens": 336,
+            "total_tokens": 3041,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 75,
+        "extracted_fields": {
+          "date": "11/03/2018",
+          "total": null,
+          "tax": "46.90",
+          "company": "YHM Aeon Tebrau City",
+          "address": "002105827328 * TAX INVOICE * Order No. 1000249 11/03/2018 07:09 PM Receipt No.:003-1220845 Pax: 1 Cashier :Cashiar Eat In Iteni Qty U.Price Anount Tax FG-A00019 1 1.50 1.50 SR Green Tea FG-Y00030 1 12.80 12.80 SR Yakiniku Bowl R FG-Y00183 2 15;80 31.60 SR Negi Tama Beef Bowt R FG-Y00102 1 3.80 3.80 SR Miso/Wakame+Green Tea FG-Y00264 1 0.00 0.00 SR Miso Soup SubTotal -= 49.70 Total - 49.70 TOTAL:MYR 49.70 Total Excluded Tax 46.90 2.80 Payment Details Cash 50.00 Cash Change 0.30 Tax Sunmary Tax Code % Amount(MYR) Tax(MYR) SR 6 46.90 2.80 **** Thank You **** Please Come Again."
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "FG-A00019 Green Tea",
+            "quantity": 1.0,
+            "unit_price": 1.5,
+            "total": 1.5,
+            "valid": true,
+            "calculated_total": 1.5
+          },
+          {
+            "name": "FG-Y00030 Yakiniku Bowl R",
+            "quantity": 1.0,
+            "unit_price": 12.8,
+            "total": 12.8,
+            "valid": true,
+            "calculated_total": 12.8
+          },
+          {
+            "name": "FG-Y00183 Negi Tama Beef Bowl R",
+            "quantity": 2.0,
+            "unit_price": 15.8,
+            "total": 31.6,
+            "valid": true,
+            "calculated_total": 31.6
+          },
+          {
+            "name": "FG-Y00102 Miso/Wakame+Green Tea",
+            "quantity": 1.0,
+            "unit_price": 3.8,
+            "total": 3.8,
+            "valid": true,
+            "calculated_total": 3.8
+          }
+        ],
+        "calculated_total": 49.7,
+        "invoice_total": 49.7,
+        "totals_match": true,
+        "item_count": 4,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "YHM AEON TEBRAU CITY",
+        "date": "11/03/2018",
+        "address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+        "total": "49.70",
+        "tax": "2.80",
+        "category": "meals",
+        "items": [
+          {
+            "name": "FG-A00019 Green Tea",
+            "quantity": 1.0,
+            "unit_price": 1.5,
+            "total": 1.5,
+            "valid": true,
+            "calculated_total": 1.5
+          },
+          {
+            "name": "FG-Y00030 Yakiniku Bowl R",
+            "quantity": 1.0,
+            "unit_price": 12.8,
+            "total": 12.8,
+            "valid": true,
+            "calculated_total": 12.8
+          },
+          {
+            "name": "FG-Y00183 Negi Tama Beef Bowl R",
+            "quantity": 2.0,
+            "unit_price": 15.8,
+            "total": 31.6,
+            "valid": true,
+            "calculated_total": 31.6
+          },
+          {
+            "name": "FG-Y00102 Miso/Wakame+Green Tea",
+            "quantity": 1.0,
+            "unit_price": 3.8,
+            "total": 3.8,
+            "valid": true,
+            "calculated_total": 3.8
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 4,
+        "totals_match": true,
+        "calculated_total": 49.7
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005444041_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "BENS INDEPENDENT GROCER SDN. BHD",
+          "date": "08/03/2018",
+          "address": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+          "total": "81.00",
+          "tax": "1.74",
+          "category": "retail",
+          "items": [
+            {
+              "name": "Dole Pineapple Pcs",
+              "quantity": 3,
+              "unit_price": 7.9,
+              "total": 23.7
+            },
+            {
+              "name": "Farmhouse Fresh Milk Twin Pack 2x1L",
+              "quantity": 1,
+              "unit_price": 19.9,
+              "total": 19.9
+            },
+            {
+              "name": "Fresh Cut Honey",
+              "quantity": 3,
+              "unit_price": 8.9,
+              "total": 26.7
+            },
+            {
+              "name": "Nestle Bliss Yog Drink Strawberry 700g",
+              "quantity": 1,
+              "unit_price": 5.8,
+              "total": 5.8
+            },
+            {
+              "name": "Vitagen Assorted 5x125ml",
+              "quantity": 1,
+              "unit_price": 4.9,
+              "total": 4.9
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154251-koXKZ825hUpPhIjjxeb2",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154252,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"BENS INDEPENDENT GROCER SDN. BHD\",\n  \"date\": \"08/03/2018\",\n  \"address\": \"LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR\",\n  \"total\": \"81.00\",\n  \"tax\": \"1.74\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"Dole Pineapple Pcs\",\n      \"quantity\": 3,\n      \"unit_price\": 7.90,\n      \"total\": 23.70\n    },\n    {\n      \"name\": \"Farmhouse Fresh Milk Twin Pack 2x1L\",\n      \"quantity\": 1,\n      \"unit_price\": 19.90,\n      \"total\": 19.90\n    },\n    {\n      \"name\": \"Fresh Cut Honey\",\n      \"quantity\": 3,\n      \"unit_price\": 8.90,\n      \"total\": 26.70\n    },\n    {\n      \"name\": \"Nestle Bliss Yog Drink Strawberry 700g\",\n      \"quantity\": 1,\n      \"unit_price\": 5.80,\n      \"total\": 5.80\n    },\n    {\n      \"name\": \"Vitagen Assorted 5x125ml\",\n      \"quantity\": 1,\n      \"unit_price\": 4.90,\n      \"total\": 4.90\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2604,
+            "completion_tokens": 353,
+            "total_tokens": 2957,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 65,
+        "extracted_fields": {
+          "date": "08/03/18",
+          "total": "81.00",
+          "tax": null,
+          "company": "B.I.G.",
+          "address": "03-2093 7358 | F: 03-2093 7359 (GST REG NO 000243941376) Tax Invoice : BAT01201803080169 08/03/18 Cashier : Sharol N 18:20:41 Dole Pineapple Pcs 8809069300708 7.90*3 23.70 Z Farmhouse Fresh Milk Twin Pack 2x1L 9556040440548 19.90*1 19.90 S Fresh Cut Hone kfruit Peeled 400g 1430018201 8.90*3 26.70 Z Nestle Bliss Yog Drink Strawberry 7o0g 9556001030290 5.80*1 5.80 S Vitagen Assorted 5x125ml 9557305000118 4.90*1 4.90 S Item 5 Total with GST @ 6% 81.00 Qty 9 Rounding 0.00 Total Saving 0.00 Total 81.00 Tender Pmpc (debit) 0012 App: 578149 81.00 Change 0.00 GST Analysis Goods Tax Amount S = 6% 28.86 1.74 Z = 0% 50.40 0.00 BIG.COM.MY FACEBOOK.COM/THEBIGGROUP EXCHANGE & REFUND MAY BE ALLOWED WITHIN 3 DAYS WITH ORIGINAL TAX INVOICE THANK YOU, PLEASE COME AGAIN BAT01201803080169"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "Dole Pineapple Pcs",
+            "quantity": 3.0,
+            "unit_price": 7.9,
+            "total": 23.7,
+            "valid": true,
+            "calculated_total": 23.7
+          },
+          {
+            "name": "Farmhouse Fresh Milk Twin Pack 2x1L",
+            "quantity": 1.0,
+            "unit_price": 19.9,
+            "total": 19.9,
+            "valid": true,
+            "calculated_total": 19.9
+          },
+          {
+            "name": "Fresh Cut Honey",
+            "quantity": 3.0,
+            "unit_price": 8.9,
+            "total": 26.7,
+            "valid": true,
+            "calculated_total": 26.7
+          },
+          {
+            "name": "Nestle Bliss Yog Drink Strawberry 700g",
+            "quantity": 1.0,
+            "unit_price": 5.8,
+            "total": 5.8,
+            "valid": true,
+            "calculated_total": 5.8
+          },
+          {
+            "name": "Vitagen Assorted 5x125ml",
+            "quantity": 1.0,
+            "unit_price": 4.9,
+            "total": 4.9,
+            "valid": true,
+            "calculated_total": 4.9
+          }
+        ],
+        "calculated_total": 81.0,
+        "invoice_total": 81.0,
+        "totals_match": true,
+        "item_count": 5,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "retail",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "BENS INDEPENDENT GROCER SDN. BHD",
+        "date": "08/03/2018",
+        "address": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+        "total": "81.00",
+        "tax": "1.74",
+        "category": "retail",
+        "items": [
+          {
+            "name": "Dole Pineapple Pcs",
+            "quantity": 3.0,
+            "unit_price": 7.9,
+            "total": 23.7,
+            "valid": true,
+            "calculated_total": 23.7
+          },
+          {
+            "name": "Farmhouse Fresh Milk Twin Pack 2x1L",
+            "quantity": 1.0,
+            "unit_price": 19.9,
+            "total": 19.9,
+            "valid": true,
+            "calculated_total": 19.9
+          },
+          {
+            "name": "Fresh Cut Honey",
+            "quantity": 3.0,
+            "unit_price": 8.9,
+            "total": 26.7,
+            "valid": true,
+            "calculated_total": 26.7
+          },
+          {
+            "name": "Nestle Bliss Yog Drink Strawberry 700g",
+            "quantity": 1.0,
+            "unit_price": 5.8,
+            "total": 5.8,
+            "valid": true,
+            "calculated_total": 5.8
+          },
+          {
+            "name": "Vitagen Assorted 5x125ml",
+            "quantity": 1.0,
+            "unit_price": 4.9,
+            "total": 4.9,
+            "valid": true,
+            "calculated_total": 4.9
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 5,
+        "totals_match": true,
+        "calculated_total": 81.0
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005568866_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "POPULAR BOOK CO. (M) SDN BHD",
+          "date": "20/08/2017",
+          "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+          "total": "5.05",
+          "tax": "0.29",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "H'MAN GLASS PAPER",
+              "quantity": 4,
+              "unit_price": 1.4,
+              "total": 5.6
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154280-2edcnaIco7HEXaYPncdA",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154280,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"POPULAR BOOK CO. (M) SDN BHD\",\n  \"date\": \"20/08/2017\",\n  \"address\": \"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA\",\n  \"total\": \"5.05\",\n  \"tax\": \"0.29\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"H'MAN GLASS PAPER\",\n      \"quantity\": 4,\n      \"unit_price\": 1.40,\n      \"total\": 5.60\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 3794,
+            "completion_tokens": 160,
+            "total_tokens": 3954,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 54,
+        "extracted_fields": {
+          "date": "20/08/17",
+          "total": "5.05",
+          "tax": "5.04",
+          "company": "POPULAR",
+          "address": "113825-W) (GST Reg No. 001492992000) No 8, Jalan 7/ll8B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia CHERAS LEISURE MALL Tel : 03-91322435/437 Mega Bookfair @ SPCC 2017 Sunway Pyramid Convention Centre 25 AUG - 3 Sept 2017 20/08/17 12:48 Slip No. : 9020374693 Yen Lee Trans: 304168 Member Card No: 2002008362249 Card Expiry: 31/08/20 Deseription Amount H'MAN GLASS PAPER 4pc • 1.40 5.60 T Member Discount -0.56 Total RM Incl. of GST 5.04 Rounding Adj 0.01 Total RM 5.05 Cash -10.00 CHANGE 4.95 Item Count 4 GST Summary Amount (RM) Tax (RM) T @ 6% 4.75 0.29 Total Savings -0.56 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. www.popular.com.my Buy Chinese books online www.popularonline. com. my"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "H'MAN GLASS PAPER",
+            "quantity": 4.0,
+            "unit_price": 1.4,
+            "total": 5.6,
+            "valid": true,
+            "calculated_total": 5.6
+          }
+        ],
+        "calculated_total": 5.6,
+        "invoice_total": 5.05,
+        "totals_match": false,
+        "item_count": 1,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.5499999999999998,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "POPULAR BOOK CO. (M) SDN BHD",
+        "date": "20/08/2017",
+        "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "total": "5.05",
+        "tax": "0.29",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "H'MAN GLASS PAPER",
+            "quantity": 4.0,
+            "unit_price": 1.4,
+            "total": 5.6,
+            "valid": true,
+            "calculated_total": 5.6
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 1,
+        "totals_match": false,
+        "calculated_total": 5.6
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005663309_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "KOH SENG HARDWARE",
+          "date": "01/02/2018",
+          "address": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+          "total": "5.30",
+          "tax": "0.30",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "SR:SUGA BAG",
+              "quantity": 10,
+              "unit_price": 0.53,
+              "total": 5.3
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154315-KRgChoceCdAL73Vx38yo",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154315,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"KOH SENG HARDWARE\",\n  \"date\": \"01/02/2018\",\n  \"address\": \"NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.\",\n  \"total\": \"5.30\",\n  \"tax\": \"0.30\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"SR:SUGA BAG\",\n      \"quantity\": 10,\n      \"unit_price\": 0.53,\n      \"total\": 5.30\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 3398,
+            "completion_tokens": 146,
+            "total_tokens": 3544,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 49,
+        "extracted_fields": {
+          "date": "01/02/2018",
+          "total": "0.30",
+          "tax": "0.30",
+          "company": "KOH SENG HARDWARE",
+          "address": "3 18 6 3 0 13 KOH SENG HARDWARE 1502665-P NO. 939, BATU LIMA, JALAN IPOH, S1200 KUALA LUMPUR. TEL: 03-62504769 FAX: 03-62504769 GST N0: 001117650944 TAX INVOICE CASH RECEIPT #: CS00044964 DATE: 01/02/2018 CASHIER : USER ITEM QTY U/P AMOUNT 3674 10 0.53 5.30 9 SRISUGA BAG TOTAL QUANTITY 10 DISC 0.00 GST 0.30 ROUNDING 0.00 TOTAL 5-30 CASH 20.50 CHANGE 15-20 GST SUMMARY CODE AMOUNT 2 TAX/AMT SR 5.00 0.30 TAX TOTAL: 0.30 GOODS SOLD ARE NOT RETURNABLE THANK YOU. F7"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "SR:SUGA BAG",
+            "quantity": 10.0,
+            "unit_price": 0.53,
+            "total": 5.3,
+            "valid": true,
+            "calculated_total": 5.3
+          }
+        ],
+        "calculated_total": 5.3,
+        "invoice_total": 5.3,
+        "totals_match": true,
+        "item_count": 1,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "high",
+        "source": "vlm+vendor",
+        "matched_keywords": [
+          "hardware"
+        ]
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "KOH SENG HARDWARE",
+        "date": "01/02/2018",
+        "address": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+        "total": "5.30",
+        "tax": "0.30",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "SR:SUGA BAG",
+            "quantity": 10.0,
+            "unit_price": 0.53,
+            "total": 5.3,
+            "valid": true,
+            "calculated_total": 5.3
+          }
+        ],
+        "category_confidence": "high",
+        "category_source": "vlm+vendor",
+        "item_count": 1,
+        "totals_match": true,
+        "calculated_total": 5.3
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X510056849111_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+          "date": "26/02/2018",
+          "address": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+          "total": "7.42",
+          "tax": "0.42",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "A4/A3",
+              "quantity": 1,
+              "unit_price": 7.42,
+              "total": 7.42
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154345-9atp43EqX0YZ6UGfSH74",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154345,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"WESTERN EASTERN STATIONERY SDN. BHD\",\n  \"date\": \"26/02/2018\",\n  \"address\": \"42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR\",\n  \"total\": \"7.42\",\n  \"tax\": \"0.42\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"A4/A3\",\n      \"quantity\": 1,\n      \"unit_price\": 7.42,\n      \"total\": 7.42\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 1072,
+            "completion_tokens": 146,
+            "total_tokens": 1218,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 31,
+        "extracted_fields": {
+          "date": "26-02-2018",
+          "total": "7.42",
+          "tax": null,
+          "company": "WESTERN EASTERN",
+          "address": "3180203 WESTERN EASTERN STATIONERY SON. BHD CO REG NO : 210038-K GST ID : 000517095424 42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR TEL : 03-4043 7678 TAX INVOICE REG 26-02-2018 14:27 C01 KL 001 035857 CLR P.S A4/A3 S RM7.42 1 No GST TA AMT RM7,00 GST 6% RMO.42 TOTAL RM7.42 ROUNDING -0.02 CASH RM7.40 TAX INVOICE OF GST GOODS SOLD ARE NOT RETURNABLE"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "A4/A3",
+            "quantity": 1.0,
+            "unit_price": 7.42,
+            "total": 7.42,
+            "valid": true,
+            "calculated_total": 7.42
+          }
+        ],
+        "calculated_total": 7.42,
+        "invoice_total": 7.42,
+        "totals_match": true,
+        "item_count": 1,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "high",
+        "source": "vlm+vendor",
+        "matched_keywords": [
+          "stationery"
+        ]
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+        "date": "26/02/2018",
+        "address": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+        "total": "7.42",
+        "tax": "0.42",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "A4/A3",
+            "quantity": 1.0,
+            "unit_price": 7.42,
+            "total": 7.42,
+            "valid": true,
+            "calculated_total": 7.42
+          }
+        ],
+        "category_confidence": "high",
+        "category_source": "vlm+vendor",
+        "item_count": 1,
+        "totals_match": true,
+        "calculated_total": 7.42
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005705729_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "ASO ELECTRICAL TRADING SDN BHD",
+          "date": "13/10/2017",
+          "address": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.",
+          "total": "94.60",
+          "tax": "5.36",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "CABLE LUG 50MM(M10)",
+              "quantity": 10,
+              "unit_price": 1.43,
+              "total": 15.12
+            },
+            {
+              "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+              "quantity": 1,
+              "unit_price": 75.0,
+              "total": 79.5
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154357-VlMg8apHFMFsMRTNAPyq",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154357,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"ASO ELECTRICAL TRADING SDN BHD\",\n  \"date\": \"13/10/2017\",\n  \"address\": \"NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.\",\n  \"total\": \"94.60\",\n  \"tax\": \"5.36\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CABLE LUG 50MM(M10)\",\n      \"quantity\": 10,\n      \"unit_price\": 1.43,\n      \"total\": 15.12\n    },\n    {\n      \"name\": \"CRIMPING TOOL, HS-38, 5.5MM - 38MM\",\n      \"quantity\": 1,\n      \"unit_price\": 75.00,\n      \"total\": 79.50\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2906,
+            "completion_tokens": 232,
+            "total_tokens": 3138,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 65,
+        "extracted_fields": {
+          "date": "13/10/2017",
+          "total": "89.26",
+          "tax": "5.36",
+          "company": "ASO ELECTRICAL TRADING SDN BHD",
+          "address": "51313091 FAX:03-51215716 GST NO : 000683900928 TAX INVOICE Bill To: Receipt#: CS00088810 Salesperson: Date: 13/10/2017 Cashier: USER Time: 11:37:00 (GST) Item (GST) Qty RSP RSP Amount 101861 10 1.43 1.51 15.12 SR: CABLE LUG 50MM(M10) 107645 1 75.00 79.50 SR: CRIMPING TOOL, HS-38, 5.5MM - 38MM 79.50 TOT QTY: 11 94.62 (Excluded GST) Sub Total : 89.26 Discount : 0.00 Total GST : 5.36 Rounding : -0.0:2 Total : 94.60 CASH : 100.00 Change : 5.40 GST SUMMARY Tax Code % Amount SR GST 6 89.26 5.35 Total : 89.26 5.36 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "CABLE LUG 50MM(M10)",
+            "quantity": 10.0,
+            "unit_price": 1.43,
+            "total": 15.12,
+            "valid": false,
+            "calculated_total": 14.3
+          },
+          {
+            "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+            "quantity": 1.0,
+            "unit_price": 75.0,
+            "total": 79.5,
+            "valid": false,
+            "calculated_total": 75.0
+          }
+        ],
+        "calculated_total": 94.62,
+        "invoice_total": 94.6,
+        "totals_match": false,
+        "item_count": 2,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.020000000000010232,
+          "all_items_valid": false
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "ASO ELECTRICAL TRADING SDN BHD",
+        "date": "13/10/2017",
+        "address": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.",
+        "total": "94.60",
+        "tax": "5.36",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "CABLE LUG 50MM(M10)",
+            "quantity": 10.0,
+            "unit_price": 1.43,
+            "total": 15.12,
+            "valid": false,
+            "calculated_total": 14.3
+          },
+          {
+            "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+            "quantity": 1.0,
+            "unit_price": 75.0,
+            "total": 79.5,
+            "valid": false,
+            "calculated_total": 75.0
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": false,
+        "calculated_total": 94.62
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005746206_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "PANA JAYA ENTERPRISE",
+          "date": "21/03/2018",
+          "address": "NO.10-G, GROUND FLOOR, JALAN DINAR D, U3/D, TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR.",
+          "total": "105.00",
+          "tax": "5.94",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "9928 28 IN BASIN",
+              "quantity": 1,
+              "unit_price": 35.0,
+              "total": 35.0
+            },
+            {
+              "name": "TG WFD32 PP BOWL CTN",
+              "quantity": 1,
+              "unit_price": 70.0,
+              "total": 70.0
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154385-uS0hzJrRZluvaNRjAMyU",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154385,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"PANA JAYA ENTERPRISE\",\n  \"date\": \"21/03/2018\",\n  \"address\": \"NO.10-G, GROUND FLOOR, JALAN DINAR D, U3/D, TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR.\",\n  \"total\": \"105.00\",\n  \"tax\": \"5.94\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"9928 28 IN BASIN\",\n      \"quantity\": 1,\n      \"unit_price\": 35.00,\n      \"total\": 35.00\n    },\n    {\n      \"name\": \"TG WFD32 PP BOWL CTN\",\n      \"quantity\": 1,\n      \"unit_price\": 70.00,\n      \"total\": 70.00\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2146,
+            "completion_tokens": 224,
+            "total_tokens": 2370,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 51,
+        "extracted_fields": {
+          "date": "21-03-2018",
+          "total": "105.00",
+          "tax": null,
+          "company": "PANA JAYA ENTERPAISE",
+          "address": "3. 4015O SHAH ALAM. SELANGOR. TEL:03-7847 2376 FAX:03-7847 2378 (GSt Aeg. No : 002069438464) Tax Invoice INV No.: 539405 Qty(s): 2 Date 21-03-2018 10:37:49 Cashiel: CASHIER2 Description Qty U price Total TAX 9928 28 IN BASIN 1 x 35.00 35.00 SR TG WFD32 PP 80WL CTN 1 × 70.00 70.00 SA Total (Excluding GST): 99.06 GST payable (6%): 5.94 Total (Inclusive of GST): 105.00 TOTAL: 105.00- CASH : 105.00 GST Summary Amount(AM) Tax(AM) SA ( 6%) 99.06 5.94 Thank You ••** **** Please Come Again Goods Sold Are Not Refundable"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "9928 28 IN BASIN",
+            "quantity": 1.0,
+            "unit_price": 35.0,
+            "total": 35.0,
+            "valid": true,
+            "calculated_total": 35.0
+          },
+          {
+            "name": "TG WFD32 PP BOWL CTN",
+            "quantity": 1.0,
+            "unit_price": 70.0,
+            "total": 70.0,
+            "valid": true,
+            "calculated_total": 70.0
+          }
+        ],
+        "calculated_total": 105.0,
+        "invoice_total": 105.0,
+        "totals_match": true,
+        "item_count": 2,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "PANA JAYA ENTERPRISE",
+        "date": "21/03/2018",
+        "address": "NO.10-G, GROUND FLOOR, JALAN DINAR D, U3/D, TAMAN SUBANG PERDANA, SEK U3, 40150 SHAH ALAM, SELANGOR.",
+        "total": "105.00",
+        "tax": "5.94",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "9928 28 IN BASIN",
+            "quantity": 1.0,
+            "unit_price": 35.0,
+            "total": 35.0,
+            "valid": true,
+            "calculated_total": 35.0
+          },
+          {
+            "name": "TG WFD32 PP BOWL CTN",
+            "quantity": 1.0,
+            "unit_price": 70.0,
+            "total": 70.0,
+            "valid": true,
+            "calculated_total": 70.0
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": true,
+        "calculated_total": 105.0
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005746210_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "Segi Cash & Carry Sdn. Bhd.",
+          "date": "12/03/2018",
+          "address": "Pt17920 Sek U9, Shah Alam",
+          "total": "145.10",
+          "tax": "1.20",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "KNIFE COOKING OIL 5KG",
+              "quantity": 1,
+              "unit_price": 25.8,
+              "total": 25.8
+            },
+            {
+              "name": "LKK HOI SIN SAUCE 240G",
+              "quantity": 1,
+              "unit_price": 7.69,
+              "total": 7.69
+            },
+            {
+              "name": "SEVEN FRENCH FRIES S/S 2.5KG",
+              "quantity": 1,
+              "unit_price": 13.5,
+              "total": 13.5
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            },
+            {
+              "name": "IQF SQUID TUBE 1KG+",
+              "quantity": 1,
+              "unit_price": 10.9,
+              "total": 10.9
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154407-2iCnUT4ZY4mErL3EVvbG",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154408,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"Segi Cash & Carry Sdn. Bhd.\",\n  \"date\": \"12/03/2018\",\n  \"address\": \"Pt17920 Sek U9, Shah Alam\",\n  \"total\": \"145.10\",\n  \"tax\": \"1.20\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"KNIFE COOKING OIL 5KG\",\n      \"quantity\": 1,\n      \"unit_price\": 25.80,\n      \"total\": 25.80\n    },\n    {\n      \"name\": \"LKK HOI SIN SAUCE 240G\",\n      \"quantity\": 1,\n      \"unit_price\": 7.69,\n      \"total\": 7.69\n    },\n    {\n      \"name\": \"SEVEN FRENCH FRIES S/S 2.5KG\",\n      \"quantity\": 1,\n      \"unit_price\": 13.50,\n      \"total\": 13.50\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    },\n    {\n      \"name\": \"IQF SQUID TUBE 1KG+\",\n      \"quantity\": 1,\n      \"unit_price\": 10.90,\n      \"total\": 10.90\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2610,
+            "completion_tokens": 652,
+            "total_tokens": 3262,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 71,
+        "extracted_fields": {
+          "date": null,
+          "total": null,
+          "tax": "145.09",
+          "company": "Segi Cash & Carry Sdn. Bhd.(317041-W)",
+          "address": "001951645696 Invoice No :31911 Date : 12 Mar 2018 08:51am Counter : 09 KNIFE COOKING OIL 5KG 1 x 25.80 25.80 Z LKK HOI SIN SAUCE 240G 1 x 7.69 7.69 5 SEVEN FRENCH FRIES S/S 2.5KG 1 x 13.50 13.50 S IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z IQF SQUID TUBE 1KG+- 1 x 10.90 10.90 Z No of iteas: 12 Subtotal Incl. GST:RM 145.09 Rounding:RM 0.01 Total Incl. GST:RM 145.10 Master xxxxxxxxxxxx0000: 145.10 Change:RM 0.00 Nissed Point Today: 143 5-10 Served by HIRA SURBAKTI ************** GST Su***ry ************* GST Code Amount(RM) Tax(RM) Z e0.0% 123.90 0.00 S @6.0% 19.99 1.20 *********************************** Ref No: 00600736645031911 Goods Sold Are Not Returnable. TQ"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "KNIFE COOKING OIL 5KG",
+            "quantity": 1.0,
+            "unit_price": 25.8,
+            "total": 25.8,
+            "valid": true,
+            "calculated_total": 25.8
+          },
+          {
+            "name": "LKK HOI SIN SAUCE 240G",
+            "quantity": 1.0,
+            "unit_price": 7.69,
+            "total": 7.69,
+            "valid": true,
+            "calculated_total": 7.69
+          },
+          {
+            "name": "SEVEN FRENCH FRIES S/S 2.5KG",
+            "quantity": 1.0,
+            "unit_price": 13.5,
+            "total": 13.5,
+            "valid": true,
+            "calculated_total": 13.5
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          }
+        ],
+        "calculated_total": 134.19,
+        "invoice_total": 145.1,
+        "totals_match": false,
+        "item_count": 11,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 10.909999999999968,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "Segi Cash & Carry Sdn. Bhd.",
+        "date": "12/03/2018",
+        "address": "Pt17920 Sek U9, Shah Alam",
+        "total": "145.10",
+        "tax": "1.20",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "KNIFE COOKING OIL 5KG",
+            "quantity": 1.0,
+            "unit_price": 25.8,
+            "total": 25.8,
+            "valid": true,
+            "calculated_total": 25.8
+          },
+          {
+            "name": "LKK HOI SIN SAUCE 240G",
+            "quantity": 1.0,
+            "unit_price": 7.69,
+            "total": 7.69,
+            "valid": true,
+            "calculated_total": 7.69
+          },
+          {
+            "name": "SEVEN FRENCH FRIES S/S 2.5KG",
+            "quantity": 1.0,
+            "unit_price": 13.5,
+            "total": 13.5,
+            "valid": true,
+            "calculated_total": 13.5
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          },
+          {
+            "name": "IQF SQUID TUBE 1KG+",
+            "quantity": 1.0,
+            "unit_price": 10.9,
+            "total": 10.9,
+            "valid": true,
+            "calculated_total": 10.9
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 11,
+        "totals_match": false,
+        "calculated_total": 134.19
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005757308_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "MR. D.I.Y. (M) SDN BHD",
+          "date": "21/03/2018",
+          "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+          "total": "21.50",
+          "tax": "1.22",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "CLOTH TAPE 46MM*5M (RED)",
+              "quantity": 1,
+              "unit_price": 1.9,
+              "total": 1.9
+            },
+            {
+              "name": "RC22-32",
+              "quantity": 36,
+              "unit_price": 1.9,
+              "total": 68.4
+            },
+            {
+              "name": "BOPP TAPE 48MM*100M CLEAR",
+              "quantity": 1,
+              "unit_price": 3.9,
+              "total": 3.9
+            },
+            {
+              "name": "GB12-21-22",
+              "quantity": 36,
+              "unit_price": 3.9,
+              "total": 140.4
+            },
+            {
+              "name": "CLOTH TAPE 46MM*5M (GREEN)",
+              "quantity": 1,
+              "unit_price": 1.9,
+              "total": 1.9
+            },
+            {
+              "name": "HD03",
+              "quantity": 36,
+              "unit_price": 1.9,
+              "total": 68.4
+            },
+            {
+              "name": "DBL SIDE CLEAR ACRYLIC TAPE VST106C",
+              "quantity": 1,
+              "unit_price": 11.9,
+              "total": 11.9
+            },
+            {
+              "name": "WA10 - 8/64",
+              "quantity": 1,
+              "unit_price": 11.9,
+              "total": 11.9
+            },
+            {
+              "name": "D/S TAPE 1.8*15M",
+              "quantity": 1,
+              "unit_price": 1.7,
+              "total": 1.7
+            },
+            {
+              "name": "MC42 - 88",
+              "quantity": 1,
+              "unit_price": 1.7,
+              "total": 1.7
+            },
+            {
+              "name": "PLASTIC BAGS",
+              "quantity": 1,
+              "unit_price": 0.2,
+              "total": 0.2
+            },
+            {
+              "name": "99999",
+              "quantity": 1,
+              "unit_price": 0.2,
+              "total": 0.2
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154439-7ZYMRQMYZYqkz5NW2kjR",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154439,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"MR. D.I.Y. (M) SDN BHD\",\n  \"date\": \"21/03/2018\",\n  \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": \"21.50\",\n  \"tax\": \"1.22\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CLOTH TAPE 46MM*5M (RED)\",\n      \"quantity\": 1,\n      \"unit_price\": 1.90,\n      \"total\": 1.90\n    },\n    {\n      \"name\": \"RC22-32\",\n      \"quantity\": 36,\n      \"unit_price\": 1.90,\n      \"total\": 68.40\n    },\n    {\n      \"name\": \"BOPP TAPE 48MM*100M CLEAR\",\n      \"quantity\": 1,\n      \"unit_price\": 3.90,\n      \"total\": 3.90\n    },\n    {\n      \"name\": \"GB12-21-22\",\n      \"quantity\": 36,\n      \"unit_price\": 3.90,\n      \"total\": 140.40\n    },\n    {\n      \"name\": \"CLOTH TAPE 46MM*5M (GREEN)\",\n      \"quantity\": 1,\n      \"unit_price\": 1.90,\n      \"total\": 1.90\n    },\n    {\n      \"name\": \"HD03\",\n      \"quantity\": 36,\n      \"unit_price\": 1.90,\n      \"total\": 68.40\n    },\n    {\n      \"name\": \"DBL SIDE CLEAR ACRYLIC TAPE VST106C\",\n      \"quantity\": 1,\n      \"unit_price\": 11.90,\n      \"total\": 11.90\n    },\n    {\n      \"name\": \"WA10 - 8/64\",\n      \"quantity\": 1,\n      \"unit_price\": 11.90,\n      \"total\": 11.90\n    },\n    {\n      \"name\": \"D/S TAPE 1.8*15M\",\n      \"quantity\": 1,\n      \"unit_price\": 1.70,\n      \"total\": 1.70\n    },\n    {\n      \"name\": \"MC42 - 88\",\n      \"quantity\": 1,\n      \"unit_price\": 1.70,\n      \"total\": 1.70\n    },\n    {\n      \"name\": \"PLASTIC BAGS\",\n      \"quantity\": 1,\n      \"unit_price\": 0.20,\n      \"total\": 0.20\n    },\n    {\n      \"name\": \"99999\",\n      \"quantity\": 1,\n      \"unit_price\": 0.20,\n      \"total\": 0.20\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2110,
+            "completion_tokens": 715,
+            "total_tokens": 2825,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 65,
+        "extracted_fields": {
+          "date": "12-21-22",
+          "total": "1.22",
+          "tax": null,
+          "company": "MR. D.I.Y. (M) SDN BHD",
+          "address": "000306020352) (IOI PUCHONG) -TAX INVOICE- CLOTH TAPE 46MM*5M (RED) *S RC22-32 - 36 9084134 1 X 1.90 1.90 BOPP TAPE 48MM*100M CLEAR S GB12-21-22 - 36 6935818350846 1 X 3.90 3.90 CLOTH TAPE 46MM*5M (GREEN) *S HD03 -36 9084135 1 X 1.90 1.90 DBL SIDE CLEAR ACRYLIC TAPE VST1O6C *S WA1O - 8/64 9554100363103 1 X 11.90 11.90 D/S TAPE 1.8*15M *S MC42 - 88 9080456 1 X 1.70 1.70 PLASTIC BAGS *S 99999 1 X 0.20 0.20 Item(s) :6 Qty(s) : 6 Total Incl. GST@6% RM 21.50 CASH RM 50.00 CHANGE RM 28.50 GST @6% included in total RM 1.22 21-03-18 12:27 SH01 ZJ86 T2 R000110882 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "CLOTH TAPE 46MM*5M (RED)",
+            "quantity": 1.0,
+            "unit_price": 1.9,
+            "total": 1.9,
+            "valid": true,
+            "calculated_total": 1.9
+          },
+          {
+            "name": "RC22-32",
+            "quantity": 36.0,
+            "unit_price": 1.9,
+            "total": 68.4,
+            "valid": true,
+            "calculated_total": 68.4
+          },
+          {
+            "name": "BOPP TAPE 48MM*100M CLEAR",
+            "quantity": 1.0,
+            "unit_price": 3.9,
+            "total": 3.9,
+            "valid": true,
+            "calculated_total": 3.9
+          },
+          {
+            "name": "GB12-21-22",
+            "quantity": 36.0,
+            "unit_price": 3.9,
+            "total": 140.4,
+            "valid": true,
+            "calculated_total": 140.4
+          },
+          {
+            "name": "CLOTH TAPE 46MM*5M (GREEN)",
+            "quantity": 1.0,
+            "unit_price": 1.9,
+            "total": 1.9,
+            "valid": true,
+            "calculated_total": 1.9
+          },
+          {
+            "name": "HD03",
+            "quantity": 36.0,
+            "unit_price": 1.9,
+            "total": 68.4,
+            "valid": true,
+            "calculated_total": 68.4
+          },
+          {
+            "name": "DBL SIDE CLEAR ACRYLIC TAPE VST106C",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "WA10 - 8/64",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "D/S TAPE 1.8*15M",
+            "quantity": 1.0,
+            "unit_price": 1.7,
+            "total": 1.7,
+            "valid": true,
+            "calculated_total": 1.7
+          },
+          {
+            "name": "MC42 - 88",
+            "quantity": 1.0,
+            "unit_price": 1.7,
+            "total": 1.7,
+            "valid": true,
+            "calculated_total": 1.7
+          },
+          {
+            "name": "PLASTIC BAGS",
+            "quantity": 1.0,
+            "unit_price": 0.2,
+            "total": 0.2,
+            "valid": true,
+            "calculated_total": 0.2
+          },
+          {
+            "name": "99999",
+            "quantity": 1.0,
+            "unit_price": 0.2,
+            "total": 0.2,
+            "valid": true,
+            "calculated_total": 0.2
+          }
+        ],
+        "calculated_total": 312.5,
+        "invoice_total": 21.5,
+        "totals_match": false,
+        "item_count": 12,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 290.99999999999994,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "MR. D.I.Y. (M) SDN BHD",
+        "date": "21/03/2018",
+        "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "total": "21.50",
+        "tax": "1.22",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "CLOTH TAPE 46MM*5M (RED)",
+            "quantity": 1.0,
+            "unit_price": 1.9,
+            "total": 1.9,
+            "valid": true,
+            "calculated_total": 1.9
+          },
+          {
+            "name": "RC22-32",
+            "quantity": 36.0,
+            "unit_price": 1.9,
+            "total": 68.4,
+            "valid": true,
+            "calculated_total": 68.4
+          },
+          {
+            "name": "BOPP TAPE 48MM*100M CLEAR",
+            "quantity": 1.0,
+            "unit_price": 3.9,
+            "total": 3.9,
+            "valid": true,
+            "calculated_total": 3.9
+          },
+          {
+            "name": "GB12-21-22",
+            "quantity": 36.0,
+            "unit_price": 3.9,
+            "total": 140.4,
+            "valid": true,
+            "calculated_total": 140.4
+          },
+          {
+            "name": "CLOTH TAPE 46MM*5M (GREEN)",
+            "quantity": 1.0,
+            "unit_price": 1.9,
+            "total": 1.9,
+            "valid": true,
+            "calculated_total": 1.9
+          },
+          {
+            "name": "HD03",
+            "quantity": 36.0,
+            "unit_price": 1.9,
+            "total": 68.4,
+            "valid": true,
+            "calculated_total": 68.4
+          },
+          {
+            "name": "DBL SIDE CLEAR ACRYLIC TAPE VST106C",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "WA10 - 8/64",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "D/S TAPE 1.8*15M",
+            "quantity": 1.0,
+            "unit_price": 1.7,
+            "total": 1.7,
+            "valid": true,
+            "calculated_total": 1.7
+          },
+          {
+            "name": "MC42 - 88",
+            "quantity": 1.0,
+            "unit_price": 1.7,
+            "total": 1.7,
+            "valid": true,
+            "calculated_total": 1.7
+          },
+          {
+            "name": "PLASTIC BAGS",
+            "quantity": 1.0,
+            "unit_price": 0.2,
+            "total": 0.2,
+            "valid": true,
+            "calculated_total": 0.2
+          },
+          {
+            "name": "99999",
+            "quantity": 1.0,
+            "unit_price": 0.2,
+            "total": 0.2,
+            "valid": true,
+            "calculated_total": 0.2
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 12,
+        "totals_match": false,
+        "calculated_total": 312.5
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005764161_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "99 SPEED MART S/B",
+          "date": "28-01-18",
+          "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI",
+          "total": "98.90",
+          "tax": "5.61",
+          "category": "retail",
+          "items": [
+            {
+              "name": "5593 LEA & PERRINS SOS WORC",
+              "quantity": 1,
+              "unit_price": 8.99,
+              "total": 8.99
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154463-gn7VjCg9GehYwvxUikjC",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154463,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"99 SPEED MART S/B\",\n  \"date\": \"28-01-18\",\n  \"address\": \"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI\",\n  \"total\": \"98.90\",\n  \"tax\": \"5.61\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"5593 LEA & PERRINS SOS WORC\",\n      \"quantity\": 1,\n      \"unit_price\": 8.99,\n      \"total\": 8.99\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 1785,
+            "completion_tokens": 166,
+            "total_tokens": 1951,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 34,
+        "extracted_fields": {
+          "date": "28-01-18",
+          "total": null,
+          "tax": null,
+          "company": ")k||08",
+          "address": "1313-SUBANG BESTARI GST ID, NO : 000181747712 INVOICE N0 : 18291/102/T0380 06:04FM 569004 28-01-18 5593 LEA 8 PERRIN5 SOS WORC RK98.89 5. ei1 X RM 8.93 Total Sales (Inclusive GsT) RN 98.39 Rounding Adjustment RM .01 Rounding RM 98.90 CREDIT RM 98.90 CHANGE RM .00 GST Summary Acount(RH) T3x(RM) s = 67. 93.28 5.61 Thank You. Please come aoain Keep the invoice for applicatie returns"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "5593 LEA & PERRINS SOS WORC",
+            "quantity": 1.0,
+            "unit_price": 8.99,
+            "total": 8.99,
+            "valid": true,
+            "calculated_total": 8.99
+          }
+        ],
+        "calculated_total": 8.99,
+        "invoice_total": 98.9,
+        "totals_match": false,
+        "item_count": 1,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 89.91000000000001,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "retail",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "99 SPEED MART S/B",
+        "date": "28-01-18",
+        "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1313-SUBANG BESTARI",
+        "total": "98.90",
+        "tax": "5.61",
+        "category": "retail",
+        "items": [
+          {
+            "name": "5593 LEA & PERRINS SOS WORC",
+            "quantity": 1.0,
+            "unit_price": 8.99,
+            "total": 8.99,
+            "valid": true,
+            "calculated_total": 8.99
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 1,
+        "totals_match": false,
+        "calculated_total": 8.99
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005806719_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+          "date": "13/01/2018",
+          "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR",
+          "total": "63.00",
+          "tax": "3.57",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "KIT01",
+              "quantity": 3,
+              "unit_price": 19.81,
+              "total": 63.0
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154483-W4REsjitTCJWlLFEKcBE",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154483,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"SATU KAMPUNG ENTERPRISE SDN BHD\",\n  \"date\": \"13/01/2018\",\n  \"address\": \"NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": \"63.00\",\n  \"tax\": \"3.57\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"KIT01\",\n      \"quantity\": 3,\n      \"unit_price\": 19.81,\n      \"total\": 63.00\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2079,
+            "completion_tokens": 162,
+            "total_tokens": 2241,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 65,
+        "extracted_fields": {
+          "date": "13/01/201",
+          "total": "59.43",
+          "tax": "3.57",
+          "company": "POSTED",
+          "address": "03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID : 000816205824 TAX INVOICE Doc No. : CS00039037 Date: 13/01/201, Cashier : USER Time: 23:37.00 Salesperson Ref: (GST) (GST) Item Qty S/Price S/Price Amount T.x KIT01 3 19.81 21.00 63.00 SR KITCHENWARE Total Qty. 3 6300 Total Sales (Exciuding GST): 59.43 Discount 0.00 Total GST 3.57 Rounding 0.00 Total Sales (Inclusive of GST) : 63.00 CASH : 70.00 Change : 7.00 POSTED IARY % Amt (RM) Tax(FM) 6 59.43 3.57 SDN BHD Total : 59.43 3.57 956-H ASAR BORONG D ARE NOT RETURNABLE, THANK YOU"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "KIT01",
+            "quantity": 3.0,
+            "unit_price": 19.81,
+            "total": 63.0,
+            "valid": false,
+            "calculated_total": 59.43
+          }
+        ],
+        "calculated_total": 63.0,
+        "invoice_total": 63.0,
+        "totals_match": true,
+        "item_count": 1,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": false
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "date": "13/01/2018",
+        "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR",
+        "total": "63.00",
+        "tax": "3.57",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "KIT01",
+            "quantity": 3.0,
+            "unit_price": 19.81,
+            "total": 63.0,
+            "valid": false,
+            "calculated_total": 59.43
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 1,
+        "totals_match": true,
+        "calculated_total": 63.0
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51005806720_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+          "date": "13/01/2019",
+          "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.",
+          "total": "20.00",
+          "tax": "1.13",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "35X40 TRASPERENT BAG I",
+              "quantity": 1,
+              "unit_price": 18.87,
+              "total": 20.0
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154589-WMjzNGiLk3f9kHtHdXSa",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154589,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"SATU KAMPUNG ENTERPRISE SDN BHD\",\n  \"date\": \"13/01/2019\",\n  \"address\": \"NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.\",\n  \"total\": \"20.00\",\n  \"tax\": \"1.13\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"35X40 TRASPERENT BAG I\",\n      \"quantity\": 1,\n      \"unit_price\": 18.87,\n      \"total\": 20.00\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 1860,
+            "completion_tokens": 170,
+            "total_tokens": 2030,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 60,
+        "extracted_fields": {
+          "date": null,
+          "total": "18.81",
+          "tax": "1.13",
+          "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+          "address": "43300 SERi KTMBANGAN. SELANGOR. TEL : 03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID 000816205824 TAX INVOICE Doc No : CS00039038 Date: 13/01201- Cashier : USER Time: 235CUO Salesperson : Ref. (GST) (GST) Item Qty S/Price S/Price Amount T HHT006 1 18.87 20.00 20.00 35X40 TRASPERENT BAG 1 Tolal Qty: 1 20.00 Total Sales (Excluding GST) 1887 Discount : 0.00 Total GST : 1.13 Rounding 0.00 Total Sales (Inclusive of GST) : 20.00 CASH : 20.00 Change : 0.00 GST SUMMARY Tax Code % A(RM) Tax(RM) SR 6 7. 113 Total: 18.81 GOODS SOLD ARE NOT RETURNABLE THAWK YCU"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "35X40 TRASPERENT BAG I",
+            "quantity": 1.0,
+            "unit_price": 18.87,
+            "total": 20.0,
+            "valid": false,
+            "calculated_total": 18.87
+          }
+        ],
+        "calculated_total": 20.0,
+        "invoice_total": 20.0,
+        "totals_match": true,
+        "item_count": 1,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": false
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "date": "13/01/2019",
+        "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.",
+        "total": "20.00",
+        "tax": "1.13",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "35X40 TRASPERENT BAG I",
+            "quantity": 1.0,
+            "unit_price": 18.87,
+            "total": 20.0,
+            "valid": false,
+            "calculated_total": 18.87
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 1,
+        "totals_match": true,
+        "calculated_total": 20.0
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51006401977_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "B & BEST RESTAURANT",
+          "date": "19/04/2017",
+          "address": "NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN",
+          "total": "14.85",
+          "tax": "0.84",
+          "category": "meals",
+          "items": [
+            {
+              "name": "FISHBALL NOODLE",
+              "quantity": 2,
+              "unit_price": 7.0,
+              "total": 14.0
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154664-CjG7idX8Orvo9XixPbP0",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154664,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"B & BEST RESTAURANT\",\n  \"date\": \"19/04/2017\",\n  \"address\": \"NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN\",\n  \"total\": \"14.85\",\n  \"tax\": \"0.84\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"FISHBALL NOODLE\",\n      \"quantity\": 2,\n      \"unit_price\": 7.00,\n      \"total\": 14.00\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 1937,
+            "completion_tokens": 145,
+            "total_tokens": 2082,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 33,
+        "extracted_fields": {
+          "date": "19/04/2017",
+          "total": "14.00",
+          "tax": null,
+          "company": "B & BEST RESTAURANT",
+          "address": "001610235-P) GST NO. : 001800839168 NO. 12, JALAN SS4C/5, PETALING JAYA SELANGOR DARUL EHSAN TEL : 012-2060 778 I*TAX INVOICE** BILL NO: 00133885 / P0S01 BIZDATE: 19/04/2017 CASHIER: Manager PRINTED: 19/04/2017 12:44:57 PM RM 2 FISHBALL NOODLE @7.00 14.00 2 SUB TOTAL 14.00 GST 6% 0.84 ROUNDING ADJ 0.01 NET TOTAL Cash 1.85 0.00 Staff lh CHANGE Thank You.. .Please jain. httos://n.facebook.com/B-Best-Restaurant Al: item Will Be Charges GST POSISD"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "FISHBALL NOODLE",
+            "quantity": 2.0,
+            "unit_price": 7.0,
+            "total": 14.0,
+            "valid": true,
+            "calculated_total": 14.0
+          }
+        ],
+        "calculated_total": 14.0,
+        "invoice_total": 14.85,
+        "totals_match": false,
+        "item_count": 1,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.8499999999999996,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "high",
+        "source": "vlm+vendor",
+        "matched_keywords": [
+          "restaurant"
+        ]
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "B & BEST RESTAURANT",
+        "date": "19/04/2017",
+        "address": "NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN",
+        "total": "14.85",
+        "tax": "0.84",
+        "category": "meals",
+        "items": [
+          {
+            "name": "FISHBALL NOODLE",
+            "quantity": 2.0,
+            "unit_price": 7.0,
+            "total": 14.0,
+            "valid": true,
+            "calculated_total": 14.0
+          }
+        ],
+        "category_confidence": "high",
+        "category_source": "vlm+vendor",
+        "item_count": 1,
+        "totals_match": false,
+        "calculated_total": 14.0
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51006414425_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+          "date": "05/04/2018",
+          "address": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",
+          "total": "6.90",
+          "tax": "0.39",
+          "category": "meals",
+          "items": [
+            {
+              "name": "SR 100100000031- 3 Vege",
+              "quantity": 1,
+              "unit_price": 4.4,
+              "total": 4.4
+            },
+            {
+              "name": "SR 100100000064-Add Vegetable",
+              "quantity": 1,
+              "unit_price": 0.5,
+              "total": 0.5
+            },
+            {
+              "name": "SR 100100000065-Add Meats",
+              "quantity": 1,
+              "unit_price": 0.9,
+              "total": 0.9
+            },
+            {
+              "name": "SR 100100000015- Vegetable",
+              "quantity": 1,
+              "unit_price": 1.1,
+              "total": 1.1
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768154736-IDSr9lJE8D5kugivSrrK",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768154736,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"UNIHAKKA INTERNATIONAL SDN BHD\",\n  \"date\": \"05/04/2018\",\n  \"address\": \"12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor\",\n  \"total\": \"6.90\",\n  \"tax\": \"0.39\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"SR 100100000031- 3 Vege\", \"quantity\": 1, \"unit_price\": 4.40, \"total\": 4.40},\n    {\"name\": \"SR 100100000064-Add Vegetable\", \"quantity\": 1, \"unit_price\": 0.50, \"total\": 0.50},\n    {\"name\": \"SR 100100000065-Add Meats\", \"quantity\": 1, \"unit_price\": 0.90, \"total\": 0.90},\n    {\"name\": \"SR 100100000015- Vegetable\", \"quantity\": 1, \"unit_price\": 1.10, \"total\": 1.10}\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 16824,
+            "completion_tokens": 303,
+            "total_tokens": 17127,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 58,
+        "extracted_fields": {
+          "date": null,
+          "total": "6.90",
+          "tax": null,
+          "company": "A04012",
+          "address": "18040502160302 Qty Total Item SR 100100000031- 3 Vege $4.40 $4.40 1 SR I00100000064-Add Vegetable $0.50 $0.50 1 SR I00100000065-Add Meats $0.90 $0.90 1 SR l00100000015- Vegetable $1.10 $1.10 2 Total Amount: $6.90 GST @6%: $0.39 Nett Total: $6.90 Amount Payment Mode $6.90 CASH $0.00 Change Tax($) GSTSummary Amount($) 6.51 0.39 SR = GST @6% GST REG #000656195584 BAR WANG RICE@PERMAS JAYA (Price Inclusive Of GST) Thank You & Come Again! $ Like and Follow Us on Facebook! Facebook.com/BarWangRice SN 4 8 Wi *"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "SR 100100000031- 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 4.4,
+            "total": 4.4,
+            "valid": true,
+            "calculated_total": 4.4
+          },
+          {
+            "name": "SR 100100000064-Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.5,
+            "total": 0.5,
+            "valid": true,
+            "calculated_total": 0.5
+          },
+          {
+            "name": "SR 100100000065-Add Meats",
+            "quantity": 1.0,
+            "unit_price": 0.9,
+            "total": 0.9,
+            "valid": true,
+            "calculated_total": 0.9
+          },
+          {
+            "name": "SR 100100000015- Vegetable",
+            "quantity": 1.0,
+            "unit_price": 1.1,
+            "total": 1.1,
+            "valid": true,
+            "calculated_total": 1.1
+          }
+        ],
+        "calculated_total": 6.9,
+        "invoice_total": 6.9,
+        "totals_match": true,
+        "item_count": 4,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "date": "05/04/2018",
+        "address": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",
+        "total": "6.90",
+        "tax": "0.39",
+        "category": "meals",
+        "items": [
+          {
+            "name": "SR 100100000031- 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 4.4,
+            "total": 4.4,
+            "valid": true,
+            "calculated_total": 4.4
+          },
+          {
+            "name": "SR 100100000064-Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.5,
+            "total": 0.5,
+            "valid": true,
+            "calculated_total": 0.5
+          },
+          {
+            "name": "SR 100100000065-Add Meats",
+            "quantity": 1.0,
+            "unit_price": 0.9,
+            "total": 0.9,
+            "valid": true,
+            "calculated_total": 0.9
+          },
+          {
+            "name": "SR 100100000015- Vegetable",
+            "quantity": 1.0,
+            "unit_price": 1.1,
+            "total": 1.1,
+            "valid": true,
+            "calculated_total": 1.1
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 4,
+        "totals_match": true,
+        "calculated_total": 6.9
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51006414427_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+          "date": "04/04/2018",
+          "address": "12, Jalan Tampoi 7/4, Kawasan Perindustrian Tampoi, 81200 Johor Bahru, Johor",
+          "total": "7.60",
+          "tax": "0.43",
+          "category": "meals",
+          "items": [
+            {
+              "name": "SR 100100000035- 1 Meat + 3 Vege",
+              "quantity": 1,
+              "unit_price": 7.1,
+              "total": 7.1
+            },
+            {
+              "name": "SR 100100000064-Add Vegetable",
+              "quantity": 1,
+              "unit_price": 0.5,
+              "total": 0.5
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768155522-2rSzMmtig4j0ZzLZSCGd",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768155522,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"UNIHAKKA INTERNATIONAL SDN BHD\",\n  \"date\": \"04/04/2018\",\n  \"address\": \"12, Jalan Tampoi 7/4, Kawasan Perindustrian Tampoi, 81200 Johor Bahru, Johor\",\n  \"total\": \"7.60\",\n  \"tax\": \"0.43\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"SR 100100000035- 1 Meat + 3 Vege\",\n      \"quantity\": 1,\n      \"unit_price\": 7.10,\n      \"total\": 7.10\n    },\n    {\n      \"name\": \"SR 100100000064-Add Vegetable\",\n      \"quantity\": 1,\n      \"unit_price\": 0.50,\n      \"total\": 0.50\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 16824,
+            "completion_tokens": 226,
+            "total_tokens": 17050,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 58,
+        "extracted_fields": {
+          "date": null,
+          "total": "7.60",
+          "tax": null,
+          "company": "A04013",
+          "address": "18040402170361 Item Qty Total SR I00100000035- 1 Meat + 3 Vege $7.10 1 $7.10 SR 100100000064-Add Vegetable $0.50 $0.50 A Total Amount: $7.60 19 10 GST @6%: $0.43 Nett Total: $7.60 Payment Mode Amount CASH $7.60 2 Change $0.00 GST Summary Amount($) Tax($) SR = GST @6% 7.17 0.43 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA (Price Inclusive Of GST) Thank You & Come Again! Like and Follow Us on Facebook! Facebook.com/BarWangRice 4 . 2 - ~ h - # * $ # J i"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "SR 100100000035- 1 Meat + 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 7.1,
+            "total": 7.1,
+            "valid": true,
+            "calculated_total": 7.1
+          },
+          {
+            "name": "SR 100100000064-Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.5,
+            "total": 0.5,
+            "valid": true,
+            "calculated_total": 0.5
+          }
+        ],
+        "calculated_total": 7.6,
+        "invoice_total": 7.6,
+        "totals_match": true,
+        "item_count": 2,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "date": "04/04/2018",
+        "address": "12, Jalan Tampoi 7/4, Kawasan Perindustrian Tampoi, 81200 Johor Bahru, Johor",
+        "total": "7.60",
+        "tax": "0.43",
+        "category": "meals",
+        "items": [
+          {
+            "name": "SR 100100000035- 1 Meat + 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 7.1,
+            "total": 7.1,
+            "valid": true,
+            "calculated_total": 7.1
+          },
+          {
+            "name": "SR 100100000064-Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.5,
+            "total": 0.5,
+            "valid": true,
+            "calculated_total": 0.5
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": true,
+        "calculated_total": 7.6
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51006619760_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+          "date": "02/01/2016",
+          "address": "NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+          "total": "27.46",
+          "tax": "1.64",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "CLOROX BLEACH ORIGINAL 4L",
+              "quantity": 1,
+              "unit_price": 11.9,
+              "total": 11.9
+            },
+            {
+              "name": "COCON SALT & LEMON CANDY",
+              "quantity": 4,
+              "unit_price": 4.3,
+              "total": 17.2
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768156326-xCXqWTvPSvnU75kMkAdv",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768156327,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"KEDAI UBAT & RUNCIT HONG NING SDN. BHD.\",\n  \"date\": \"02/01/2016\",\n  \"address\": \"NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR\",\n  \"total\": \"27.46\",\n  \"tax\": \"1.64\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CLOROX BLEACH ORIGINAL 4L\",\n      \"quantity\": 1,\n      \"unit_price\": 11.90,\n      \"total\": 11.90\n    },\n    {\n      \"name\": \"COCON SALT & LEMON CANDY\",\n      \"quantity\": 4,\n      \"unit_price\": 4.30,\n      \"total\": 17.20\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2288,
+            "completion_tokens": 212,
+            "total_tokens": 2500,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 51,
+        "extracted_fields": {
+          "date": null,
+          "total": null,
+          "tax": null,
+          "company": "KEDAIUBAT & RUNCIT HONG",
+          "address": "717853-P) (GST ID No : (002006163456) NO.8,JALANLANGKUNING, KEPONGBARI. 5210KUALA LUMPUR Tel: 03-6273 2163 Bill No : POKA18958 Date : 02/01/6 11:41:47AM Canhier : admin Paymont : Canh Itwm Qty Price Amount CLOROXBLEACHONIGINAL4L@I1.23 935682313 1 11.90 11.90 X.R. COCON SALT &LEMON CANDY @A.M6 953643701 4 4.30 17,20 SR NotArm @G6T6% 19.10 Carh Paid 29.10 4 Card Paid 0.00 Change 0.00 . Round Ad)"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "CLOROX BLEACH ORIGINAL 4L",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "COCON SALT & LEMON CANDY",
+            "quantity": 4.0,
+            "unit_price": 4.3,
+            "total": 17.2,
+            "valid": true,
+            "calculated_total": 17.2
+          }
+        ],
+        "calculated_total": 29.1,
+        "invoice_total": 27.46,
+        "totals_match": false,
+        "item_count": 2,
+        "confidence": "medium",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 1.6400000000000006,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "date": "02/01/2016",
+        "address": "NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+        "total": "27.46",
+        "tax": "1.64",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "CLOROX BLEACH ORIGINAL 4L",
+            "quantity": 1.0,
+            "unit_price": 11.9,
+            "total": 11.9,
+            "valid": true,
+            "calculated_total": 11.9
+          },
+          {
+            "name": "COCON SALT & LEMON CANDY",
+            "quantity": 4.0,
+            "unit_price": 4.3,
+            "total": 17.2,
+            "valid": true,
+            "calculated_total": 17.2
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": false,
+        "calculated_total": 29.1
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51006828200_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "YHM Mid Valley",
+          "date": "15/12/2017",
+          "address": "Lot T-015b, Level 3, Mid Valley City, Langkaran Syed Putra, 59201 Kuala Lumpur Malaysia",
+          "total": "21.60",
+          "tax": "1.23",
+          "category": "meals",
+          "items": [
+            {
+              "name": "Karaage",
+              "quantity": 1,
+              "unit_price": 3.8,
+              "total": 3.8
+            },
+            {
+              "name": "Ntm Beef Bukkake",
+              "quantity": 1,
+              "unit_price": 17.8,
+              "total": 17.8
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768156427-64T50zPnwBnBDO2kC2sN",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768156427,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"YHM Mid Valley\",\n  \"date\": \"15/12/2017\",\n  \"address\": \"Lot T-015b, Level 3, Mid Valley City, Langkaran Syed Putra, 59201 Kuala Lumpur Malaysia\",\n  \"total\": \"21.60\",\n  \"tax\": \"1.23\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"Karaage\",\n      \"quantity\": 1,\n      \"unit_price\": 3.80,\n      \"total\": 3.80\n    },\n    {\n      \"name\": \"Ntm Beef Bukkake\",\n      \"quantity\": 1,\n      \"unit_price\": 17.80,\n      \"total\": 17.80\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2969,
+            "completion_tokens": 190,
+            "total_tokens": 3159,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 56,
+        "extracted_fields": {
+          "date": "15/12/2017",
+          "total": "21.60",
+          "tax": "20.37",
+          "company": "YiM Mid Valley",
+          "address": "5920l Kuala Lumpur Malaysia. 002105827328 * TAX INVOICE . Ord O. 1010758 15/12/2017 08:00 PM Rece-pt No.:001-1402935 Pax: 1 Casher :Cashier Eat In Item Q1y U.Price Amount Tax FG-H00030 1 3.80 3.80 3R Karaage FG-H00088 1 17.80 17.80 SR ntm Beef Bukkare L SubTotal 21.60 Total 21.60 TOTAL:MYR 21.60 Total Excluded Tax 20.37 1 23 Payment Detail: Cas 22.00 Cash change 0 , 40 Tax Summary Tax Code % Amount(MYR) Tax(MYR) SR 6 20.37 1.23 k** Thank You k*k* Please Come Again."
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "Karaage",
+            "quantity": 1.0,
+            "unit_price": 3.8,
+            "total": 3.8,
+            "valid": true,
+            "calculated_total": 3.8
+          },
+          {
+            "name": "Ntm Beef Bukkake",
+            "quantity": 1.0,
+            "unit_price": 17.8,
+            "total": 17.8,
+            "valid": true,
+            "calculated_total": 17.8
+          }
+        ],
+        "calculated_total": 21.6,
+        "invoice_total": 21.6,
+        "totals_match": true,
+        "item_count": 2,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "YHM Mid Valley",
+        "date": "15/12/2017",
+        "address": "Lot T-015b, Level 3, Mid Valley City, Langkaran Syed Putra, 59201 Kuala Lumpur Malaysia",
+        "total": "21.60",
+        "tax": "1.23",
+        "category": "meals",
+        "items": [
+          {
+            "name": "Karaage",
+            "quantity": 1.0,
+            "unit_price": 3.8,
+            "total": 3.8,
+            "valid": true,
+            "calculated_total": 3.8
+          },
+          {
+            "name": "Ntm Beef Bukkake",
+            "quantity": 1.0,
+            "unit_price": 17.8,
+            "total": 17.8,
+            "valid": true,
+            "calculated_total": 17.8
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": true,
+        "calculated_total": 21.6
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51007339160_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "SANYU STATIONERY SHOP",
+          "date": "21/12/2017",
+          "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+          "total": "3.90",
+          "tax": "0.22",
+          "category": "supplies",
+          "items": [
+            {
+              "name": "CAMPAP CR 36364 A4 10S BRIEF CARD (CAMPAP ARTO)",
+              "quantity": 1,
+              "unit_price": 3.9,
+              "total": 3.9
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768156553-XQ2KJEEMObzeOfuJn7Gk",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768156554,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"SANYU STATIONERY SHOP\",\n  \"date\": \"21/12/2017\",\n  \"address\": \"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM\",\n  \"total\": \"3.90\",\n  \"tax\": \"0.22\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CAMPAP CR 36364 A4 10S BRIEF CARD (CAMPAP ARTO)\",\n      \"quantity\": 1,\n      \"unit_price\": 3.90,\n      \"total\": 3.90\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 1748,
+            "completion_tokens": 172,
+            "total_tokens": 1920,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 53,
+        "extracted_fields": {
+          "date": "21/12/2017",
+          "total": "3.90",
+          "tax": null,
+          "company": "SANYU STATIONERY SHOP",
+          "address": "13/X 40170 SETIA ALAM Mobile /Whatsapps : +6012-918 7937 Tel: +603-3362 4137 GST ID No: 001531760640 TAX INVOICE Owned By: SANYU SUPPLY SDN BHD (1135772-K) CASH SALES COUNTER 1.2000-0240 CAMPAP CR 36364 A4 10S BRIEF CARD (CAMPAP ARTO) 1 X3.9000 3.90 SR Total Sales Inclusive GST @6% 3.90 Discount 0.00 Total 3.90 Round Adj 0.00 Final Total 3.90 CASH 10.00 CHANGE 6.10 GST Summary Amount(RM) Tax(RM) SR @ 6% 3.68 0.22 INV NO: CS-SA-0131945 Date : 21/12/2017 Total Qty: 1 Print Time : Thursday, 21 December, 2017 2:13:48 PM Goods sold are not Returnable & Refundable THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN. TERIMA KASIH SILA DATANG LAGI ** PLEASE KEEP THIS RECEIPT FOR PROVE OF PURCHASE DATE FOR I.T PRODUCT WARRANTY PURPOSE ** Follow us in Facebook: Sanyu.Stationery"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "CAMPAP CR 36364 A4 10S BRIEF CARD (CAMPAP ARTO)",
+            "quantity": 1.0,
+            "unit_price": 3.9,
+            "total": 3.9,
+            "valid": true,
+            "calculated_total": 3.9
+          }
+        ],
+        "calculated_total": 3.9,
+        "invoice_total": 3.9,
+        "totals_match": true,
+        "item_count": 1,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "supplies",
+        "confidence": "high",
+        "source": "vlm+vendor",
+        "matched_keywords": [
+          "stationery"
+        ]
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "SANYU STATIONERY SHOP",
+        "date": "21/12/2017",
+        "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "total": "3.90",
+        "tax": "0.22",
+        "category": "supplies",
+        "items": [
+          {
+            "name": "CAMPAP CR 36364 A4 10S BRIEF CARD (CAMPAP ARTO)",
+            "quantity": 1.0,
+            "unit_price": 3.9,
+            "total": 3.9,
+            "valid": true,
+            "calculated_total": 3.9
+          }
+        ],
+        "category_confidence": "high",
+        "category_source": "vlm+vendor",
+        "item_count": 1,
+        "totals_match": true,
+        "calculated_total": 3.9
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51007846288_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+          "date": "06/06/2018",
+          "address": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",
+          "total": "7.25",
+          "tax": "0.00",
+          "category": "meals",
+          "items": [
+            {
+              "name": "1 Meat + 3 Vege",
+              "quantity": 1,
+              "unit_price": 6.69,
+              "total": 6.69
+            },
+            {
+              "name": "Add Vegetable",
+              "quantity": 1,
+              "unit_price": 0.56,
+              "total": 0.56
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768156624-XhYrgxkflb2vdEjazoJx",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768156625,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"UNIHAKKA INTERNATIONAL SDN BHD\",\n  \"date\": \"06/06/2018\",\n  \"address\": \"12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor\",\n  \"total\": \"7.25\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"1 Meat + 3 Vege\",\n      \"quantity\": 1,\n      \"unit_price\": 6.69,\n      \"total\": 6.69\n    },\n    {\n      \"name\": \"Add Vegetable\",\n      \"quantity\": 1,\n      \"unit_price\": 0.56,\n      \"total\": 0.56\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 16824,
+            "completion_tokens": 194,
+            "total_tokens": 17018,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 51,
+        "extracted_fields": {
+          "date": null,
+          "total": "7.25",
+          "tax": null,
+          "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+          "address": "18060602160364 Total Qty Item SR 100100000035- 1 Meat + 3 Vege RM6.69 RM6.69 SR I00100000064-Add Vegetable RM0.56 RM0.56 Total Amount: RM7.25 GST @0%: RM0.00 Nett Total: RM7.25 Amount Payment Mode RM7.25 CASH RM0.00 Change Tax(RM) Amount(RM) GSTSummary 000 7.25 SR = GST @0% GST REG #000656195584 BAR WANG RICE@PERMAS JAYA Thank You & Come Again! Like and Follow Us on Facebook! Facebook.com/BarWangRice $ * 0 1 4 i spidle"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "1 Meat + 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 6.69,
+            "total": 6.69,
+            "valid": true,
+            "calculated_total": 6.69
+          },
+          {
+            "name": "Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.56,
+            "total": 0.56,
+            "valid": true,
+            "calculated_total": 0.56
+          }
+        ],
+        "calculated_total": 7.25,
+        "invoice_total": 7.25,
+        "totals_match": true,
+        "item_count": 2,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 0.0,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "date": "06/06/2018",
+        "address": "12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor",
+        "total": "7.25",
+        "tax": "0.00",
+        "category": "meals",
+        "items": [
+          {
+            "name": "1 Meat + 3 Vege",
+            "quantity": 1.0,
+            "unit_price": 6.69,
+            "total": 6.69,
+            "valid": true,
+            "calculated_total": 6.69
+          },
+          {
+            "name": "Add Vegetable",
+            "quantity": 1.0,
+            "unit_price": 0.56,
+            "total": 0.56,
+            "valid": true,
+            "calculated_total": 0.56
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 2,
+        "totals_match": true,
+        "calculated_total": 7.25
+      }
+    },
+    {
+      "image_path": "data\\edge_cases\\02_low_contrast\\X51008099086_low_contrast.jpg",
+      "success": true,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {
+          "company": "RESTORAN WAN SHENG",
+          "date": "29-06-2018",
+          "address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+          "total": "7.20",
+          "tax": "0.00",
+          "category": "meals",
+          "items": [
+            {
+              "name": "Kopi O (B)",
+              "quantity": 1,
+              "unit_price": 2.0,
+              "total": 2.0
+            },
+            {
+              "name": "Cham (B)",
+              "quantity": 1,
+              "unit_price": 2.1,
+              "total": 2.1
+            },
+            {
+              "name": "Nescafe (B)",
+              "quantity": 1,
+              "unit_price": 2.5,
+              "total": 2.5
+            },
+            {
+              "name": "Take Away",
+              "quantity": 3,
+              "unit_price": 0.2,
+              "total": 0.6
+            }
+          ]
+        },
+        "raw_response": {
+          "id": "gen-1768157418-lGIXXj3s6LJczXeiUJEa",
+          "provider": "ModelRun",
+          "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+          "object": "chat.completion",
+          "created": 1768157419,
+          "choices": [
+            {
+              "logprobs": null,
+              "finish_reason": "stop",
+              "native_finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"company\": \"RESTORAN WAN SHENG\",\n  \"date\": \"29-06-2018\",\n  \"address\": \"NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR\",\n  \"total\": \"7.20\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"Kopi O (B)\",\n      \"quantity\": 1,\n      \"unit_price\": 2.00,\n      \"total\": 2.00\n    },\n    {\n      \"name\": \"Cham (B)\",\n      \"quantity\": 1,\n      \"unit_price\": 2.10,\n      \"total\": 2.10\n    },\n    {\n      \"name\": \"Nescafe (B)\",\n      \"quantity\": 1,\n      \"unit_price\": 2.50,\n      \"total\": 2.50\n    },\n    {\n      \"name\": \"Take Away\",\n      \"quantity\": 3,\n      \"unit_price\": 0.20,\n      \"total\": 0.60\n    }\n  ]\n}",
+                "refusal": null,
+                "reasoning": null
+              }
+            }
+          ],
+          "system_fingerprint": null,
+          "usage": {
+            "prompt_tokens": 2705,
+            "completion_tokens": 287,
+            "total_tokens": 2992,
+            "cost": 0,
+            "is_byok": false,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "video_tokens": 0
+            },
+            "cost_details": {
+              "upstream_inference_cost": null,
+              "upstream_inference_prompt_cost": 0,
+              "upstream_inference_completions_cost": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "image_tokens": 0
+            }
+          }
+        },
+        "success": true
+      },
+      "ocr_result": {
+        "success": true,
+        "text_blocks": 46,
+        "extracted_fields": {
+          "date": "29-06-2018",
+          "total": "7.20",
+          "tax": null,
+          "company": "RESTORAN WAN SHENG",
+          "address": "001335787520 Tax Invoice INV No.: 1216991 Cashier: Nicole Date : 29-06-2018 16:13:05 Description Qty U.price Total TAX Kopi O (B) 1 x 2.00 2.00 ZRL Cham (B) 1 x 2.10 2.10 ZRL Nescafe (B) 1 x 2.50 2.50 ZRL Take Away 3 x 0.20 0.60 ZRL Total QTY: 6 Total (Excluding GST): 7.20 Total (Inclusive of GST): 7.20 TOTAL: 7.20 CASH : 7.20 GST Summary Amount(RM) Tax(RM) ZRL (@ 0%) 7.20 0.00"
+        }
+      },
+      "table_result": {
+        "items": [
+          {
+            "name": "Kopi O (B)",
+            "quantity": 1.0,
+            "unit_price": 2.0,
+            "total": 2.0,
+            "valid": true,
+            "calculated_total": 2.0
+          },
+          {
+            "name": "Cham (B)",
+            "quantity": 1.0,
+            "unit_price": 2.1,
+            "total": 2.1,
+            "valid": true,
+            "calculated_total": 2.1
+          },
+          {
+            "name": "Nescafe (B)",
+            "quantity": 1.0,
+            "unit_price": 2.5,
+            "total": 2.5,
+            "valid": true,
+            "calculated_total": 2.5
+          },
+          {
+            "name": "Take Away",
+            "quantity": 3.0,
+            "unit_price": 0.2,
+            "total": 0.6,
+            "valid": true,
+            "calculated_total": 0.6
+          }
+        ],
+        "calculated_total": 7.2,
+        "invoice_total": 7.2,
+        "totals_match": true,
+        "item_count": 4,
+        "confidence": "high",
+        "source": "vlm",
+        "validation": {
+          "total_difference": 8.881784197001252e-16,
+          "all_items_valid": true
+        }
+      },
+      "category_result": {
+        "category": "meals",
+        "confidence": "medium",
+        "source": "vlm",
+        "matched_keywords": []
+      },
+      "validation_result": null,
+      "errors": [],
+      "invoice_data": {
+        "company": "RESTORAN WAN SHENG",
+        "date": "29-06-2018",
+        "address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "total": "7.20",
+        "tax": "0.00",
+        "category": "meals",
+        "items": [
+          {
+            "name": "Kopi O (B)",
+            "quantity": 1.0,
+            "unit_price": 2.0,
+            "total": 2.0,
+            "valid": true,
+            "calculated_total": 2.0
+          },
+          {
+            "name": "Cham (B)",
+            "quantity": 1.0,
+            "unit_price": 2.1,
+            "total": 2.1,
+            "valid": true,
+            "calculated_total": 2.1
+          },
+          {
+            "name": "Nescafe (B)",
+            "quantity": 1.0,
+            "unit_price": 2.5,
+            "total": 2.5,
+            "valid": true,
+            "calculated_total": 2.5
+          },
+          {
+            "name": "Take Away",
+            "quantity": 3.0,
+            "unit_price": 0.2,
+            "total": 0.6,
+            "valid": true,
+            "calculated_total": 0.6
+          }
+        ],
+        "category_confidence": "medium",
+        "category_source": "vlm",
+        "item_count": 4,
+        "totals_match": true,
+        "calculated_total": 7.2
+      }
+    }
+  ]
+}

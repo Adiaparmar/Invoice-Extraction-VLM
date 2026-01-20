@@ -1,0 +1,261 @@
+{
+  "image_path": "data/test/img/X51005675914.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "BEYOND BROTHERS HARDWARE",
+      "date": "10/01/2017",
+      "address": "LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",
+      "total": 67.85,
+      "tax": 3.84,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "PENTENS PUTTY FILLER 500G",
+          "quantity": 1,
+          "unit_price": 5.3,
+          "total": 5.3
+        },
+        {
+          "name": "PAPAN CAT",
+          "quantity": 1,
+          "unit_price": 2.12,
+          "total": 2.12
+        },
+        {
+          "name": "TUPAI ROLLER 7\" SET",
+          "quantity": 1,
+          "unit_price": 8.48,
+          "total": 8.48
+        },
+        {
+          "name": "MAXILITE 7L 14138",
+          "quantity": 1,
+          "unit_price": 39.22,
+          "total": 39.22
+        },
+        {
+          "name": "ARROW TALI TAPE 7 SM (OFFER)",
+          "quantity": 1,
+          "unit_price": 8.48,
+          "total": 8.48
+        },
+        {
+          "name": "SCAFFER BIASA 3'",
+          "quantity": 1,
+          "unit_price": 4.24,
+          "total": 4.24
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"BEYOND BROTHERS HARDWARE\",\n  \"date\": \"10/01/2017\",\n  \"address\": \"LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR\",\n  \"total\": 67.85,\n  \"tax\": 3.84,\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"PENTENS PUTTY FILLER 500G\", \"quantity\": 1, \"unit_price\": 5.30, \"total\": 5.30},\n    {\"name\": \"PAPAN CAT\", \"quantity\": 1, \"unit_price\": 2.12, \"total\": 2.12},\n    {\"name\": \"TUPAI ROLLER 7\\\" SET\", \"quantity\": 1, \"unit_price\": 8.48, \"total\": 8.48},\n    {\"name\": \"MAXILITE 7L 14138\", \"quantity\": 1, \"unit_price\": 39.22, \"total\": 39.22},\n    {\"name\": \"ARROW TALI TAPE 7 SM (OFFER)\", \"quantity\": 1, \"unit_price\": 8.48, \"total\": 8.48},\n    {\"name\": \"SCAFFER BIASA 3'\", \"quantity\": 1, \"unit_price\": 4.24, \"total\": 4.24}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PENTENS PUTTY FILLER 500G",
+        "quantity": 1.0,
+        "unit_price": 5.3,
+        "total": 5.3,
+        "valid": true,
+        "calculated_total": 5.3
+      },
+      {
+        "name": "PAPAN CAT",
+        "quantity": 1.0,
+        "unit_price": 2.12,
+        "total": 2.12,
+        "valid": true,
+        "calculated_total": 2.12
+      },
+      {
+        "name": "TUPAI ROLLER 7\" SET",
+        "quantity": 1.0,
+        "unit_price": 8.48,
+        "total": 8.48,
+        "valid": true,
+        "calculated_total": 8.48
+      },
+      {
+        "name": "MAXILITE 7L 14138",
+        "quantity": 1.0,
+        "unit_price": 39.22,
+        "total": 39.22,
+        "valid": true,
+        "calculated_total": 39.22
+      },
+      {
+        "name": "ARROW TALI TAPE 7 SM (OFFER)",
+        "quantity": 1.0,
+        "unit_price": 8.48,
+        "total": 8.48,
+        "valid": true,
+        "calculated_total": 8.48
+      },
+      {
+        "name": "SCAFFER BIASA 3'",
+        "quantity": 1.0,
+        "unit_price": 4.24,
+        "total": 4.24,
+        "valid": true,
+        "calculated_total": 4.24
+      }
+    ],
+    "calculated_total": 67.84,
+    "invoice_total": 67.85,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.010000000000005116,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "BEYOND BROTHERS HARDWARE",
+        "ground_truth": "BEYOND BROTHERS HARDWARE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "10/01/2017",
+        "ground_truth": "10/11/2017",
+        "ocr_value": null,
+        "gt_similarity": 90,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 67.85,
+        "ground_truth": "67.85",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 3.84,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",
+        "ground_truth": "LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "BEYOND BROTHERS HARDWARE",
+    "date": "10/01/2017",
+    "address": "LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",
+    "total": 67.85,
+    "tax": 3.84,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "PENTENS PUTTY FILLER 500G",
+        "quantity": 1.0,
+        "unit_price": 5.3,
+        "total": 5.3,
+        "valid": true,
+        "calculated_total": 5.3
+      },
+      {
+        "name": "PAPAN CAT",
+        "quantity": 1.0,
+        "unit_price": 2.12,
+        "total": 2.12,
+        "valid": true,
+        "calculated_total": 2.12
+      },
+      {
+        "name": "TUPAI ROLLER 7\" SET",
+        "quantity": 1.0,
+        "unit_price": 8.48,
+        "total": 8.48,
+        "valid": true,
+        "calculated_total": 8.48
+      },
+      {
+        "name": "MAXILITE 7L 14138",
+        "quantity": 1.0,
+        "unit_price": 39.22,
+        "total": 39.22,
+        "valid": true,
+        "calculated_total": 39.22
+      },
+      {
+        "name": "ARROW TALI TAPE 7 SM (OFFER)",
+        "quantity": 1.0,
+        "unit_price": 8.48,
+        "total": 8.48,
+        "valid": true,
+        "calculated_total": 8.48
+      },
+      {
+        "name": "SCAFFER BIASA 3'",
+        "quantity": 1.0,
+        "unit_price": 4.24,
+        "total": 4.24,
+        "valid": true,
+        "calculated_total": 4.24
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 67.84
+  }
+}

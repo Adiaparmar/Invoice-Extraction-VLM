@@ -1,0 +1,178 @@
+{
+  "total_processed": 10,
+  "successful": 0,
+  "failed": 10,
+  "success_rate": 0.0,
+  "results": [
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005433556_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005444041_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005568866_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005663309_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005705729_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005746206_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005746210_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005757308_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005764161_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\10_skewed\\X51005806719_skewed.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions"
+      ]
+    }
+  ]
+}

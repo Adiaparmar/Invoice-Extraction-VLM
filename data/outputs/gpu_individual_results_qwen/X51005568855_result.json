@@ -1,0 +1,413 @@
+{
+  "image_path": "data/test/img/X51005568855.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "POPULAR BOOK CO. (M) SDN BHD",
+      "date": "23/12/17",
+      "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA CHERAS LEISURE MALL",
+      "total": "140.65",
+      "tax": "4.18",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "Shoe White SW1101*2S",
+          "quantity": 1,
+          "unit_price": 4.29,
+          "total": 4.29
+        },
+        {
+          "name": "MR C.TAPE REF WH624R-KIT KAT 2F (PM) 17G",
+          "quantity": 1,
+          "unit_price": 31.99,
+          "total": 31.99
+        },
+        {
+          "name": "Oxford-Coin Box",
+          "quantity": 1,
+          "unit_price": 1.35,
+          "total": 1.35
+        },
+        {
+          "name": "BTS RM10 Voucher Issu",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "FC GRIP BP0.5 BLK PK Member Discount",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "FC GRIP BP0.5 BLU PK Member Discount",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "3M GlueStick 7gm 4's STAT-PROMO SPECIAL",
+          "quantity": 1,
+          "unit_price": 10.59,
+          "total": 10.59
+        },
+        {
+          "name": "PU F/C B/L A4 450's STAT-PROMO SPECIAL",
+          "quantity": 1,
+          "unit_price": 16.99,
+          "total": 16.99
+        },
+        {
+          "name": "PLUS stapler set 010E STAT-PROMO SPECIAL",
+          "quantity": 1,
+          "unit_price": 8.89,
+          "total": 8.89
+        },
+        {
+          "name": "FC EXM.ERS 4S 187016 STAT-PROMO SPECIAL",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "S4 SUPER S M AKT SPM [BK] Rev-BTS Promotion",
+          "quantity": 1,
+          "unit_price": 9.9,
+          "total": 9.9
+        },
+        {
+          "name": "SUCCESS SPM ADD MATHS[BK] Rev-BTS Promotion",
+          "quantity": 1,
+          "unit_price": 37.0,
+          "total": 37.0
+        },
+        {
+          "name": "SUCCESS SPM SCI [BK] Rev-BTS Promotion",
+          "quantity": 1,
+          "unit_price": 35.7,
+          "total": 35.7
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"POPULAR BOOK CO. (M) SDN BHD\",\n  \"date\": \"23/12/17\",\n  \"address\": \"NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA CHERAS LEISURE MALL\",\n  \"total\": \"140.65\",\n  \"tax\": \"4.18\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"Shoe White SW1101*2S\", \"quantity\": 1, \"unit_price\": 4.29, \"total\": 4.29},\n    {\"name\": \"MR C.TAPE REF WH624R-KIT KAT 2F (PM) 17G\", \"quantity\": 1, \"unit_price\": 31.99, \"total\": 31.99},\n    {\"name\": \"Oxford-Coin Box\", \"quantity\": 1, \"unit_price\": 1.35, \"total\": 1.35},\n    {\"name\": \"BTS RM10 Voucher Issu\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20},\n    {\"name\": \"FC GRIP BP0.5 BLK PK Member Discount\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20},\n    {\"name\": \"FC GRIP BP0.5 BLU PK Member Discount\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20},\n    {\"name\": \"3M GlueStick 7gm 4's STAT-PROMO SPECIAL\", \"quantity\": 1, \"unit_price\": 10.59, \"total\": 10.59},\n    {\"name\": \"PU F/C B/L A4 450's STAT-PROMO SPECIAL\", \"quantity\": 1, \"unit_price\": 16.99, \"total\": 16.99},\n    {\"name\": \"PLUS stapler set 010E STAT-PROMO SPECIAL\", \"quantity\": 1, \"unit_price\": 8.89, \"total\": 8.89},\n    {\"name\": \"FC EXM.ERS 4S 187016 STAT-PROMO SPECIAL\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"S4 SUPER S M AKT SPM [BK] Rev-BTS Promotion\", \"quantity\": 1, \"unit_price\": 9.90, \"total\": 9.90},\n    {\"name\": \"SUCCESS SPM ADD MATHS[BK] Rev-BTS Promotion\", \"quantity\": 1, \"unit_price\": 37.00, \"total\": 37.00},\n    {\"name\": \"SUCCESS SPM SCI [BK] Rev-BTS Promotion\", \"quantity\": 1, \"unit_price\": 35.70, \"total\": 35.70}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Shoe White SW1101*2S",
+        "quantity": 1.0,
+        "unit_price": 4.29,
+        "total": 4.29,
+        "valid": true,
+        "calculated_total": 4.29
+      },
+      {
+        "name": "MR C.TAPE REF WH624R-KIT KAT 2F (PM) 17G",
+        "quantity": 1.0,
+        "unit_price": 31.99,
+        "total": 31.99,
+        "valid": true,
+        "calculated_total": 31.99
+      },
+      {
+        "name": "Oxford-Coin Box",
+        "quantity": 1.0,
+        "unit_price": 1.35,
+        "total": 1.35,
+        "valid": true,
+        "calculated_total": 1.35
+      },
+      {
+        "name": "BTS RM10 Voucher Issu",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "FC GRIP BP0.5 BLK PK Member Discount",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "FC GRIP BP0.5 BLU PK Member Discount",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "3M GlueStick 7gm 4's STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 10.59,
+        "total": 10.59,
+        "valid": true,
+        "calculated_total": 10.59
+      },
+      {
+        "name": "PU F/C B/L A4 450's STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 16.99,
+        "total": 16.99,
+        "valid": true,
+        "calculated_total": 16.99
+      },
+      {
+        "name": "PLUS stapler set 010E STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 8.89,
+        "total": 8.89,
+        "valid": true,
+        "calculated_total": 8.89
+      },
+      {
+        "name": "FC EXM.ERS 4S 187016 STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "S4 SUPER S M AKT SPM [BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 9.9,
+        "total": 9.9,
+        "valid": true,
+        "calculated_total": 9.9
+      },
+      {
+        "name": "SUCCESS SPM ADD MATHS[BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 37.0,
+        "total": 37.0,
+        "valid": true,
+        "calculated_total": 37.0
+      },
+      {
+        "name": "SUCCESS SPM SCI [BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 35.7,
+        "total": 35.7,
+        "valid": true,
+        "calculated_total": 35.7
+      }
+    ],
+    "calculated_total": 173.2,
+    "invoice_total": 140.65,
+    "totals_match": false,
+    "item_count": 13,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 32.54999999999998,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "POPULAR BOOK CO. (M) SDN BHD",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "23/12/17",
+        "ground_truth": "23/12/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "140.65",
+        "ground_truth": "140.65",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.18",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA CHERAS LEISURE MALL",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "POPULAR BOOK CO. (M) SDN BHD",
+    "date": "23/12/17",
+    "address": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA CHERAS LEISURE MALL",
+    "total": "140.65",
+    "tax": "4.18",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "Shoe White SW1101*2S",
+        "quantity": 1.0,
+        "unit_price": 4.29,
+        "total": 4.29,
+        "valid": true,
+        "calculated_total": 4.29
+      },
+      {
+        "name": "MR C.TAPE REF WH624R-KIT KAT 2F (PM) 17G",
+        "quantity": 1.0,
+        "unit_price": 31.99,
+        "total": 31.99,
+        "valid": true,
+        "calculated_total": 31.99
+      },
+      {
+        "name": "Oxford-Coin Box",
+        "quantity": 1.0,
+        "unit_price": 1.35,
+        "total": 1.35,
+        "valid": true,
+        "calculated_total": 1.35
+      },
+      {
+        "name": "BTS RM10 Voucher Issu",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "FC GRIP BP0.5 BLK PK Member Discount",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "FC GRIP BP0.5 BLU PK Member Discount",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "3M GlueStick 7gm 4's STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 10.59,
+        "total": 10.59,
+        "valid": true,
+        "calculated_total": 10.59
+      },
+      {
+        "name": "PU F/C B/L A4 450's STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 16.99,
+        "total": 16.99,
+        "valid": true,
+        "calculated_total": 16.99
+      },
+      {
+        "name": "PLUS stapler set 010E STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 8.89,
+        "total": 8.89,
+        "valid": true,
+        "calculated_total": 8.89
+      },
+      {
+        "name": "FC EXM.ERS 4S 187016 STAT-PROMO SPECIAL",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "S4 SUPER S M AKT SPM [BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 9.9,
+        "total": 9.9,
+        "valid": true,
+        "calculated_total": 9.9
+      },
+      {
+        "name": "SUCCESS SPM ADD MATHS[BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 37.0,
+        "total": 37.0,
+        "valid": true,
+        "calculated_total": 37.0
+      },
+      {
+        "name": "SUCCESS SPM SCI [BK] Rev-BTS Promotion",
+        "quantity": 1.0,
+        "unit_price": 35.7,
+        "total": 35.7,
+        "valid": true,
+        "calculated_total": 35.7
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 13,
+    "totals_match": false,
+    "calculated_total": 173.2
+  }
+}

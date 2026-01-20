@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005442366.jpg",
+  "image_name": "X51005442366.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 37,
+    "extracted_fields": {
+      "date": "22-03-2018",
+      "total": null,
+      "tax": null,
+      "company": "Triple Six Point Enterprise 666",
+      "address": "666 No 14& 16 Jalan Permas 4/3 Bandar Baru Permas Jay: Tel:016-7574666 Receipt no: REC-0014888 Date: 22-03-2018 04:01:20 PM Payment Type: Cash Receipt (Receipt No.: REC-0014888) QTY ITEM PRICE TOTAL (RM) (RM) 1x VS FUJI500ml 10.00 10.00 1x Apollo cake 6.80 6.50 original 30s (Disc: 0.3000) 1x TG Cashew 4.20 4.20 nuts mixwd Almond smoke 1x TG Coated 1.90 1.90 coconut peanuts Discount 0.30 Total Amount 22.60 Tendered 22.60"
+    },
+    "full_text_length": 451
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "TRIPLE SIX POINT ENTERPRISE 666",
+        "ocr_value": "Triple Six Point Enterprise 666",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "22-03-2018",
+        "ocr_value": "22-03-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "22.60",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY",
+        "ocr_value": "666 No 14& 16 Jalan Permas 4/3 Bandar Baru Permas Jay: Tel:016-7574666 Receipt no: REC-0014888 Date: 22-03-2018 04:01:20 PM Payment Type: Cash Receipt (Receipt No.: REC-0014888) QTY ITEM PRICE TOTAL (RM) (RM) 1x VS FUJI500ml 10.00 10.00 1x Apollo cake 6.80 6.50 original 30s (Disc: 0.3000) 1x TG Cashew 4.20 4.20 nuts mixwd Almond smoke 1x TG Coated 1.90 1.90 coconut peanuts Discount 0.30 Total Amount 22.60 Tendered 22.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005442322.jpg",
+  "image_name": "X51005442322.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 71,
+    "extracted_fields": {
+      "date": null,
+      "total": "231.06",
+      "tax": null,
+      "company": "RESTAURANT",
+      "address": "1 JALAN DESA TEBRAU 81100 JOHCR BAHRU Tel: 07-3510749 Website: www.tonyromas.com.my Facebook: www.facebook.com/TRMALAYSIA GST ID:000436699136 2 TR1 1014 FAZLIN Chk 65991 Guest3 03 Mar 19 05:16:55 PM TBL43 / 1 1 NY STRIP 67.67 S Hedium Well RANCH BEANS SLAW NY STRIP 67.67 S 1 Medium FR ROASTED VEGE BAKED POTATO Loaded 1 NY STRIP 67.67 S Medium Well FR ROASTED VEGE FF ICE LATTE 9.35 S 7UP 9.35 S 1 PEPSI 9.35 S 1 Subtotal 231.06 10% Srv Chg 23.10 GST 06% 15.25 Total 269.40 RM 10 OFF FOR A MINIMUM OF RN 50 SPENT ON YOUR NEXT VISIT TO TONY ROMA'S !! GO TO:WWW.TONYCARES.COM PLEASE TELL US HOW WE ARE DOING Store # 0217 SURVEY VALIDATION CODE This Receipt With Validation Code Is Valid 3 Months From Date of Receipt One redemption per group, per visit. SUE RE HIRLNGTATTPOSTPIOn AVATTabTE Excelent pay benerits i growih rs Apaly at recruitmentitonyromas-com.my GST @6% included in total GSTSummary Amount(RM) GST(RM) S=GST 96%: 254.17 15.25 Z=GST GO%: 0.00 0.00"
+    },
+    "full_text_length": 1073
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GRAND COMPANIONS SDN BHD",
+        "ocr_value": "RESTAURANT",
+        "gt_similarity": 30,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03 MAR 19",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "269.40",
+        "ocr_value": "231.06",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT G112, AEON MALL TEBRAU CITY NO 1 JALAN DESA TEBRAU 81100 JOHOR BAHRU",
+        "ocr_value": "1 JALAN DESA TEBRAU 81100 JOHCR BAHRU Tel: 07-3510749 Website: www.tonyromas.com.my Facebook: www.facebook.com/TRMALAYSIA GST ID:000436699136 2 TR1 1014 FAZLIN Chk 65991 Guest3 03 Mar 19 05:16:55 PM TBL43 / 1 1 NY STRIP 67.67 S Hedium Well RANCH BEANS SLAW NY STRIP 67.67 S 1 Medium FR ROASTED VEGE BAKED POTATO Loaded 1 NY STRIP 67.67 S Medium Well FR ROASTED VEGE FF ICE LATTE 9.35 S 7UP 9.35 S 1 PEPSI 9.35 S 1 Subtotal 231.06 10% Srv Chg 23.10 GST 06% 15.25 Total 269.40 RM 10 OFF FOR A MINIMUM OF RN 50 SPENT ON YOUR NEXT VISIT TO TONY ROMA'S !! GO TO:WWW.TONYCARES.COM PLEASE TELL US HOW WE ARE DOING Store # 0217 SURVEY VALIDATION CODE This Receipt With Validation Code Is Valid 3 Months From Date of Receipt One redemption per group, per visit. SUE RE HIRLNGTATTPOSTPIOn AVATTabTE Excelent pay benerits i growih rs Apaly at recruitmentitonyromas-com.my GST @6% included in total GSTSummary Amount(RM) GST(RM) S=GST 96%: 254.17 15.25 Z=GST GO%: 0.00 0.00",
+        "gt_similarity": 44,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 0,
+      "accuracy": 0.0,
+      "hallucinations": 3,
+      "avg_similarity": 24.8
+    }
+  },
+  "errors": []
+}

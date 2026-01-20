@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007339161.jpg",
+  "image_name": "X51007339161.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 55,
+    "extracted_fields": {
+      "date": "29/11/2017",
+      "total": "2.30",
+      "tax": null,
+      "company": "CounteR.",
+      "address": "13/X 40170 SETIA ALAM Mobile /Whatsapps : +6012-918 7937 Tel: +603-3362 4137 GST ID No: 001531760640 TAX INVOICE Owned By : SANYU SUPPLY SDN BHD (1135772-K) CASH SALES COUNTER 1. 2020-0202 CASCTUS NUMBERING STICKER 60P/CRD (G-0113-NUM) 1 X 2.3000 2.30 SR Total Sales Inclusive GST @6% 2.30 Discount 0.00 Total 2.30 Round Adj 0.00 Final Total 2.30 CASH 5.40 CHANGE 3.10 GST Summary Amount(RM) Tax(RM) SR @ 6% 2.17 0.13 INV NO: CS-SA-0127451 Date : 29/11/2017 Total Qty: 1 Print Time : Wednesday, 29 November, 2017 4:21:39 Goods sold are not Returnable & Refundable THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN. TERIMA KASIH SILA DATANG LAGI ** PLEASE KEEP THIS RECEIPT FOR PROVE OF PURCHASE DATE FOR I.T PRODUCT WARRANTY PURPOSE ** Follow us in Facebook : Sanyu.Stationery"
+    },
+    "full_text_length": 844
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SANYU STATIONERY SHOP",
+        "ocr_value": "CounteR.",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29/11/2017",
+        "ocr_value": "29/11/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "2.30",
+        "ocr_value": "2.30",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ocr_value": "13/X 40170 SETIA ALAM Mobile /Whatsapps : +6012-918 7937 Tel: +603-3362 4137 GST ID No: 001531760640 TAX INVOICE Owned By : SANYU SUPPLY SDN BHD (1135772-K) CASH SALES COUNTER 1. 2020-0202 CASCTUS NUMBERING STICKER 60P/CRD (G-0113-NUM) 1 X 2.3000 2.30 SR Total Sales Inclusive GST @6% 2.30 Discount 0.00 Total 2.30 Round Adj 0.00 Final Total 2.30 CASH 5.40 CHANGE 3.10 GST Summary Amount(RM) Tax(RM) SR @ 6% 2.17 0.13 INV NO: CS-SA-0127451 Date : 29/11/2017 Total Qty: 1 Print Time : Wednesday, 29 November, 2017 4:21:39 Goods sold are not Returnable & Refundable THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN. TERIMA KASIH SILA DATANG LAGI ** PLEASE KEEP THIS RECEIPT FOR PROVE OF PURCHASE DATE FOR I.T PRODUCT WARRANTY PURPOSE ** Follow us in Facebook : Sanyu.Stationery",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 57.8
+    }
+  },
+  "errors": []
+}

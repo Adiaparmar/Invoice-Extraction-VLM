@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007103668.jpg",
+  "image_name": "X51007103668.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 45,
+    "extracted_fields": {
+      "date": "22-04-18",
+      "total": "1.54",
+      "tax": null,
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "address": "000306020352) (IOI PUCHONG) -TAX INVOICE- COTTON MOP S FZ07 - 20 9068374 1 X 8.90 8.90 HARD BROOM 484P W/4FT S WA03 - 12/144 9555221300275 1 X 5.90 5.90 NYLON BATH BROOM 718 4' S WA01 - 6/144 9555221300602 2 X 6.20 12.40 Item(s)3 Qty(s) : 4 Total Inl. GST@6% RM 27.20 CASH RM 27.20 2 GST @6% included in total RM 1.54 22-04-18 18:37 SH01 ZJ86 T3 R000064116 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 614
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "22-04-18",
+        "ocr_value": "22-04-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 27.20",
+        "ocr_value": "1.54",
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (IOI PUCHONG) -TAX INVOICE- COTTON MOP S FZ07 - 20 9068374 1 X 8.90 8.90 HARD BROOM 484P W/4FT S WA03 - 12/144 9555221300275 1 X 5.90 5.90 NYLON BATH BROOM 718 4' S WA01 - 6/144 9555221300602 2 X 6.20 12.40 Item(s)3 Qty(s) : 4 Total Inl. GST@6% RM 27.20 CASH RM 27.20 2 GST @6% included in total RM 1.54 22-04-18 18:37 SH01 ZJ86 T3 R000064116 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 52.8
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51009008095.jpg",
+  "image_name": "X51009008095.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 41,
+    "extracted_fields": {
+      "date": "19/03/2018",
+      "total": "30.00",
+      "tax": null,
+      "company": "BOON SENG PAPER SDN BHD (1248717-W)",
+      "address": "03-5519 0823 Fax : 03-5519 0823 GST ID : 001005957120 Tax Invoice No. : CS180319-0015 Qty RM Tax TAPE @ 2.50 12 30.00 SR Total Amt Incl. GST @ 6% : 31.80 Rounding Adjustment: 0.00 Total Amt Payable : 31.80 Paid Amount: 31.80 Change: 0.00 Total Qty Tender : 12 Deposit: GST Summary Amount Tax (RM) (RM). SR @ 6% 30.00 1.80 Total 30.00 1.80 THANK YOU Goods Sold are not returnable 19/03/2018 1:01:43 PM"
+    },
+    "full_text_length": 509
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BOON SENG PAPER SDN BHD",
+        "ocr_value": "BOON SENG PAPER SDN BHD (1248717-W)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19/03/2018",
+        "ocr_value": "19/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "31.80",
+        "ocr_value": "30.00",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": "03-5519 0823 Fax : 03-5519 0823 GST ID : 001005957120 Tax Invoice No. : CS180319-0015 Qty RM Tax TAPE @ 2.50 12 30.00 SR Total Amt Incl. GST @ 6% : 31.80 Rounding Adjustment: 0.00 Total Amt Payable : 31.80 Paid Amount: 31.80 Change: 0.00 Total Qty Tender : 12 Deposit: GST Summary Amount Tax (RM) (RM). SR @ 6% 30.00 1.80 Total 30.00 1.80 THANK YOU Goods Sold are not returnable 19/03/2018 1:01:43 PM",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 59.6
+    }
+  },
+  "errors": []
+}

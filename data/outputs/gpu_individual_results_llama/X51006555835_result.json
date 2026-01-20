@@ -1,0 +1,261 @@
+{
+  "image_path": "data/test/img/X51006555835.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "MAKASSAR FRESH MARKET SDN BHD",
+      "date": "29/08/2017",
+      "address": "GROUND FLOOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA, SELANGOR",
+      "total": 37.9,
+      "tax": 0.88,
+      "category": "retail",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 2.13,
+          "unit_price": 2.13,
+          "total": 2.13
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 2.78,
+          "unit_price": 2.78,
+          "total": 2.78
+        },
+        {
+          "name": "O.C. JUMBO",
+          "quantity": 2.97,
+          "unit_price": 2.97,
+          "total": 2.97
+        },
+        {
+          "name": "CR-VANILLA",
+          "quantity": 0.72,
+          "unit_price": 0.72,
+          "total": 0.72
+        },
+        {
+          "name": "CR-CORN",
+          "quantity": 0.72,
+          "unit_price": 0.72,
+          "total": 0.72
+        },
+        {
+          "name": "WF-F.EGG.V",
+          "quantity": 1.03,
+          "unit_price": 1.03,
+          "total": 1.03
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"MAKASSAR FRESH MARKET SDN BHD\",\n  \"date\": \"29/08/2017\",\n  \"address\": \"GROUND FLOOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA, SELANGOR\",\n  \"total\": 37.90,\n  \"tax\": 0.88,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"O.C. WHITE\",\n      \"quantity\": 2.13,\n      \"unit_price\": 2.13,\n      \"total\": 2.13\n    },\n    {\n      \"name\": \"WHOLEMEAL\",\n      \"quantity\": 2.78,\n      \"unit_price\": 2.78,\n      \"total\": 2.78\n    },\n    {\n      \"name\": \"O.C. JUMBO\",\n      \"quantity\": 2.97,\n      \"unit_price\": 2.97,\n      \"total\": 2.97\n    },\n    {\n      \"name\": \"CR-VANILLA\",\n      \"quantity\": 0.72,\n      \"unit_price\": 0.72,\n      \"total\": 0.72\n    },\n    {\n      \"name\": \"CR-CORN\",\n      \"quantity\": 0.72,\n      \"unit_price\": 0.72,\n      \"total\": 0.72\n    },\n    {\n      \"name\": \"WF-F.EGG.V\",\n      \"quantity\": 1.03,\n      \"unit_price\": 1.03,\n      \"total\": 1.03\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "CR-VANILLA",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "WF-F.EGG.V",
+        "quantity": 1.03,
+        "unit_price": 1.03,
+        "total": 1.03,
+        "valid": false,
+        "calculated_total": 1.06
+      }
+    ],
+    "calculated_total": 10.35,
+    "invoice_total": 37.9,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 27.549999999999997,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "market"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MAKASSAR FRESH MARKET SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 55,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "29/08/2017",
+        "ground_truth": "29/08/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 37.9,
+        "ground_truth": "37.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.88,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "GROUND FLOOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA, SELANGOR",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 62,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 63.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MAKASSAR FRESH MARKET SDN BHD",
+    "date": "29/08/2017",
+    "address": "GROUND FLOOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA, SELANGOR",
+    "total": 37.9,
+    "tax": 0.88,
+    "category": "retail",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "CR-VANILLA",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "WF-F.EGG.V",
+        "quantity": 1.03,
+        "unit_price": 1.03,
+        "total": 1.03,
+        "valid": false,
+        "calculated_total": 1.06
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 10.35
+  }
+}

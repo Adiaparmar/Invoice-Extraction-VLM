@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51007846360.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "IKANO HANDEL SDN BHD",
+      "date": "09/06/18",
+      "address": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+      "total": "46.20",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "1/2 Spri",
+          "quantity": 1,
+          "unit_price": 14.0,
+          "total": 14.0
+        },
+        {
+          "name": "Soft Bun",
+          "quantity": 2,
+          "unit_price": 0.9,
+          "total": 1.8
+        },
+        {
+          "name": "Mushroom",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "Add-On C",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "Chicken",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "15 Meatb",
+          "quantity": 1,
+          "unit_price": 14.1,
+          "total": 14.1
+        },
+        {
+          "name": "Minidish",
+          "quantity": 1,
+          "unit_price": 0.4,
+          "total": 0.4
+        },
+        {
+          "name": "Soft Drink",
+          "quantity": 2,
+          "unit_price": 1.8,
+          "total": 3.6
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"IKANO HANDEL SDN BHD\",\n  \"date\": \"09/06/18\",\n  \"address\": \"NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU\",\n  \"total\": \"46.20\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"1/2 Spri\", \"quantity\": 1, \"unit_price\": 14.00, \"total\": 14.00},\n    {\"name\": \"Soft Bun\", \"quantity\": 2, \"unit_price\": 0.90, \"total\": 1.80},\n    {\"name\": \"Mushroom\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"Add-On C\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20},\n    {\"name\": \"Chicken\", \"quantity\": 1, \"unit_price\": 4.20, \"total\": 4.20},\n    {\"name\": \"15 Meatb\", \"quantity\": 1, \"unit_price\": 14.10, \"total\": 14.10},\n    {\"name\": \"Minidish\", \"quantity\": 1, \"unit_price\": 0.40, \"total\": 0.40},\n    {\"name\": \"Soft Drink\", \"quantity\": 2, \"unit_price\": 1.80, \"total\": 3.60}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "1/2 Spri",
+        "quantity": 1.0,
+        "unit_price": 14.0,
+        "total": 14.0,
+        "valid": true,
+        "calculated_total": 14.0
+      },
+      {
+        "name": "Soft Bun",
+        "quantity": 2.0,
+        "unit_price": 0.9,
+        "total": 1.8,
+        "valid": true,
+        "calculated_total": 1.8
+      },
+      {
+        "name": "Mushroom",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Add-On C",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "Chicken",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "15 Meatb",
+        "quantity": 1.0,
+        "unit_price": 14.1,
+        "total": 14.1,
+        "valid": true,
+        "calculated_total": 14.1
+      },
+      {
+        "name": "Minidish",
+        "quantity": 1.0,
+        "unit_price": 0.4,
+        "total": 0.4,
+        "valid": true,
+        "calculated_total": 0.4
+      },
+      {
+        "name": "Soft Drink",
+        "quantity": 2.0,
+        "unit_price": 1.8,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      }
+    ],
+    "calculated_total": 46.2,
+    "invoice_total": 46.2,
+    "totals_match": true,
+    "item_count": 8,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 7.105427357601002e-15,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "IKANO HANDEL SDN BHD",
+        "ground_truth": "IKANO HANDEL SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/06/18",
+        "ground_truth": "09/06/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "46.20",
+        "ground_truth": "46.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+        "ground_truth": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "IKANO HANDEL SDN BHD",
+    "date": "09/06/18",
+    "address": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+    "total": "46.20",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "1/2 Spri",
+        "quantity": 1.0,
+        "unit_price": 14.0,
+        "total": 14.0,
+        "valid": true,
+        "calculated_total": 14.0
+      },
+      {
+        "name": "Soft Bun",
+        "quantity": 2.0,
+        "unit_price": 0.9,
+        "total": 1.8,
+        "valid": true,
+        "calculated_total": 1.8
+      },
+      {
+        "name": "Mushroom",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Add-On C",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "Chicken",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "15 Meatb",
+        "quantity": 1.0,
+        "unit_price": 14.1,
+        "total": 14.1,
+        "valid": true,
+        "calculated_total": 14.1
+      },
+      {
+        "name": "Minidish",
+        "quantity": 1.0,
+        "unit_price": 0.4,
+        "total": 0.4,
+        "valid": true,
+        "calculated_total": 0.4
+      },
+      {
+        "name": "Soft Drink",
+        "quantity": 2.0,
+        "unit_price": 1.8,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": true,
+    "calculated_total": 46.2
+  }
+}

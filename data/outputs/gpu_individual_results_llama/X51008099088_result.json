@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51008099088.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "RESTORAN WAN SHENG",
+      "date": "27/06/2018",
+      "address": "No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+      "total": "2.30",
+      "tax": "0.00",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** RESTORAN WAN SHENG\n*   **Date:** 27/06/2018\n*   **Address:** No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor\n*   **Total:** 2.30\n*   **Tax:** 0.00\n*   **Category:** meals\n*   **Items:**\n\n    *   **Cham (B)**: 1 x 2.10\n    *   **Take Away**: 1 x 0.20\n\n**JSON Output:**\n\n{\n    \"company\": \"RESTORAN WAN SHENG\",\n    \"date\": \"27/06/2018\",\n    \"address\": \"No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor\",\n    \"total\": 2.30,\n    \"tax\": 0.00,\n    \"category\": \"meals\",\n    \"items\": [\n        {\n            \"name\": \"Cham (B)\",\n            \"quantity\": 1,\n            \"unit_price\": 2.10,\n            \"total\": 2.10\n        },\n        {\n            \"name\": \"Take Away\",\n            \"quantity\": 1,\n            \"unit_price\": 0.20,\n            \"total\": 0.20\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 2.3,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTORAN WAN SHENG",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "27/06/2018",
+        "ground_truth": "27-06-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "2.30",
+        "ground_truth": "2.30",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTORAN WAN SHENG",
+    "date": "27/06/2018",
+    "address": "No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+    "total": "2.30",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

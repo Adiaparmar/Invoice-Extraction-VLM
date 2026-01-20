@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51005724623.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "KEDAI PAPAN YEW CHUAN",
+      "date": "08/03/2018",
+      "address": "LOT 276 JALAN BANTING 43800 DENGKIL SELANGOR",
+      "total": "312.70",
+      "tax": "17.70",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "SIMEN",
+          "quantity": 2,
+          "unit_price": 65.0,
+          "total": 130.0
+        },
+        {
+          "name": "PASIR HALUS (D)",
+          "quantity": 1,
+          "unit_price": 16.5,
+          "total": 16.5
+        },
+        {
+          "name": "PASIR HALUS (D)",
+          "quantity": 1,
+          "unit_price": 65.0,
+          "total": 65.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"KEDAI PAPAN YEW CHUAN\",\n  \"date\": \"08/03/2018\",\n  \"address\": \"LOT 276 JALAN BANTING 43800 DENGKIL SELANGOR\",\n  \"total\": \"312.70\",\n  \"tax\": \"17.70\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"SIMEN\", \"quantity\": 2, \"unit_price\": 65.00, \"total\": 130.00},\n    {\"name\": \"PASIR HALUS (D)\", \"quantity\": 1, \"unit_price\": 16.50, \"total\": 16.50},\n    {\"name\": \"PASIR HALUS (D)\", \"quantity\": 1, \"unit_price\": 65.00, \"total\": 65.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SIMEN",
+        "quantity": 2.0,
+        "unit_price": 65.0,
+        "total": 130.0,
+        "valid": true,
+        "calculated_total": 130.0
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 16.5,
+        "total": 16.5,
+        "valid": true,
+        "calculated_total": 16.5
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 65.0,
+        "total": 65.0,
+        "valid": true,
+        "calculated_total": 65.0
+      }
+    ],
+    "calculated_total": 211.5,
+    "invoice_total": 312.7,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 101.19999999999999,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI PAPAN YEW CHUAN",
+        "ground_truth": "KEDA PAPAN YEW CHJAN",
+        "ocr_value": null,
+        "gt_similarity": 93,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "08/03/2018",
+        "ground_truth": "08/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "312.70",
+        "ground_truth": "312.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "17.70",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 276 JALAN BANTING 43800 DENGKIL SELANGOR",
+        "ground_truth": "LOT 276 JALAN BANTING 800 DEN SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 93,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI PAPAN YEW CHUAN",
+    "date": "08/03/2018",
+    "address": "LOT 276 JALAN BANTING 43800 DENGKIL SELANGOR",
+    "total": "312.70",
+    "tax": "17.70",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "SIMEN",
+        "quantity": 2.0,
+        "unit_price": 65.0,
+        "total": 130.0,
+        "valid": true,
+        "calculated_total": 130.0
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 16.5,
+        "total": 16.5,
+        "valid": true,
+        "calculated_total": 16.5
+      },
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 65.0,
+        "total": 65.0,
+        "valid": true,
+        "calculated_total": 65.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 211.5
+  }
+}

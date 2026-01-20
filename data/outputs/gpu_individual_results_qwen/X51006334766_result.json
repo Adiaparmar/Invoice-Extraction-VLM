@@ -1,0 +1,239 @@
+{
+  "image_path": "data/test/img/X51006334766.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "MEI LET RESTAURANT",
+      "date": "12/01/2017",
+      "address": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+      "total": "59.35",
+      "tax": "3.36",
+      "category": "meals",
+      "items": [
+        {
+          "name": "TAIAPIA - JIU PAI STEAM (S)",
+          "quantity": 1,
+          "unit_price": 25.0,
+          "total": 25.0
+        },
+        {
+          "name": "STEAMED GINGER CHICKEN",
+          "quantity": 1,
+          "unit_price": 15.0,
+          "total": 15.0
+        },
+        {
+          "name": "BEAN CURD WITH FRIED EGG (S)",
+          "quantity": 1,
+          "unit_price": 10.0,
+          "total": 10.0
+        },
+        {
+          "name": "WATER / TEA @0.50",
+          "quantity": 3,
+          "unit_price": 1.5,
+          "total": 4.5
+        },
+        {
+          "name": "RICE (L) @1.50",
+          "quantity": 3,
+          "unit_price": 1.5,
+          "total": 4.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"MEI LET RESTAURANT\",\n  \"date\": \"12/01/2017\",\n  \"address\": \"NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR\",\n  \"total\": \"59.35\",\n  \"tax\": \"3.36\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"TAIAPIA - JIU PAI STEAM (S)\", \"quantity\": 1, \"unit_price\": 25.00, \"total\": 25.00},\n    {\"name\": \"STEAMED GINGER CHICKEN\", \"quantity\": 1, \"unit_price\": 15.00, \"total\": 15.00},\n    {\"name\": \"BEAN CURD WITH FRIED EGG (S)\", \"quantity\": 1, \"unit_price\": 10.00, \"total\": 10.00},\n    {\"name\": \"WATER / TEA @0.50\", \"quantity\": 3, \"unit_price\": 1.50, \"total\": 4.50},\n    {\"name\": \"RICE (L) @1.50\", \"quantity\": 3, \"unit_price\": 1.50, \"total\": 4.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "TAIAPIA - JIU PAI STEAM (S)",
+        "quantity": 1.0,
+        "unit_price": 25.0,
+        "total": 25.0,
+        "valid": true,
+        "calculated_total": 25.0
+      },
+      {
+        "name": "STEAMED GINGER CHICKEN",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "BEAN CURD WITH FRIED EGG (S)",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "WATER / TEA @0.50",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "RICE (L) @1.50",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      }
+    ],
+    "calculated_total": 59.0,
+    "invoice_total": 59.35,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.3500000000000014,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MEI LET RESTAURANT",
+        "ground_truth": "MEI LET RESTAURANT",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "12/01/2017",
+        "ground_truth": "12/01/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "59.35",
+        "ground_truth": "59.35",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.36",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+        "ground_truth": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MEI LET RESTAURANT",
+    "date": "12/01/2017",
+    "address": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+    "total": "59.35",
+    "tax": "3.36",
+    "category": "meals",
+    "items": [
+      {
+        "name": "TAIAPIA - JIU PAI STEAM (S)",
+        "quantity": 1.0,
+        "unit_price": 25.0,
+        "total": 25.0,
+        "valid": true,
+        "calculated_total": 25.0
+      },
+      {
+        "name": "STEAMED GINGER CHICKEN",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "BEAN CURD WITH FRIED EGG (S)",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "WATER / TEA @0.50",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "RICE (L) @1.50",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 59.0
+  }
+}

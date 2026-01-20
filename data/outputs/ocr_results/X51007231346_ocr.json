@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007231346.jpg",
+  "image_name": "X51007231346.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 72,
+    "extracted_fields": {
+      "date": "02/05/18",
+      "total": "60.00",
+      "tax": null,
+      "company": "o",
+      "address": "4 ; ver AUSON 5 De Jelita Stesen Minyak \"., - Company No:228415-U \" Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru Site: 1719 Telephone: 07-3865102 GST No: 000368820224 ssazaa> Pre-Authorisation sscce Pre auth c0de A01A1525222521 27.27 1itre Pump # 07 RM 60.00 C Fuel Save 95 \" \" 2.200 RM / litre RM 60.00 Total RM 60.00 Cash RM 0.00 Relief GST C v RM 60.00 Total Gross C"
+    },
+    "full_text_length": 647
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "DE JELITA STESEN MINYAK",
+        "ocr_value": "o",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/05/18",
+        "ocr_value": "02/05/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "60.00",
+        "ocr_value": "60.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "JLN PERMAS 9/5, BDR PERMAS JAYA 81750, JOHOR BAHRU",
+        "ocr_value": "4 ; ver AUSON 5 De Jelita Stesen Minyak \"., - Company No:228415-U \" Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru Site: 1719 Telephone: 07-3865102 GST No: 000368820224 ssazaa> Pre-Authorisation sscce Pre auth c0de A01A1525222521 27.27 1itre Pump # 07 RM 60.00 C Fuel Save 95 \" \" 2.200 RM / litre RM 60.00 Total RM 60.00 Cash RM 0.00 Relief GST C v RM 60.00 Total Gross C",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

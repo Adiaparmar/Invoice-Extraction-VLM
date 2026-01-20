@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51006328937.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "OLIVE9 PHARMACY SDN BHD",
+      "date": "31/03/2017",
+      "address": "69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE",
+      "total": "12.15",
+      "tax": "0.69",
+      "category": "healthcare",
+      "items": [
+        {
+          "name": "HURIXS",
+          "quantity": 1,
+          "unit_price": 4.9,
+          "total": 4.9
+        },
+        {
+          "name": "HURIXS",
+          "quantity": 1,
+          "unit_price": 6.6,
+          "total": 6.6
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"OLIVE9 PHARMACY SDN BHD\",\n  \"date\": \"31/03/2017\",\n  \"address\": \"69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE\",\n  \"total\": \"12.15\",\n  \"tax\": \"0.69\",\n  \"category\": \"healthcare\",\n  \"items\": [\n    {\n      \"name\": \"HURIXS\",\n      \"quantity\": 1,\n      \"unit_price\": 4.90,\n      \"total\": 4.90\n    },\n    {\n      \"name\": \"HURIXS\",\n      \"quantity\": 1,\n      \"unit_price\": 6.60,\n      \"total\": 6.60\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "HURIXS",
+        "quantity": 1.0,
+        "unit_price": 4.9,
+        "total": 4.9,
+        "valid": true,
+        "calculated_total": 4.9
+      },
+      {
+        "name": "HURIXS",
+        "quantity": 1.0,
+        "unit_price": 6.6,
+        "total": 6.6,
+        "valid": true,
+        "calculated_total": 6.6
+      }
+    ],
+    "calculated_total": 11.5,
+    "invoice_total": 12.15,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.6500000000000004,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "healthcare",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "pharmacy"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "OLIVE9 PHARMACY SDN BHD",
+        "ground_truth": "OLIVE9 PHARMACY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "31/03/2017",
+        "ground_truth": "31/03/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "12.15",
+        "ground_truth": "12.15",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.69",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE",
+        "ground_truth": "69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "OLIVE9 PHARMACY SDN BHD",
+    "date": "31/03/2017",
+    "address": "69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE",
+    "total": "12.15",
+    "tax": "0.69",
+    "category": "healthcare",
+    "items": [
+      {
+        "name": "HURIXS",
+        "quantity": 1.0,
+        "unit_price": 4.9,
+        "total": 4.9,
+        "valid": true,
+        "calculated_total": 4.9
+      },
+      {
+        "name": "HURIXS",
+        "quantity": 1.0,
+        "unit_price": 6.6,
+        "total": 6.6,
+        "valid": true,
+        "calculated_total": 6.6
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 11.5
+  }
+}

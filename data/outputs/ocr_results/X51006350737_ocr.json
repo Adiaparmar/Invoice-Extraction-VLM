@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006350737.jpg",
+  "image_name": "X51006350737.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 48,
+    "extracted_fields": {
+      "date": "31/03/2018",
+      "total": null,
+      "tax": null,
+      "company": "(481500-M)",
+      "address": "481500-M) C W KHOO HARDWARE SDN BHd NO.50 , JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG, Tel : 03-89410243 Fax : 03-89410243 GST Reg No. : 000549584896 Tax Invoice Invoice No. : CR 1803/1905 Date : 31/03/2018 10:35:17 AM Cashier No. : khoo Counter No. : c1 Printed Date : 31/03/2018 10:34:21 AM Item Name Qty Unit Price Amount 2.OMM 'EVACUT' HSS DRILL BIT @ PC 3 4.60 13.80 SR 3 Item(s) Total (MYR) : 13.80 GST @ 6% : 0.83 Net Total (MYR) : 14.63 Rounding Adj. : 0.02 Net Trtal Rounded (MYR) : 14.65 Cash 15.00 Change 0.35 GST Summary Item Amount (MYR) GST (MYR) SR @ 6% 1 13.80 0.83 Thank You. Please Come Again !"
+    },
+    "full_text_length": 625
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "C W KHOO HARDWARE SDN BHD",
+        "ocr_value": "(481500-M)",
+        "gt_similarity": 6,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31/03/2018",
+        "ocr_value": "31/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "14.65",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.50 , JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG,",
+        "ocr_value": "481500-M) C W KHOO HARDWARE SDN BHd NO.50 , JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG, Tel : 03-89410243 Fax : 03-89410243 GST Reg No. : 000549584896 Tax Invoice Invoice No. : CR 1803/1905 Date : 31/03/2018 10:35:17 AM Cashier No. : khoo Counter No. : c1 Printed Date : 31/03/2018 10:34:21 AM Item Name Qty Unit Price Amount 2.OMM 'EVACUT' HSS DRILL BIT @ PC 3 4.60 13.80 SR 3 Item(s) Total (MYR) : 13.80 GST @ 6% : 0.83 Net Total (MYR) : 14.63 Rounding Adj. : 0.02 Net Trtal Rounded (MYR) : 14.65 Cash 15.00 Change 0.35 GST Summary Item Amount (MYR) GST (MYR) SR @ 6% 1 13.80 0.83 Thank You. Please Come Again !",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 41.2
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005675104.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "25/01/2018",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+      "total": 190.8,
+      "tax": 10.8,
+      "category": "retail",
+      "items": [
+        {
+          "name": "1007",
+          "quantity": 3,
+          "unit_price": 63.6,
+          "total": 190.8
+        },
+        {
+          "name": "12MM 4/8B PLYWOOD",
+          "quantity": 3,
+          "unit_price": 190.8,
+          "total": 190.8
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"25/01/2018\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.\",\n  \"total\": 190.80,\n  \"tax\": 10.80,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"1007\",\n      \"quantity\": 3,\n      \"unit_price\": 63.60,\n      \"total\": 190.80\n    },\n    {\n      \"name\": \"12MM 4/8B PLYWOOD\",\n      \"quantity\": 3,\n      \"unit_price\": 190.80,\n      \"total\": 190.80\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "1007",
+        "quantity": 3.0,
+        "unit_price": 63.6,
+        "total": 190.8,
+        "valid": true,
+        "calculated_total": 190.8
+      },
+      {
+        "name": "12MM 4/8B PLYWOOD",
+        "quantity": 3.0,
+        "unit_price": 190.8,
+        "total": 190.8,
+        "valid": false,
+        "calculated_total": 572.4
+      }
+    ],
+    "calculated_total": 381.6,
+    "invoice_total": 190.8,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 190.8,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "25/01/2018",
+        "ground_truth": "25/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 190.8,
+        "ground_truth": "190.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 10.8,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "25/01/2018",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+    "total": 190.8,
+    "tax": 10.8,
+    "category": "retail",
+    "items": [
+      {
+        "name": "1007",
+        "quantity": 3.0,
+        "unit_price": 63.6,
+        "total": 190.8,
+        "valid": true,
+        "calculated_total": 190.8
+      },
+      {
+        "name": "12MM 4/8B PLYWOOD",
+        "quantity": 3.0,
+        "unit_price": 190.8,
+        "total": 190.8,
+        "valid": false,
+        "calculated_total": 572.4
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 381.6
+  }
+}

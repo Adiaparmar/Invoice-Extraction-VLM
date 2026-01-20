@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51008099086.jpg",
+  "image_name": "X51008099086.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 46,
+    "extracted_fields": {
+      "date": "29-06-2018",
+      "total": "7.20",
+      "tax": null,
+      "company": "REstOraN WaN SHENg",
+      "address": "001335787520 Tax Invoice INV No.: 1216991 Cashier: Nicole Date : 29-06-2018 16:13:05 Description Qty U.price Total TAX Kopi O (B) 1 x 2.00 2.00 ZRL Cham(B) 1 x 2.10 2.10 ZRL Nescafe (B) 1 x 2.50 2.50 ZRL Take Away 3 x 0.20 0.60ZRL Total QTY: 6 Total (Excluding GST): 7.20 Total (Inclusive of GST); 7.20 TOTAL: 7.20 CASH : 7.20 GST Summary Amount(RM) Tax(RM) ZRL (@ 0%) 7.20 0.00"
+    },
+    "full_text_length": 507
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": "REstOraN WaN SHENg",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29-06-2018",
+        "ocr_value": "29-06-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.20",
+        "ocr_value": "7.20",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": "001335787520 Tax Invoice INV No.: 1216991 Cashier: Nicole Date : 29-06-2018 16:13:05 Description Qty U.price Total TAX Kopi O (B) 1 x 2.00 2.00 ZRL Cham(B) 1 x 2.10 2.10 ZRL Nescafe (B) 1 x 2.50 2.50 ZRL Take Away 3 x 0.20 0.60ZRL Total QTY: 6 Total (Excluding GST): 7.20 Total (Inclusive of GST); 7.20 TOTAL: 7.20 CASH : 7.20 GST Summary Amount(RM) Tax(RM) ZRL (@ 0%) 7.20 0.00",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

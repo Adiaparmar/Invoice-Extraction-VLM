@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006327953.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Mei Let Restaurant",
+      "date": "03/02/2017",
+      "address": "No 2, Jalan Bulan BM U5/BM, Seksyen U5, 40150 Shah Alam, Selangor",
+      "total": "68.90",
+      "tax": "3.90",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n* **Company:** Mei Let Restaurant\n* **Date:** 03/02/2017\n* **Address:** No 2, Jalan Bulan BM U5/BM, Seksyen U5, 40150 Shah Alam, Selangor\n* **Total:** 68.90\n* **Tax:** 3.90\n* **Category:** meals\n* **Items:**\n\t+ **Pork Leg Vinegar (S)**: 20.00\n\t+ **Talapia - Jiu Pai Steam (M)**: 4.00\n\t+ **Water / Tea**: 2.00\n\t+ **Sub Total**: 65.00\n\t+ **GST 6%**: 3.90\n\t+ **Net Total**: 68.90\n\t+ **Cash**: 100.00\n\t+ **Change**: 31.10",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 68.9,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Mei Let Restaurant",
+        "ground_truth": "MEI LET RESTAURANT",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/02/2017",
+        "ground_truth": "03/02/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "68.90",
+        "ground_truth": "68.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.90",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 2, Jalan Bulan BM U5/BM, Seksyen U5, 40150 Shah Alam, Selangor",
+        "ground_truth": "NO 2, JALAN BULAN BM U5/BM, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Mei Let Restaurant",
+    "date": "03/02/2017",
+    "address": "No 2, Jalan Bulan BM U5/BM, Seksyen U5, 40150 Shah Alam, Selangor",
+    "total": "68.90",
+    "tax": "3.90",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

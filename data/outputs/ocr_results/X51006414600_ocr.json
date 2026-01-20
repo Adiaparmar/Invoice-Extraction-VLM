@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006414600.jpg",
+  "image_name": "X51006414600.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 76,
+    "extracted_fields": {
+      "date": "14/04/2018",
+      "total": "50.92",
+      "tax": null,
+      "company": "AEON CO. (M) BHD (128926-H)",
+      "address": "128926-H) . 3RD FLR, AEON TAMAN MALURI SC . JLN JEJAKA, TAMAN MALURI 4 CHERAS, 55100 KUALA LUMPUR GST ID : 0C2017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2200 HRS 1 FRI-SAT: 1000 HRS - 2300 HRS 3x 000001032177 10.35SR MAMEE MONSTER @3.45 - Item promo @2.89 -1.68 3x 000007533693 32.70SR CL FROZEN EDAMA @10.90 1x 000003510237 9.155R \" \"\" YAKULT ACE LIG 2x 000001388854 0.40SR PLASTICS BAG @0.20 2 Sub-total 50.92 50.92 Total Sales Incl GST Rounding Adj -0.02 Total After Adj Incl GET 50.90 * 7 + VISA 50.90 Acc No.: 4283321**1296 Item Count 9 Chance Amt 0.00 Invoice No: 2018041410130120300 GST Summary Amcunt Tax SR @ 6X 48.04 2.88 Total 48.04 2.88 14/04/2018 18:30 1013 012 0120300 π 0253082 SUBAIDAH BINTI ABAS AEON TEBRAU CITY TEL 1-300-80-AEON (2366) THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN - * - ; - ."
+    },
+    "full_text_length": 843
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) SDN BHD",
+        "ocr_value": "AEON CO. (M) BHD (128926-H)",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "14/04/2018",
+        "ocr_value": "14/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "50.90",
+        "ocr_value": "50.92",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "128926-H) . 3RD FLR, AEON TAMAN MALURI SC . JLN JEJAKA, TAMAN MALURI 4 CHERAS, 55100 KUALA LUMPUR GST ID : 0C2017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2200 HRS 1 FRI-SAT: 1000 HRS - 2300 HRS 3x 000001032177 10.35SR MAMEE MONSTER @3.45 - Item promo @2.89 -1.68 3x 000007533693 32.70SR CL FROZEN EDAMA @10.90 1x 000003510237 9.155R \" \"\" YAKULT ACE LIG 2x 000001388854 0.40SR PLASTICS BAG @0.20 2 Sub-total 50.92 50.92 Total Sales Incl GST Rounding Adj -0.02 Total After Adj Incl GET 50.90 * 7 + VISA 50.90 Acc No.: 4283321**1296 Item Count 9 Chance Amt 0.00 Invoice No: 2018041410130120300 GST Summary Amcunt Tax SR @ 6X 48.04 2.88 Total 48.04 2.88 14/04/2018 18:30 1013 012 0120300 π 0253082 SUBAIDAH BINTI ABAS AEON TEBRAU CITY TEL 1-300-80-AEON (2366) THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN - * - ; - .",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 71.0
+    }
+  },
+  "errors": []
+}

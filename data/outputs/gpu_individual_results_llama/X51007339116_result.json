@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51007339116.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SANYU STATIONERY SHOP",
+      "date": "28/10/2017",
+      "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+      "total": 40.0,
+      "tax": 1.24,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CANON DESKTOP CALCULATOR LS-88HI III (BLACK)",
+          "quantity": 1,
+          "unit_price": 21.9,
+          "total": 21.9
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"SANYU STATIONERY SHOP\", \"date\": \"28/10/2017\", \"address\": \"NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM\", \"total\": 40.00, \"tax\": 1.24, \"category\": \"supplies\", \"items\": [ { \"name\": \"CANON DESKTOP CALCULATOR LS-88HI III (BLACK)\", \"quantity\": 1, \"unit_price\": 21.90, \"total\": 21.90 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CANON DESKTOP CALCULATOR LS-88HI III (BLACK)",
+        "quantity": 1.0,
+        "unit_price": 21.9,
+        "total": 21.9,
+        "valid": true,
+        "calculated_total": 21.9
+      }
+    ],
+    "calculated_total": 21.9,
+    "invoice_total": 40.0,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 18.1,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SANYU STATIONERY SHOP",
+        "ground_truth": "SANYU STATIONERY SHOP",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/10/2017",
+        "ground_truth": "28/10/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 40.0,
+        "ground_truth": "21.90",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.24,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ground_truth": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SANYU STATIONERY SHOP",
+    "date": "28/10/2017",
+    "address": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+    "total": 40.0,
+    "tax": 1.24,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CANON DESKTOP CALCULATOR LS-88HI III (BLACK)",
+        "quantity": 1.0,
+        "unit_price": 21.9,
+        "total": 21.9,
+        "valid": true,
+        "calculated_total": 21.9
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 21.9
+  }
+}

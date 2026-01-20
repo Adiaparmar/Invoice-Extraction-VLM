@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005711444.jpg",
+  "image_name": "X51005711444.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 43,
+    "extracted_fields": {
+      "date": "21-03-2018",
+      "total": "4.80",
+      "tax": null,
+      "company": "RESTORAN WAN SHENG",
+      "address": "001335787520 Tax Invoice INV No.: 1054250 Cashier: Thandar Date : 21-03-2018 11:42:20 Description Qty U.price Total TAX Cham(B) 2 x 2.20 4.40 SR Take Away 2 x 0.20 0.40 SR Total QTY: 4 Total (Excluding GST): 4.54 GST payable (6%): 0.26 Total (Inclusive of GST): 4.80 TOTAL : 4.80 CASH : 4.80 GST Summary Amount(RM) Tax(RM) SR (@ 6%) 4.54 0.26"
+    },
+    "full_text_length": 472
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": "RESTORAN WAN SHENG",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21-03-2018",
+        "ocr_value": "21-03-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "4.80",
+        "ocr_value": "4.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": "001335787520 Tax Invoice INV No.: 1054250 Cashier: Thandar Date : 21-03-2018 11:42:20 Description Qty U.price Total TAX Cham(B) 2 x 2.20 4.40 SR Take Away 2 x 0.20 0.40 SR Total QTY: 4 Total (Excluding GST): 4.54 GST payable (6%): 0.26 Total (Inclusive of GST): 4.80 TOTAL : 4.80 CASH : 4.80 GST Summary Amount(RM) Tax(RM) SR (@ 6%) 4.54 0.26",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

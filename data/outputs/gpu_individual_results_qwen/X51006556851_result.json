@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51006556851.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "12/09/2017",
+      "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+      "total": "84.78",
+      "tax": "3.21",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 5,
+          "unit_price": 2.13,
+          "total": 10.65
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 2,
+          "unit_price": 2.78,
+          "total": 5.56
+        },
+        {
+          "name": "O.C. JUMBO",
+          "quantity": 4,
+          "unit_price": 2.97,
+          "total": 11.88
+        },
+        {
+          "name": "DELICIA-R/BERRY",
+          "quantity": 2,
+          "unit_price": 3.72,
+          "total": 7.44
+        },
+        {
+          "name": "CR-CORN",
+          "quantity": 20,
+          "unit_price": 0.72,
+          "total": 14.4
+        },
+        {
+          "name": "WF-F.EGG.V",
+          "quantity": 8,
+          "unit_price": 1.03,
+          "total": 8.24
+        },
+        {
+          "name": "KAYA-PANDN",
+          "quantity": 4,
+          "unit_price": 2.4,
+          "total": 9.6
+        },
+        {
+          "name": "HAZEL CHOC",
+          "quantity": 2,
+          "unit_price": 6.9,
+          "total": 13.8
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"12/09/2017\",\n  \"address\": \"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.\",\n  \"total\": \"84.78\",\n  \"tax\": \"3.21\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"O.C. WHITE\",\n      \"quantity\": 5,\n      \"unit_price\": 2.13,\n      \"total\": 10.65\n    },\n    {\n      \"name\": \"WHOLEMEAL\",\n      \"quantity\": 2,\n      \"unit_price\": 2.78,\n      \"total\": 5.56\n    },\n    {\n      \"name\": \"O.C. JUMBO\",\n      \"quantity\": 4,\n      \"unit_price\": 2.97,\n      \"total\": 11.88\n    },\n    {\n      \"name\": \"DELICIA-R/BERRY\",\n      \"quantity\": 2,\n      \"unit_price\": 3.72,\n      \"total\": 7.44\n    },\n    {\n      \"name\": \"CR-CORN\",\n      \"quantity\": 20,\n      \"unit_price\": 0.72,\n      \"total\": 14.40\n    },\n    {\n      \"name\": \"WF-F.EGG.V\",\n      \"quantity\": 8,\n      \"unit_price\": 1.03,\n      \"total\": 8.24\n    },\n    {\n      \"name\": \"KAYA-PANDN\",\n      \"quantity\": 4,\n      \"unit_price\": 2.40,\n      \"total\": 9.60\n    },\n    {\n      \"name\": \"HAZEL CHOC\",\n      \"quantity\": 2,\n      \"unit_price\": 6.90,\n      \"total\": 13.80\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 5.0,
+        "unit_price": 2.13,
+        "total": 10.65,
+        "valid": true,
+        "calculated_total": 10.65
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.0,
+        "unit_price": 2.78,
+        "total": 5.56,
+        "valid": true,
+        "calculated_total": 5.56
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "DELICIA-R/BERRY",
+        "quantity": 2.0,
+        "unit_price": 3.72,
+        "total": 7.44,
+        "valid": true,
+        "calculated_total": 7.44
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 20.0,
+        "unit_price": 0.72,
+        "total": 14.4,
+        "valid": true,
+        "calculated_total": 14.4
+      },
+      {
+        "name": "WF-F.EGG.V",
+        "quantity": 8.0,
+        "unit_price": 1.03,
+        "total": 8.24,
+        "valid": true,
+        "calculated_total": 8.24
+      },
+      {
+        "name": "KAYA-PANDN",
+        "quantity": 4.0,
+        "unit_price": 2.4,
+        "total": 9.6,
+        "valid": true,
+        "calculated_total": 9.6
+      },
+      {
+        "name": "HAZEL CHOC",
+        "quantity": 2.0,
+        "unit_price": 6.9,
+        "total": 13.8,
+        "valid": true,
+        "calculated_total": 13.8
+      }
+    ],
+    "calculated_total": 81.57,
+    "invoice_total": 84.78,
+    "totals_match": false,
+    "item_count": 8,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.210000000000008,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "12/09/2017",
+        "ground_truth": "12/09/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "84.78",
+        "ground_truth": "84.78",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.21",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "12/09/2017",
+    "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+    "total": "84.78",
+    "tax": "3.21",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 5.0,
+        "unit_price": 2.13,
+        "total": 10.65,
+        "valid": true,
+        "calculated_total": 10.65
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.0,
+        "unit_price": 2.78,
+        "total": 5.56,
+        "valid": true,
+        "calculated_total": 5.56
+      },
+      {
+        "name": "O.C. JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "DELICIA-R/BERRY",
+        "quantity": 2.0,
+        "unit_price": 3.72,
+        "total": 7.44,
+        "valid": true,
+        "calculated_total": 7.44
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 20.0,
+        "unit_price": 0.72,
+        "total": 14.4,
+        "valid": true,
+        "calculated_total": 14.4
+      },
+      {
+        "name": "WF-F.EGG.V",
+        "quantity": 8.0,
+        "unit_price": 1.03,
+        "total": 8.24,
+        "valid": true,
+        "calculated_total": 8.24
+      },
+      {
+        "name": "KAYA-PANDN",
+        "quantity": 4.0,
+        "unit_price": 2.4,
+        "total": 9.6,
+        "valid": true,
+        "calculated_total": 9.6
+      },
+      {
+        "name": "HAZEL CHOC",
+        "quantity": 2.0,
+        "unit_price": 6.9,
+        "total": 13.8,
+        "valid": true,
+        "calculated_total": 13.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": false,
+    "calculated_total": 81.57
+  }
+}

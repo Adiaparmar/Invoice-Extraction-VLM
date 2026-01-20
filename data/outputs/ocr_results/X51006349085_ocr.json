@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006349085.jpg",
+  "image_name": "X51006349085.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 62,
+    "extracted_fields": {
+      "date": "22/04/2018",
+      "total": null,
+      "tax": null,
+      "company": "TAX INVOICE",
+      "address": "04-7342316 Fax: 04-7342317/ 7330990 (GST ID No:001034461184) Sales Date: 22/04/2018 Sales Rep: platinum racking plat mart Receipt No: 31076707 PrintOn: 22/04/2018 13:44:23 Unit Item Price Code Item Name Qty (RM) Total Code 95550 5596 VIVID 2 11.50 23.00 SF 70731 STOOL- 084 BLUE/ORANGE Total Qty: 2 Total Rounding: 0.00 Total Sales Inclusive GST 6%: 23.00 Cash 100.00 Change 77.00 Tendered: 100.00 Change Due: 77.00 Code GST% Amount (RM) Tax (RM) SR 6% 21.70 1.30 Please retain receipt to exchange damage goods within 3 day after sales is made. Thank You"
+    },
+    "full_text_length": 677
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PLATINUM RACKING SDN BHD",
+        "ocr_value": "TAX INVOICE",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "22/04/2018",
+        "ocr_value": "22/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "23.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "8B, JALAN LUMPUR,OFF JALAN PUTRA,05100 ALOR SETAR,KEDAH,",
+        "ocr_value": "04-7342316 Fax: 04-7342317/ 7330990 (GST ID No:001034461184) Sales Date: 22/04/2018 Sales Rep: platinum racking plat mart Receipt No: 31076707 PrintOn: 22/04/2018 13:44:23 Unit Item Price Code Item Name Qty (RM) Total Code 95550 5596 VIVID 2 11.50 23.00 SF 70731 STOOL- 084 BLUE/ORANGE Total Qty: 2 Total Rounding: 0.00 Total Sales Inclusive GST 6%: 23.00 Cash 100.00 Change 77.00 Tendered: 100.00 Change Due: 77.00 Code GST% Amount (RM) Tax (RM) SR 6% 21.70 1.30 Please retain receipt to exchange damage goods within 3 day after sales is made. Thank You",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 34.4
+    }
+  },
+  "errors": []
+}

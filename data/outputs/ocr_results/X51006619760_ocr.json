@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619760.jpg",
+  "image_name": "X51006619760.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 53,
+    "extracted_fields": {
+      "date": "02/01/16",
+      "total": null,
+      "tax": null,
+      "company": "KEDAI UBAT & RUNCIT HONG",
+      "address": "717853-P) (GST ID No : 002006163456) NO.8,JALANLANGKUNING, KEPONGBARI, 521O KUALA LUMPUR Tol: 03-6273 2163 Bill No : PO8/118958 Date : 02/01/16 11:41:47AM Cankier : admin Payment : Cank Itwm Qty Price Amount CLOROXBLEACHONIGINAL4LQII.25 935682313 1. 11.90 11.90 ER COCON SALT &LEMON CANDY @A06 933643701 4 4.30 17.20 SR. Not Arnt (B GT 6% 19.18 Carh Paid 29.10 . Card Paid 0.00 \" Change 0.00 .. Rourd rdj. .: 0.00 GET Summary A.mount Tax XR@6% 27.46 1.64 THANKYOU HAIN"
+    },
+    "full_text_length": 509
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ocr_value": "KEDAI UBAT & RUNCIT HONG",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/01/16",
+        "ocr_value": "02/01/16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "29.10",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.8,JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR.",
+        "ocr_value": "717853-P) (GST ID No : 002006163456) NO.8,JALANLANGKUNING, KEPONGBARI, 521O KUALA LUMPUR Tol: 03-6273 2163 Bill No : PO8/118958 Date : 02/01/16 11:41:47AM Cankier : admin Payment : Cank Itwm Qty Price Amount CLOROXBLEACHONIGINAL4LQII.25 935682313 1. 11.90 11.90 ER COCON SALT &LEMON CANDY @A06 933643701 4 4.30 17.20 SR. Not Arnt (B GT 6% 19.18 Carh Paid 29.10 . Card Paid 0.00 \" Change 0.00 .. Rourd rdj. .: 0.00 GET Summary A.mount Tax XR@6% 27.46 1.64 THANKYOU HAIN",
+        "gt_similarity": 88,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 57.6
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005675099.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Super Terminal Sdn Bhd",
+      "date": "20/01/2018",
+      "address": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+      "total": "132.50",
+      "tax": "7.50",
+      "category": "Supplies",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Super Terminal Sdn Bhd\n*   **Date:** 20/01/2018\n*   **Address:** No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur\n*   **Total:** 132.50\n*   **Tax:** 7.50\n*   **Category:** Supplies\n*   **Items:**\n\n    *   **LED 11 SIGNAL**\n        *   **Quantity:** 1\n        *   **Unit Price:** 55.00\n        *   **Total:** 55.00\n    *   **KZ SIGNAL CONDENSOR (KOZI) 12V**\n        *   **Quantity:** 1\n        *   **Unit Price:** 18.00\n        *   **Total:** 18.00\n    *   **YAMALUBE (SEMI) MOTOR OIL**\n        *   **Quantity:** 1\n        *   **Unit Price:** 30.00\n        *   **Total:** 30.00\n    *   **OIL FILTER LC135**\n        *   **Quantity:** 1\n        *   **Unit Price:** 13.00\n        *   **Total:** 13.00\n    *   **BULB SIGNAL 12V8 RXZ G18.5**\n        *   **Quantity:** 1\n        *   **Unit Price:** 3.18\n        *   **Total:** 3.18\n    *   **NUMBER PLASTIC**\n        *   **Quantity:** 6\n        *   **Unit Price:** 1.00\n        *   **Total:** 6.36",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 132.5,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Super Terminal Sdn Bhd",
+        "ground_truth": "SUPER TERMINAL SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20/01/2018",
+        "ground_truth": "20/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "132.50",
+        "ground_truth": "132.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "7.50",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+        "ground_truth": "NO. 18 & 19, TAMAN CITY, JALAN KUCHING, 52100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Super Terminal Sdn Bhd",
+    "date": "20/01/2018",
+    "address": "No. 18 & 19, Taman City, Jalan Kuching, 52100 Kuala Lumpur",
+    "total": "132.50",
+    "tax": "7.50",
+    "category": "supplies",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846282.jpg",
+  "image_name": "X51007846282.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 75,
+    "extracted_fields": {
+      "date": "02/06/2018",
+      "total": "16.20",
+      "tax": null,
+      "company": "MOONLIGHT CAKE HOUSE SDN BHD 8OZTZ5-U",
+      "address": "8OZTZ5-U (GST Reg No: 001559298048) — No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya 81750 Johor Bahru, Johor"
+    },
+    "full_text_length": 753
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MOONLIGHT CAKE HOUSE SDN BHD",
+        "ocr_value": "MOONLIGHT CAKE HOUSE SDN BHD 8OZTZ5-U",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/06/2018",
+        "ocr_value": "02/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM16.20",
+        "ocr_value": "16.20",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.1, JALAN PERMAS 10/5, BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU, JOHOR.",
+        "ocr_value": "8OZTZ5-U (GST Reg No: 001559298048) — No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya 81750 Johor Bahru, Johor",
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.8
+    }
+  },
+  "errors": []
+}

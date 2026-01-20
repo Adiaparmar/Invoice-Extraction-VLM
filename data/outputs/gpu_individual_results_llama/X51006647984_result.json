@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51006647984.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Kechara Oasis",
+      "date": "15/05/18",
+      "address": "Kechara Vegetarian Restaurant S/B 63&67-P1, Block D, The Suite, Jaya One, No. 72A, Jalan Universiti, 46200, Petaling Jaya, Selangor.",
+      "total": 64.5,
+      "tax": 3.65,
+      "category": "meals",
+      "items": [
+        {
+          "name": "Butter Mushrooms (S)",
+          "quantity": 1,
+          "unit_price": 16.8,
+          "total": 16.8
+        },
+        {
+          "name": "Mix Vegetable Curry (S)",
+          "quantity": 1,
+          "unit_price": 15.8,
+          "total": 15.8
+        },
+        {
+          "name": "Brown Rice",
+          "quantity": 1,
+          "unit_price": 3.0,
+          "total": 3.0
+        },
+        {
+          "name": "Plain Water (Hot)",
+          "quantity": 1,
+          "unit_price": 1.0,
+          "total": 1.0
+        },
+        {
+          "name": "Longan Sea Coconut (S (Bar))",
+          "quantity": 1,
+          "unit_price": 6.8,
+          "total": 6.8
+        },
+        {
+          "name": "Special Day Set Lunch",
+          "quantity": 1,
+          "unit_price": 11.9,
+          "total": 11.9
+        },
+        {
+          "name": "Bak Kut Teh",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Chinese Tea (Hot)",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"Kechara Oasis\",\n  \"date\": \"15/05/18\",\n  \"address\": \"Kechara Vegetarian Restaurant S/B 63&67-P1, Block D, The Suite, Jaya One, No. 72A, Jalan Universiti, 46200, Petaling Jaya, Selangor.\",\n  \"total\": 64.50,\n  \"tax\": 3.65,\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Butter Mushrooms (S)\", \"quantity\": 1, \"unit_price\": 16.80, \"total\": 16.80},\n    {\"name\": \"Mix Vegetable Curry (S)\", \"quantity\": 1, \"unit_price\": 15.80, \"total\": 15.80},\n    {\"name\": \"Brown Rice\", \"quantity\": 1, \"unit_price\": 3.00, \"total\": 3.00},\n    {\"name\": \"Plain Water (Hot)\", \"quantity\": 1, \"unit_price\": 1.00, \"total\": 1.00},\n    {\"name\": \"Longan Sea Coconut (S (Bar))\", \"quantity\": 1, \"unit_price\": 6.80, \"total\": 6.80},\n    {\"name\": \"Special Day Set Lunch\", \"quantity\": 1, \"unit_price\": 11.90, \"total\": 11.90},\n    {\"name\": \"Bak Kut Teh\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00},\n    {\"name\": \"Chinese Tea (Hot)\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Butter Mushrooms (S)",
+        "quantity": 1.0,
+        "unit_price": 16.8,
+        "total": 16.8,
+        "valid": true,
+        "calculated_total": 16.8
+      },
+      {
+        "name": "Mix Vegetable Curry (S)",
+        "quantity": 1.0,
+        "unit_price": 15.8,
+        "total": 15.8,
+        "valid": true,
+        "calculated_total": 15.8
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "Plain Water (Hot)",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "Longan Sea Coconut (S (Bar))",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      },
+      {
+        "name": "Special Day Set Lunch",
+        "quantity": 1.0,
+        "unit_price": 11.9,
+        "total": 11.9,
+        "valid": true,
+        "calculated_total": 11.9
+      },
+      {
+        "name": "Bak Kut Teh",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Chinese Tea (Hot)",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 55.3,
+    "invoice_total": 64.5,
+    "totals_match": false,
+    "item_count": 8,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 9.200000000000003,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Kechara Oasis",
+        "ground_truth": "KECHARA VEGETARIAN RESTAURANT S/B",
+        "ocr_value": null,
+        "gt_similarity": 62,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "15/05/18",
+        "ground_truth": "15/05/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 64.5,
+        "ground_truth": "64.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 3.65,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Kechara Vegetarian Restaurant S/B 63&67-P1, Block D, The Suite, Jaya One, No. 72A, Jalan Universiti, 46200, Petaling Jaya, Selangor.",
+        "ground_truth": "NO. 72A, JALAN UNIVERSITI, 46200, PETALING JAYA, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 72.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Kechara Oasis",
+    "date": "15/05/18",
+    "address": "Kechara Vegetarian Restaurant S/B 63&67-P1, Block D, The Suite, Jaya One, No. 72A, Jalan Universiti, 46200, Petaling Jaya, Selangor.",
+    "total": 64.5,
+    "tax": 3.65,
+    "category": "meals",
+    "items": [
+      {
+        "name": "Butter Mushrooms (S)",
+        "quantity": 1.0,
+        "unit_price": 16.8,
+        "total": 16.8,
+        "valid": true,
+        "calculated_total": 16.8
+      },
+      {
+        "name": "Mix Vegetable Curry (S)",
+        "quantity": 1.0,
+        "unit_price": 15.8,
+        "total": 15.8,
+        "valid": true,
+        "calculated_total": 15.8
+      },
+      {
+        "name": "Brown Rice",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "Plain Water (Hot)",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "Longan Sea Coconut (S (Bar))",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      },
+      {
+        "name": "Special Day Set Lunch",
+        "quantity": 1.0,
+        "unit_price": 11.9,
+        "total": 11.9,
+        "valid": true,
+        "calculated_total": 11.9
+      },
+      {
+        "name": "Bak Kut Teh",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Chinese Tea (Hot)",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": false,
+    "calculated_total": 55.3
+  }
+}

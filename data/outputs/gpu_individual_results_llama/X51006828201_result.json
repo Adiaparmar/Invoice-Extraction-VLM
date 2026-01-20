@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006828201.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "The Coffee Bean & Tea Leaf (M) Sdn. Bhd.",
+      "date": "15/12/2017",
+      "address": "Unit G047, Ground Floor, Mid Valley Megamall, Mid Valley City, Lingkaran Syed Put, 59200 Kuala Lumpur",
+      "total": "39.70",
+      "tax": "2.25",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** The Coffee Bean & Tea Leaf (M) Sdn. Bhd.\n*   **Date:** 15/12/2017\n*   **Address:** Unit G047, Ground Floor, Mid Valley Megamall, Mid Valley City, Lingkaran Syed Put, 59200 Kuala Lumpur\n*   **Total:** 39.70\n*   **Tax:** 2.25\n*   **Category:** meals\n*   **Items:**\n\n    *   **Iced Cafe Latte - R**\n        *   **Quantity:** 1\n        *   **Unit Price:** 12.08\n        *   **Total:** 12.08\n    *   **Iced Double Choc-S**\n        *   **Quantity:** 1\n        *   **Unit Price:** 11.14\n        *   **Total:** 11.14\n    *   **Blackforest Chz**\n        *   **Quantity:** 1\n        *   **Unit Price:** 10.34\n        *   **Total:** 10.34\n\n**JSON Output:**\n\n{\n    \"company\": \"THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.\",\n    \"date\": \"15/12/2017\",\n    \"address\": \"Unit G047, Ground Floor, Mid Valley Megamall, Mid Valley City, Lingkaran Syed Put, 59200 Kuala Lumpur\",\n    \"total\": 39.70,\n    \"tax\": 2.25,\n    \"category\": \"meals\",\n    \"items\": [\n        {\n            \"name\": \"ICED CAFE LATTE - R\",\n            \"quantity\": 1,\n            \"unit_price\": 12.08,\n            \"total\": 12.08\n        },\n        {\n            \"name\": \"ICED DOUBLE CHOC-S\",\n            \"quantity\": 1,\n            \"unit_price\": 11.14,\n            \"total\": 11.14\n        },\n        {\n            \"name\": \"BLACKFOREST CHZ\",\n            \"quantity\": 1,\n            \"unit_price\": 10.34,\n            \"total\": 10.34\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 39.7,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "coffee"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "The Coffee Bean & Tea Leaf (M) Sdn. Bhd.",
+        "ground_truth": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "15/12/2017",
+        "ground_truth": "15/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "39.70",
+        "ground_truth": "39.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.25",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Unit G047, Ground Floor, Mid Valley Megamall, Mid Valley City, Lingkaran Syed Put, 59200 Kuala Lumpur",
+        "ground_truth": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "The Coffee Bean & Tea Leaf (M) Sdn. Bhd.",
+    "date": "15/12/2017",
+    "address": "Unit G047, Ground Floor, Mid Valley Megamall, Mid Valley City, Lingkaran Syed Put, 59200 Kuala Lumpur",
+    "total": "39.70",
+    "tax": "2.25",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

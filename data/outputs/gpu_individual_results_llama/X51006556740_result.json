@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51006556740.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "01/08/2017",
+      "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+      "total": 17.05,
+      "tax": 0.35,
+      "category": "retail",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 5,
+          "unit_price": 2.13,
+          "total": 10.65
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 3,
+          "unit_price": 2.78,
+          "total": 8.34
+        },
+        {
+          "name": "O.C JUMBO",
+          "quantity": 4,
+          "unit_price": 2.97,
+          "total": 11.88
+        },
+        {
+          "name": "CR-VANILLA",
+          "quantity": 10,
+          "unit_price": 0.72,
+          "total": 7.2
+        },
+        {
+          "name": "CR-CORN",
+          "quantity": 10,
+          "unit_price": 0.72,
+          "total": 7.2
+        },
+        {
+          "name": "WI-F.EGG.V",
+          "quantity": 11,
+          "unit_price": 1.03,
+          "total": 11.33
+        },
+        {
+          "name": "KAYA-PANDAN",
+          "quantity": 3,
+          "unit_price": 2.4,
+          "total": 7.2
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\", \"date\": \"01/08/2017\", \"address\": \"Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.\", \"total\": 17.05, \"tax\": 0.35, \"category\": \"retail\", \"items\": [ { \"name\": \"O.C. WHITE\", \"quantity\": 5, \"unit_price\": 2.13, \"total\": 10.65 }, { \"name\": \"WHOLEMEAL\", \"quantity\": 3, \"unit_price\": 2.78, \"total\": 8.34 }, { \"name\": \"O.C JUMBO\", \"quantity\": 4, \"unit_price\": 2.97, \"total\": 11.88 }, { \"name\": \"CR-VANILLA\", \"quantity\": 10, \"unit_price\": 0.72, \"total\": 7.20 }, { \"name\": \"CR-CORN\", \"quantity\": 10, \"unit_price\": 0.72, \"total\": 7.20 }, { \"name\": \"WI-F.EGG.V\", \"quantity\": 11, \"unit_price\": 1.03, \"total\": 11.33 }, { \"name\": \"KAYA-PANDAN\", \"quantity\": 3, \"unit_price\": 2.40, \"total\": 7.20 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 5.0,
+        "unit_price": 2.13,
+        "total": 10.65,
+        "valid": true,
+        "calculated_total": 10.65
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 3.0,
+        "unit_price": 2.78,
+        "total": 8.34,
+        "valid": true,
+        "calculated_total": 8.34
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "CR-VANILLA",
+        "quantity": 10.0,
+        "unit_price": 0.72,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 10.0,
+        "unit_price": 0.72,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      },
+      {
+        "name": "WI-F.EGG.V",
+        "quantity": 11.0,
+        "unit_price": 1.03,
+        "total": 11.33,
+        "valid": true,
+        "calculated_total": 11.33
+      },
+      {
+        "name": "KAYA-PANDAN",
+        "quantity": 3.0,
+        "unit_price": 2.4,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      }
+    ],
+    "calculated_total": 63.8,
+    "invoice_total": 17.05,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 46.750000000000014,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/08/2017",
+        "ground_truth": "01/08/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 17.05,
+        "ground_truth": "23.35",
+        "ocr_value": null,
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.35,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 68.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "01/08/2017",
+    "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+    "total": 17.05,
+    "tax": 0.35,
+    "category": "retail",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 5.0,
+        "unit_price": 2.13,
+        "total": 10.65,
+        "valid": true,
+        "calculated_total": 10.65
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 3.0,
+        "unit_price": 2.78,
+        "total": 8.34,
+        "valid": true,
+        "calculated_total": 8.34
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "CR-VANILLA",
+        "quantity": 10.0,
+        "unit_price": 0.72,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      },
+      {
+        "name": "CR-CORN",
+        "quantity": 10.0,
+        "unit_price": 0.72,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      },
+      {
+        "name": "WI-F.EGG.V",
+        "quantity": 11.0,
+        "unit_price": 1.03,
+        "total": 11.33,
+        "valid": true,
+        "calculated_total": 11.33
+      },
+      {
+        "name": "KAYA-PANDAN",
+        "quantity": 3.0,
+        "unit_price": 2.4,
+        "total": 7.2,
+        "valid": true,
+        "calculated_total": 7.2
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 63.8
+  }
+}

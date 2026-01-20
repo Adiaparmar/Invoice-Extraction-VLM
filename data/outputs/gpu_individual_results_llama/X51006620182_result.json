@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006620182.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Win Soon Cafe",
+      "date": "08/05/2016",
+      "address": "J1n Metro Perdana Barat 1, Taman Usahawan Kepong 52100 KL",
+      "total": "78.50",
+      "tax": "4.45",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Win Soon Cafe\n*   **Date:** 08/05/2016\n*   **Address:** J1n Metro Perdana Barat 1, Taman Usahawan Kepong 52100 KL\n*   **Total:** 78.50\n*   **Tax:** 4.45\n*   **Category:** meals\n*   **Items:**\n\n    *   **Ling Fish Head Meehoon:** 1, 16.90, 16.90\n    *   **Combo Set:** 1, 11.90, 11.90\n    *   **T. Yam Fish Paste M/Hoon:** 1, 4.90, 4.90\n    *   **White Coffee-Cold:** 1, 25.90, 25.90\n    *   **F. Prawn&Ling F. Head Mhoon:** 1, 70.50, 70.50",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 78.5,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "cafe"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Win Soon Cafe",
+        "ground_truth": "PACIFIC ASIAN FOOD DELIGHTS S/B",
+        "ocr_value": null,
+        "gt_similarity": 54,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "08/05/2016",
+        "ground_truth": "08/05/2016",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "78.50",
+        "ground_truth": "78.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.45",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "J1n Metro Perdana Barat 1, Taman Usahawan Kepong 52100 KL",
+        "ground_truth": "NO.35,GROUND FLOOR JLN METRO PERDANA BARAT 1 TAMAN USAHAWAN KEPONG 52100 KL",
+        "ocr_value": null,
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Win Soon Cafe",
+    "date": "08/05/2016",
+    "address": "J1n Metro Perdana Barat 1, Taman Usahawan Kepong 52100 KL",
+    "total": "78.50",
+    "tax": "4.45",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007391390.jpg",
+  "image_name": "X51007391390.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 47,
+    "extracted_fields": {
+      "date": "31/05/2018",
+      "total": "2.99",
+      "tax": "2.99",
+      "company": "Super Ninety Nine Sdn.Bhd.",
+      "address": "603-9545 1212 GST Reg No: 001428234240 Bill No SD-126668 Date : 31/05/2018 12:43:21 PM Cashier : 123 Description Qty Price Amount SR RED POLE 1 2.99 2.99 Total 2.99 0.00 Total Sales Inclusive GST: 2.99 Rounding Adjustment: 0.01 Amount To Be Paid : 3.00 Cash Received: 3.00 GST Summary Tax Code % Taxable Amount GST SR 6.00 2.82 0.17 GST: 0.17 GST Include Item CHECKED Thank You. Please Come Again."
+    },
+    "full_text_length": 522
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SUPER NINETY NINE SDN.BHD.",
+        "ocr_value": "Super Ninety Nine Sdn.Bhd.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31/05/2018",
+        "ocr_value": "31/05/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "3.00",
+        "ocr_value": "2.99",
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "2.99",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.3343, GROUND FLOOR, JALAN 18/32, TAMAN SRI SERDANG, 43300 SERI KEMBANGAN,",
+        "ocr_value": "603-9545 1212 GST Reg No: 001428234240 Bill No SD-126668 Date : 31/05/2018 12:43:21 PM Cashier : 123 Description Qty Price Amount SR RED POLE 1 2.99 2.99 Total 2.99 0.00 Total Sales Inclusive GST: 2.99 Rounding Adjustment: 0.01 Amount To Be Paid : 3.00 Cash Received: 3.00 GST Summary Tax Code % Taxable Amount GST SR 6.00 2.82 0.17 GST: 0.17 GST Include Item CHECKED Thank You. Please Come Again.",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 52.6
+    }
+  },
+  "errors": []
+}

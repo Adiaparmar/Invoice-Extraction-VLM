@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006008093.jpg",
+  "image_name": "X51006008093.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 41,
+    "extracted_fields": {
+      "date": "06/03/18",
+      "total": null,
+      "tax": "12.15",
+      "company": "POPULAR BOOK",
+      "address": "113825-W) (GST Reg No. 001492992000) No 8, Jalan 7/ll8B, Desa Tun Razak 5600o Kuala Lumpur, Malaysia AEON SHAH ALAM Tel : 03-55235214 06/03/18 18:04 Slip No.: 8010180431 Supervisor Trans: 196798 Member Card No: 1001016668849 Card Expiry: 31/05/18 Description Amount IC&license Hol 3552 30pc 0.45 13.50 T Member Discount -1.35 Total RM Incl. of GST 12.15 Cash -12. 15 Item Count 30 GST Summary Amount (RM) Tax (RM) T @ 6% 11.46 0.69 Total Savings -1.35 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. www.popular.com.my Buy Chinese books online www.popularonline.com.my"
+    },
+    "full_text_length": 642
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": "POPULAR BOOK",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "06/03/18",
+        "ocr_value": "06/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "12.15",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "12.15",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": "113825-W) (GST Reg No. 001492992000) No 8, Jalan 7/ll8B, Desa Tun Razak 5600o Kuala Lumpur, Malaysia AEON SHAH ALAM Tel : 03-55235214 06/03/18 18:04 Slip No.: 8010180431 Supervisor Trans: 196798 Member Card No: 1001016668849 Card Expiry: 31/05/18 Description Amount IC&license Hol 3552 30pc 0.45 13.50 T Member Discount -1.35 Total RM Incl. of GST 12.15 Cash -12. 15 Item Count 30 GST Summary Amount (RM) Tax (RM) T @ 6% 11.46 0.69 Total Savings -1.35 BE A POPULAR CARD MEMBER AND ENJOY SPECIAL DISCOUNTS THANK YOU. PLEASE COME AGAIN. www.popular.com.my Buy Chinese books online www.popularonline.com.my",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 59.0
+    }
+  },
+  "errors": []
+}

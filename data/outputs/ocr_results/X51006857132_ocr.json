@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006857132.jpg",
+  "image_name": "X51006857132.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 42,
+    "extracted_fields": {
+      "date": "09/07/2017",
+      "total": "23.80",
+      "tax": "23.80",
+      "company": "AEON CO. (M) BHD (126926-H)",
+      "address": "126926-H) 3rd flr, aeon Taman Maluri Sc Jln Je jaka, Taman MalUri Cheras, 5510o Kuala Lumpur GST ID : 002017394688 ShOPPIng Hours SUn-THU; 1000 HRS- 2200 HRS FRI-SAT: 1000 HRS - 2300 HRS 4x 000006225926 23.60SR CoLd waleR BoTT @5"
+    },
+    "full_text_length": 645
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "AEON CO. (M) BHD (126926-H)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/07/2017",
+        "ocr_value": "09/07/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "23.80",
+        "ocr_value": "23.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "23.80",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "126926-H) 3rd flr, aeon Taman Maluri Sc Jln Je jaka, Taman MalUri Cheras, 5510o Kuala Lumpur GST ID : 002017394688 ShOPPIng Hours SUn-THU; 1000 HRS- 2200 HRS FRI-SAT: 1000 HRS - 2300 HRS 4x 000006225926 23.60SR CoLd waleR BoTT @5",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 79.6
+    }
+  },
+  "errors": []
+}

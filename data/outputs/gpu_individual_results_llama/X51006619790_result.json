@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006619790.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "YIN MA (M) SDN.BHD.(974306-T)",
+      "date": "19/07/2016",
+      "address": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+      "total": 15.5,
+      "tax": 0.8,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "HOOK-3015",
+          "quantity": 3,
+          "unit_price": 2.9,
+          "total": 8.7
+        },
+        {
+          "name": "TOILET BRUSH-1",
+          "quantity": 1,
+          "unit_price": 2.9,
+          "total": 2.9
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"YIN MA (M) SDN.BHD.(974306-T)\", \"date\": \"19/07/2016\", \"address\": \"NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.\", \"total\": 15.50, \"tax\": 0.80, \"category\": \"supplies\", \"items\": [ { \"name\": \"HOOK-3015\", \"quantity\": 3, \"unit_price\": 2.90, \"total\": 8.70 }, { \"name\": \"TOILET BRUSH-1\", \"quantity\": 1, \"unit_price\": 2.90, \"total\": 2.90 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "HOOK-3015",
+        "quantity": 3.0,
+        "unit_price": 2.9,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "TOILET BRUSH-1",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      }
+    ],
+    "calculated_total": 11.6,
+    "invoice_total": 15.5,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.9000000000000004,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "YIN MA (M) SDN.BHD.(974306-T)",
+        "ground_truth": "YIN MA (M) SDN.BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/07/2016",
+        "ground_truth": "19 JUL 2016",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 15.5,
+        "ground_truth": "14.50",
+        "ocr_value": null,
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.8,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+        "ground_truth": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 68.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "YIN MA (M) SDN.BHD.(974306-T)",
+    "date": "19/07/2016",
+    "address": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+    "total": 15.5,
+    "tax": 0.8,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "HOOK-3015",
+        "quantity": 3.0,
+        "unit_price": 2.9,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "TOILET BRUSH-1",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 11.6
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005705729.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "ASO ELECTRICAL TRADING SDN BHD",
+      "date": "13/10/2017",
+      "address": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR",
+      "total": "94.60",
+      "tax": "5.36",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CABLE LUG 50MM(M10)",
+          "quantity": 10,
+          "unit_price": 1.43,
+          "total": 15.12
+        },
+        {
+          "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+          "quantity": 1,
+          "unit_price": 75.0,
+          "total": 79.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"ASO ELECTRICAL TRADING SDN BHD\",\n  \"date\": \"13/10/2017\",\n  \"address\": \"NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR\",\n  \"total\": \"94.60\",\n  \"tax\": \"5.36\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CABLE LUG 50MM(M10)\",\n      \"quantity\": 10,\n      \"unit_price\": 1.43,\n      \"total\": 15.12\n    },\n    {\n      \"name\": \"CRIMPING TOOL, HS-38, 5.5MM - 38MM\",\n      \"quantity\": 1,\n      \"unit_price\": 75.00,\n      \"total\": 79.50\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CABLE LUG 50MM(M10)",
+        "quantity": 10.0,
+        "unit_price": 1.43,
+        "total": 15.12,
+        "valid": false,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+        "quantity": 1.0,
+        "unit_price": 75.0,
+        "total": 79.5,
+        "valid": false,
+        "calculated_total": 75.0
+      }
+    ],
+    "calculated_total": 94.62,
+    "invoice_total": 94.6,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.020000000000010232,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "ASO ELECTRICAL TRADING SDN BHD",
+        "ground_truth": "ASO ELECTRICAL TRADING SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "13/10/2017",
+        "ground_truth": "13/10/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "94.60",
+        "ground_truth": "94.60",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "5.36",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR",
+        "ground_truth": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "ASO ELECTRICAL TRADING SDN BHD",
+    "date": "13/10/2017",
+    "address": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR",
+    "total": "94.60",
+    "tax": "5.36",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CABLE LUG 50MM(M10)",
+        "quantity": 10.0,
+        "unit_price": 1.43,
+        "total": 15.12,
+        "valid": false,
+        "calculated_total": 14.3
+      },
+      {
+        "name": "CRIMPING TOOL, HS-38, 5.5MM - 38MM",
+        "quantity": 1.0,
+        "unit_price": 75.0,
+        "total": 79.5,
+        "valid": false,
+        "calculated_total": 75.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 94.62
+  }
+}

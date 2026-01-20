@@ -13,17 +13,17 @@ class ValidationLayer:
     def validate_field(
         self,
         field_name: str,
-        vlm_value: Any,
+        # vlm_value: Any,
         ground_truth: Any,
         ocr_value: Optional[Any] = None
     ) -> Dict[str, Any]:
-        vlm_str = str(vlm_value) if vlm_value is not None else ""
+        # vlm_str = str(vlm_value) if vlm_value is not None else ""
         gt_str = str(ground_truth) if ground_truth is not None else ""
         ocr_str = str(ocr_value) if ocr_value is not None else ""
         
         result = {
             'field': field_name,
-            'vlm_value': vlm_value,
+            # 'vlm_value': vlm_value,
             'ground_truth': ground_truth,
             'ocr_value': ocr_value,
             'gt_similarity': 0.0,
@@ -33,17 +33,17 @@ class ValidationLayer:
             'status': 'unknown'
         }
         
-        if not vlm_str:
-            result['status'] = 'missing'
-            result['confidence'] = 'low'
-            return result
+        # if not vlm_str:
+        #     result['status'] = 'missing'
+        #     result['confidence'] = 'low'
+        #     return result
         
-        gt_match = self.fuzzy_matcher.best_match(vlm_str, gt_str)
+        gt_match = self.fuzzy_matcher.best_match(ocr_str, gt_str)
         result['gt_similarity'] = gt_match['best_score']
         
-        if ocr_str:
-            ocr_match = self.fuzzy_matcher.best_match(vlm_str, ocr_str)
-            result['ocr_similarity'] = ocr_match['best_score']
+        # if ocr_str:
+        #     ocr_match = self.fuzzy_matcher.best_match(vlm_str, ocr_str)
+        #     result['ocr_similarity'] = ocr_match['best_score']
         
         if result['gt_similarity'] >= self.threshold:
             result['status'] = 'correct'
@@ -62,7 +62,7 @@ class ValidationLayer:
     
     def validate_extraction(
         self,
-        vlm_output: Dict[str, Any],
+        # vlm_output: Dict[str, Any],
         ground_truth: Dict[str, Any],
         ocr_output: Optional[Dict[str, Any]] = None
     ) -> Dict[str, Any]:
@@ -70,12 +70,13 @@ class ValidationLayer:
         
         validation_results = {}
         for field in fields_to_validate:
-            vlm_val = vlm_output.get(field)
+            # vlm_val = vlm_output.get(field)
             gt_val = ground_truth.get(field)
             ocr_val = ocr_output.get(field) if ocr_output else None
             
             validation_results[field] = self.validate_field(
-                field, vlm_val, gt_val, ocr_val
+                # field, vlm_val, gt_val, ocr_val
+                field, gt_val, ocr_val
             )
         
         total_fields = len(validation_results)

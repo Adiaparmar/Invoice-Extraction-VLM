@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006913018.jpg",
+  "image_name": "X51006913018.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 94,
+    "extracted_fields": {
+      "date": "11/05/2018",
+      "total": "458.55",
+      "tax": "458.55",
+      "company": "A05072",
+      "address": "05072 4 AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2200 HRS FRI-SAT:1000 HRS - 2300 HRS VALUED CUSTOMER: 1250016708 i ** • 369.00SR 1x 000007016592 PHILIPS I/COOKE - -90.00 Item promo @279.00 269.00SR 1x 000006991029 FE 1p C61796 - TEFAL -80.00 Member disc @189.00 -9.45 Aeon card DISC @179.55 458.55 Sub-total 458.55 Total Sales Incl GST 458.55 Total After Adj Incl GST 470.00 CASH 11.45 Item Count 2 Change Amt Invoice No: 2018051110133130178 Tax GST Summary Amount 432.60 25.95 SR @ 6% Total 432.60 25.95 4"
+    },
+    "full_text_length": 1173
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "A05072",
+        "gt_similarity": 17,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11/05/2018",
+        "ocr_value": "11/05/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "458.55",
+        "ocr_value": "458.55",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "458.55",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "05072 4 AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2200 HRS FRI-SAT:1000 HRS - 2300 HRS VALUED CUSTOMER: 1250016708 i ** • 369.00SR 1x 000007016592 PHILIPS I/COOKE - -90.00 Item promo @279.00 269.00SR 1x 000006991029 FE 1p C61796 - TEFAL -80.00 Member disc @189.00 -9.45 Aeon card DISC @179.55 458.55 Sub-total 458.55 Total Sales Incl GST 458.55 Total After Adj Incl GST 470.00 CASH 11.45 Item Count 2 Change Amt Invoice No: 2018051110133130178 Tax GST Summary Amount 432.60 25.95 SR @ 6% Total 432.60 25.95 4",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 63.4
+    }
+  },
+  "errors": []
+}

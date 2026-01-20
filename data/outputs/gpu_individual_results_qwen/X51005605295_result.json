@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005605295.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "ECONSAVE",
+      "date": "22/03/18",
+      "address": "LOT G01, KL FESTIVAL CITY, NO. 67 JLN IBU KOTA TAMAN DANAU KOTA, KL",
+      "total": "5.15",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "ES CHOICE SOFT",
+          "quantity": 1,
+          "unit_price": 4.2,
+          "total": 4.2
+        },
+        {
+          "name": "ICE COOL MI",
+          "quantity": 1,
+          "unit_price": 0.95,
+          "total": 0.95
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"ECONSAVE\",\n  \"date\": \"22/03/18\",\n  \"address\": \"LOT G01, KL FESTIVAL CITY, NO. 67 JLN IBU KOTA TAMAN DANAU KOTA, KL\",\n  \"total\": \"5.15\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"ES CHOICE SOFT\",\n      \"quantity\": 1,\n      \"unit_price\": 4.20,\n      \"total\": 4.20\n    },\n    {\n      \"name\": \"ICE COOL MI\",\n      \"quantity\": 1,\n      \"unit_price\": 0.95,\n      \"total\": 0.95\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ES CHOICE SOFT",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "ICE COOL MI",
+        "quantity": 1.0,
+        "unit_price": 0.95,
+        "total": 0.95,
+        "valid": true,
+        "calculated_total": 0.95
+      }
+    ],
+    "calculated_total": 5.15,
+    "invoice_total": 5.15,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "ECONSAVE",
+        "ground_truth": "ECONSAVE CASH & CARRY (FC) S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/03/18",
+        "ground_truth": "22/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "5.15",
+        "ground_truth": "5.15",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT G01, KL FESTIVAL CITY, NO. 67 JLN IBU KOTA TAMAN DANAU KOTA, KL",
+        "ground_truth": "LOT GO1, KL FESTIVAL CITY, NO. 67 JIN IBU KOTA TMN DANAU KOTA, KL",
+        "ocr_value": null,
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "ECONSAVE",
+    "date": "22/03/18",
+    "address": "LOT G01, KL FESTIVAL CITY, NO. 67 JLN IBU KOTA TAMAN DANAU KOTA, KL",
+    "total": "5.15",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "ES CHOICE SOFT",
+        "quantity": 1.0,
+        "unit_price": 4.2,
+        "total": 4.2,
+        "valid": true,
+        "calculated_total": 4.2
+      },
+      {
+        "name": "ICE COOL MI",
+        "quantity": 1.0,
+        "unit_price": 0.95,
+        "total": 0.95,
+        "valid": true,
+        "calculated_total": 0.95
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 5.15
+  }
+}

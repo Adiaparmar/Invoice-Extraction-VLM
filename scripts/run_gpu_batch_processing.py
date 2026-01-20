@@ -7,32 +7,23 @@ from src.processing.batch_processor_gpu import BatchProcessorGPU
 
 
 def run_gpu_batch():
+    print(f"\n{'='*70}")
+    print("GPU-Based Batch Processing (VLM Only - No OCR)")
+    print(f"{'='*70}\n")
     
+    processor = BatchProcessorGPU(use_gpu=True, use_ocr=False)
     
-    processor = BatchProcessorGPU(use_gpu=True)
-    
-    # Dataset paths
     image_dir = "data/test/img"
     ground_truth_dir = "data/test/entities"
     output_file = "data/outputs/gpu_batch_results.json"
     individual_output_dir = "data/outputs/gpu_individual_results"
-
     
-    # Check if directories exist
     if not Path(image_dir).exists():
         print(f"Error: Image directory not found: {image_dir}")
         print("Please ensure the dataset is in data/test/")
         return
     
-    # Process batch
-    
-    batch_result = processor.process_batch(
-        image_dir=image_dir,
-        ground_truth_dir=ground_truth_dir,
-        output_file=output_file,
-        individual_output_dir=individual_output_dir
-    )
-    
+    batch_result = processor.process_batch(image_dir, ground_truth_dir, output_file, individual_output_dir)
     
     print(f"Mode: {batch_result.get('mode', 'GPU')}")
     print(f"Total Processed: {batch_result['total_processed']}")
@@ -40,7 +31,6 @@ def run_gpu_batch():
     print(f"Failed: {batch_result['failed']}")
     print(f"Success Rate: {batch_result['success_rate']:.1f}%\n")
     
-    # Get statistics
     stats = processor.get_batch_statistics(batch_result)
     
     print(f"{'='*70}")
@@ -65,7 +55,6 @@ def run_gpu_batch():
             print(f"  {category:<15} {count:>3} ({percentage:>5.1f}%)")
         print()
     
-    # Generate reports
     print(f"{'='*70}")
     print("Generating Reports")
     print(f"{'='*70}\n")
@@ -76,11 +65,6 @@ def run_gpu_batch():
         print(f"✓ {report_type.upper()}: {path}")
     
     print(f"\n{'='*70}")
-    print("Sample Results (First 5)")
-    print(f"{'='*70}\n")
-    
-   
-    print(f"{'='*70}")
     print(f"Full results saved to: {output_file}")
     print(f"Individual results saved to: {individual_output_dir}")
     print(f"{'='*70}\n")

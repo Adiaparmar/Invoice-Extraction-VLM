@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005741929.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "MyMydin Subang Bestari 2300",
+      "date": "15/01/2018",
+      "address": "No 13, 15, 17 & 19 Jalan Nova Q U5/Q, Seksyen U5, Subang Bestari 40150 Shah Ala Selangor Darul Ehsan",
+      "total": 94.5,
+      "tax": 0.31,
+      "category": "retail",
+      "items": [
+        {
+          "name": "EVEREADY BAT S/H/D 12BP4 AAAFA",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"MyMydin Subang Bestari 2300\",\n  \"date\": \"15/01/2018\",\n  \"address\": \"No 13, 15, 17 & 19 Jalan Nova Q U5/Q, Seksyen U5, Subang Bestari 40150 Shah Ala Selangor Darul Ehsan\",\n  \"total\": 94.50,\n  \"tax\": 0.31,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"EVEREADY BAT S/H/D 12BP4 AAAFA\", \"quantity\": 1, \"unit_price\": 5.50, \"total\": 5.50}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "EVEREADY BAT S/H/D 12BP4 AAAFA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "calculated_total": 5.5,
+    "invoice_total": 94.5,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 89.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MyMydin Subang Bestari 2300",
+        "ground_truth": "MY MYDIN SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "15/01/2018",
+        "ground_truth": "15/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 94.5,
+        "ground_truth": "5.50",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.31,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 13, 15, 17 & 19 Jalan Nova Q U5/Q, Seksyen U5, Subang Bestari 40150 Shah Ala Selangor Darul Ehsan",
+        "ground_truth": "NO 13, 15, 17 & 19 JALAN NOVA Q U5/Q, SEKSYEN U5, SUBANG BESTARI 40150 SHAH ALA SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MyMydin Subang Bestari 2300",
+    "date": "15/01/2018",
+    "address": "No 13, 15, 17 & 19 Jalan Nova Q U5/Q, Seksyen U5, Subang Bestari 40150 Shah Ala Selangor Darul Ehsan",
+    "total": 94.5,
+    "tax": 0.31,
+    "category": "retail",
+    "items": [
+      {
+        "name": "EVEREADY BAT S/H/D 12BP4 AAAFA",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 5.5
+  }
+}

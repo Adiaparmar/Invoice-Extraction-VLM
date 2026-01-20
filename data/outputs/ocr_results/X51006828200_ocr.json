@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006828200.jpg",
+  "image_name": "X51006828200.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 57,
+    "extracted_fields": {
+      "date": "15/12/2017",
+      "total": "21.60",
+      "tax": "20.37",
+      "company": "YiM Mid Valley",
+      "address": "5920r Kuala Lumpur Malaysia. 002105827328 TAX INVOICE Ord 0, 101 0758 15/12/2017 08:00 PM Rece-pt No.:001-1402935 Pax: 1 Cashier :Cashier Eat In Item Q1y U.Price Amount Tax FG-H00030 3.80 3.80 SR Karaage FG-H00088 P 17.80 17.80 SR Otm Beef Bukkale L SubTotal 21.60 Total 21.60 TOTAL:M'R 21.60 Total Excluded Tax 20.37 1 23 Payment Detail: Cas 22.00 Cash change 0,40 Tax Summary Tax Code Amount(MYR) Tax(MYR) % SR 6 20.37 1.23 \" k** Thank You r*** Please Come Again."
+    },
+    "full_text_length": 541
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "YHM MID VALLEY",
+        "ocr_value": "YiM Mid Valley",
+        "gt_similarity": 93,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "15/12/2017",
+        "ocr_value": "15/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "21.60",
+        "ocr_value": "21.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "20.37",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT T-015B, LEVEL 3, MID VALLEY CITY, LINGKARAN SYED PUTRA, 59200 KUALA LUMPUR MALAYSIA.",
+        "ocr_value": "5920r Kuala Lumpur Malaysia. 002105827328 TAX INVOICE Ord 0, 101 0758 15/12/2017 08:00 PM Rece-pt No.:001-1402935 Pax: 1 Cashier :Cashier Eat In Item Q1y U.Price Amount Tax FG-H00030 3.80 3.80 SR Karaage FG-H00088 P 17.80 17.80 SR Otm Beef Bukkale L SubTotal 21.60 Total 21.60 TOTAL:M'R 21.60 Total Excluded Tax 20.37 1 23 Payment Detail: Cas 22.00 Cash change 0,40 Tax Summary Tax Code Amount(MYR) Tax(MYR) % SR 6 20.37 1.23 \" k** Thank You r*** Please Come Again.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 65.8
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51005719903.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Gerbang Alaf Restaurants Sdn Bhd",
+      "date": "11/03/2018",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": "8.50",
+      "tax": "0.48",
+      "category": "meals",
+      "items": [
+        {
+          "name": "ChocTop",
+          "quantity": 2,
+          "unit_price": 2.0,
+          "total": 4.0
+        },
+        {
+          "name": "McFlurryOreos",
+          "quantity": 1,
+          "unit_price": 4.5,
+          "total": 4.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Gerbang Alaf Restaurants Sdn Bhd\",\n  \"date\": \"11/03/2018\",\n  \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor\",\n  \"total\": \"8.50\",\n  \"tax\": \"0.48\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"ChocTop\", \"quantity\": 2, \"unit_price\": 2.00, \"total\": 4.00},\n    {\"name\": \"McFlurryOreos\", \"quantity\": 1, \"unit_price\": 4.50, \"total\": 4.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ChocTop",
+        "quantity": 2.0,
+        "unit_price": 2.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "McFlurryOreos",
+        "quantity": 1.0,
+        "unit_price": 4.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      }
+    ],
+    "calculated_total": 8.5,
+    "invoice_total": 8.5,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "11/03/2018",
+        "ground_truth": "11/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "8.50",
+        "ground_truth": "8.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.48",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gerbang Alaf Restaurants Sdn Bhd",
+    "date": "11/03/2018",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": "8.50",
+    "tax": "0.48",
+    "category": "meals",
+    "items": [
+      {
+        "name": "ChocTop",
+        "quantity": 2.0,
+        "unit_price": 2.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "McFlurryOreos",
+        "quantity": 1.0,
+        "unit_price": 4.5,
+        "total": 4.5,
+        "valid": true,
+        "calculated_total": 4.5
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 8.5
+  }
+}

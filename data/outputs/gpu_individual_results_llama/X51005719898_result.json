@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005719898.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Mr. D.I.Y. (Kuchai) Sdn Bhd",
+      "date": "19/03/2018",
+      "address": "Lot 1851-A & 1851-B, Jalan KPB 6, Kawasan Perindustrian Balakong, 43300 Seri Kembangan, Selangor",
+      "total": "11.90",
+      "tax": "0.67",
+      "category": "Supplies",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Mr. D.I.Y. (Kuchai) Sdn Bhd\n*   **Date:** 19/03/2018\n*   **Address:** Lot 1851-A & 1851-B, Jalan KPB 6, Kawasan Perindustrian Balakong, 43300 Seri Kembangan, Selangor\n*   **Total:** 11.90\n*   **Tax:** 0.67\n*   **Category:** Supplies\n*   **Items:**\n\n    *   **Cushion 45*45cm Plain**\n        *   **Quantity:** 1\n        *   **Unit Price:** 11.90\n        *   **Total:** 11.90\n\n**JSON Output:**\n\n{\n    \"company\": \"MR. D.I.Y. (KUCHAI) SDN BHD\",\n    \"date\": \"19/03/2018\",\n    \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n    \"total\": 11.90,\n    \"tax\": 0.67,\n    \"category\": \"supplies\",\n    \"items\": [\n        {\n            \"name\": \"CUSHION 45*45CM PLAIN\",\n            \"quantity\": 1,\n            \"unit_price\": 11.90,\n            \"total\": 11.90\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 11.9,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Mr. D.I.Y. (Kuchai) Sdn Bhd",
+        "ground_truth": "MR. D. I. Y. (KUCHAI) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/03/2018",
+        "ground_truth": "19-03-18",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "11.90",
+        "ground_truth": "11.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.67",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 1851-A & 1851-B, Jalan KPB 6, Kawasan Perindustrian Balakong, 43300 Seri Kembangan, Selangor",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 73.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Mr. D.I.Y. (Kuchai) Sdn Bhd",
+    "date": "19/03/2018",
+    "address": "Lot 1851-A & 1851-B, Jalan KPB 6, Kawasan Perindustrian Balakong, 43300 Seri Kembangan, Selangor",
+    "total": "11.90",
+    "tax": "0.67",
+    "category": "supplies",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

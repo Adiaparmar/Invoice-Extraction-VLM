@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005568894.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "VIVOPAC MARKETING SDN BHD",
+      "date": "17/01/2017",
+      "address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+      "total": "46.65",
+      "tax": "2.64",
+      "category": "Supplies",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** VIVOPAC MARKETING SDN BHD\n*   **Date:** 17/01/2017\n*   **Address:** 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL\n*   **Total:** 46.65\n*   **Tax:** 2.64\n*   **Category:** Supplies\n*   **Items:**\n\n    *   **PP - 14x20 0.04mm**\n        *   **Quantity:** 1\n        *   **Unit Price:** 14.60\n        *   **Total:** 14.60\n    *   **PP - 16x26 0.04mm**\n        *   **Quantity:** 1\n        *   **Unit Price:** 14.60\n        *   **Total:** 14.60\n    *   **24 x 28 (75HT) Red**\n        *   **Quantity:** 1\n        *   **Unit Price:** 6.00\n        *   **Total:** 6.00\n    *   **26 x 33 (85HT) Red**\n        *   **Quantity:** 1\n        *   **Unit Price:** 8.00\n        *   **Total:** 8.00\n    *   **1 OPP Tapes**\n        *   **Quantity:** 1\n        *   **Unit Price:** 0.80\n        *   **Total:** 0.80",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 46.65,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "VIVOPAC MARKETING SDN BHD",
+        "ground_truth": "VIVOPAC MARKETING SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "17/01/2017",
+        "ground_truth": "17/01/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "46.65",
+        "ground_truth": "46.65",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.64",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ground_truth": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "VIVOPAC MARKETING SDN BHD",
+    "date": "17/01/2017",
+    "address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+    "total": "46.65",
+    "tax": "2.64",
+    "category": "supplies",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

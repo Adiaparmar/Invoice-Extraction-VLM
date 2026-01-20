@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51005719863.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SEN LEE HEONG RESTAURANT",
+      "date": "12/01/2018",
+      "address": "G-O-1, M.AVENUE NO.1, JLN 1/38A, SEGAMBUT BAHAGIA, 51200, K. LUMPUL",
+      "total": "77.40",
+      "tax": "4.38",
+      "category": "meals",
+      "items": [
+        {
+          "name": "FOOD SR",
+          "quantity": 1,
+          "unit_price": 67.0,
+          "total": 67.0
+        },
+        {
+          "name": "BIG RICE",
+          "quantity": 2,
+          "unit_price": 1.5,
+          "total": 3.0
+        },
+        {
+          "name": "TEA POT",
+          "quantity": 1,
+          "unit_price": 3.0,
+          "total": 3.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SEN LEE HEONG RESTAURANT\",\n  \"date\": \"12/01/2018\",\n  \"address\": \"G-O-1, M.AVENUE NO.1, JLN 1/38A, SEGAMBUT BAHAGIA, 51200, K. LUMPUL\",\n  \"total\": \"77.40\",\n  \"tax\": \"4.38\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"FOOD SR\", \"quantity\": 1, \"unit_price\": 67.00, \"total\": 67.00},\n    {\"name\": \"BIG RICE\", \"quantity\": 2, \"unit_price\": 1.50, \"total\": 3.00},\n    {\"name\": \"TEA POT\", \"quantity\": 1, \"unit_price\": 3.00, \"total\": 3.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "FOOD SR",
+        "quantity": 1.0,
+        "unit_price": 67.0,
+        "total": 67.0,
+        "valid": true,
+        "calculated_total": 67.0
+      },
+      {
+        "name": "BIG RICE",
+        "quantity": 2.0,
+        "unit_price": 1.5,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "TEA POT",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "calculated_total": 73.0,
+    "invoice_total": 77.4,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.400000000000006,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SEN LEE HEONG RESTAURANT",
+        "ground_truth": "SEN LEE HEONG RESTAURANT",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "12/01/2018",
+        "ground_truth": "12-01-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "77.40",
+        "ground_truth": "77.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.38",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "G-O-1, M.AVENUE NO.1, JLN 1/38A, SEGAMBUT BAHAGIA, 51200, K. LUMPUL",
+        "ground_truth": "G-0-1 ,M.AVENUE NO.1 ,JLN 1/38A, SEGAMBUT BAHAGIA,51200, K.LUMPUL",
+        "ocr_value": null,
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SEN LEE HEONG RESTAURANT",
+    "date": "12/01/2018",
+    "address": "G-O-1, M.AVENUE NO.1, JLN 1/38A, SEGAMBUT BAHAGIA, 51200, K. LUMPUL",
+    "total": "77.40",
+    "tax": "4.38",
+    "category": "meals",
+    "items": [
+      {
+        "name": "FOOD SR",
+        "quantity": 1.0,
+        "unit_price": 67.0,
+        "total": 67.0,
+        "valid": true,
+        "calculated_total": 67.0
+      },
+      {
+        "name": "BIG RICE",
+        "quantity": 2.0,
+        "unit_price": 1.5,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "TEA POT",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 73.0
+  }
+}

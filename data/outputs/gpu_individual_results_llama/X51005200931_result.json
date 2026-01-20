@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51005200931.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "PERNIAGAAN ZHENG HUI",
+      "date": "09/02/2018",
+      "address": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+      "total": 436.2,
+      "tax": 24.69,
+      "category": "retail",
+      "items": [
+        {
+          "name": "CERAMIC CAP",
+          "quantity": 5,
+          "unit_price": 3.6,
+          "total": 17.5
+        },
+        {
+          "name": "SISTEEL 1/2 STREET ELBOW",
+          "quantity": 30,
+          "unit_price": 3.8,
+          "total": 114.0
+        },
+        {
+          "name": "STARWELD RED HEAD TUNGSTEN ROD",
+          "quantity": 1,
+          "unit_price": 55.0,
+          "total": 55.0
+        },
+        {
+          "name": "ESICUT 4 CUTTING DISC (1BOX)-60PCS",
+          "quantity": 2,
+          "unit_price": 43.0,
+          "total": 86.0
+        },
+        {
+          "name": "WELDRO PICKLING GEL 1KG",
+          "quantity": 4,
+          "unit_price": 10.0,
+          "total": 40.0
+        },
+        {
+          "name": "WELDING GLOVE - GREEN (GS)",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"PERNIAGAAN ZHENG HUI\", \"date\": \"09/02/2018\", \"address\": \"NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU\", \"total\": 436.20, \"tax\": 24.69, \"category\": \"retail\", \"items\": [ { \"name\": \"CERAMIC CAP\", \"quantity\": 5, \"unit_price\": 3.60, \"total\": 17.50 }, { \"name\": \"SISTEEL 1/2 STREET ELBOW\", \"quantity\": 30, \"unit_price\": 3.80, \"total\": 114.00 }, { \"name\": \"STARWELD RED HEAD TUNGSTEN ROD\", \"quantity\": 1, \"unit_price\": 55.00, \"total\": 55.00 }, { \"name\": \"ESICUT 4 CUTTING DISC (1BOX)-60PCS\", \"quantity\": 2, \"unit_price\": 43.00, \"total\": 86.00 }, { \"name\": \"WELDRO PICKLING GEL 1KG\", \"quantity\": 4, \"unit_price\": 10.00, \"total\": 40.00 }, { \"name\": \"WELDING GLOVE - GREEN (GS)\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CERAMIC CAP",
+        "quantity": 5.0,
+        "unit_price": 3.6,
+        "total": 17.5,
+        "valid": false,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "SISTEEL 1/2 STREET ELBOW",
+        "quantity": 30.0,
+        "unit_price": 3.8,
+        "total": 114.0,
+        "valid": true,
+        "calculated_total": 114.0
+      },
+      {
+        "name": "STARWELD RED HEAD TUNGSTEN ROD",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "ESICUT 4 CUTTING DISC (1BOX)-60PCS",
+        "quantity": 2.0,
+        "unit_price": 43.0,
+        "total": 86.0,
+        "valid": true,
+        "calculated_total": 86.0
+      },
+      {
+        "name": "WELDRO PICKLING GEL 1KG",
+        "quantity": 4.0,
+        "unit_price": 10.0,
+        "total": 40.0,
+        "valid": true,
+        "calculated_total": 40.0
+      },
+      {
+        "name": "WELDING GLOVE - GREEN (GS)",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 312.5,
+    "invoice_total": 436.2,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 123.69999999999999,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PERNIAGAAN ZHENG HUI",
+        "ground_truth": "PERNIAGAAN ZHENG HUI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/02/2018",
+        "ground_truth": "09/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 436.2,
+        "ground_truth": "436.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 24.69,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+        "ground_truth": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PERNIAGAAN ZHENG HUI",
+    "date": "09/02/2018",
+    "address": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+    "total": 436.2,
+    "tax": 24.69,
+    "category": "retail",
+    "items": [
+      {
+        "name": "CERAMIC CAP",
+        "quantity": 5.0,
+        "unit_price": 3.6,
+        "total": 17.5,
+        "valid": false,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "SISTEEL 1/2 STREET ELBOW",
+        "quantity": 30.0,
+        "unit_price": 3.8,
+        "total": 114.0,
+        "valid": true,
+        "calculated_total": 114.0
+      },
+      {
+        "name": "STARWELD RED HEAD TUNGSTEN ROD",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "ESICUT 4 CUTTING DISC (1BOX)-60PCS",
+        "quantity": 2.0,
+        "unit_price": 43.0,
+        "total": 86.0,
+        "valid": true,
+        "calculated_total": 86.0
+      },
+      {
+        "name": "WELDRO PICKLING GEL 1KG",
+        "quantity": 4.0,
+        "unit_price": 10.0,
+        "total": 40.0,
+        "valid": true,
+        "calculated_total": 40.0
+      },
+      {
+        "name": "WELDING GLOVE - GREEN (GS)",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 312.5
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51006554841.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "WISMA YAP TIEH (TAG)",
+      "date": "27/10/2017",
+      "address": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+      "total": 9.0,
+      "tax": 0.51,
+      "category": "retail",
+      "items": [
+        {
+          "name": "KIWI KNIFE 474 4\"",
+          "quantity": 2,
+          "unit_price": 9.0,
+          "total": 9.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"WISMA YAP TIEH (TAG)\",\n  \"date\": \"27/10/2017\",\n  \"address\": \"LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES\",\n  \"total\": 9.00,\n  \"tax\": 0.51,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"KIWI KNIFE 474 4\\\"\", \"quantity\": 2, \"unit_price\": 9.00, \"total\": 9.00}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "KIWI KNIFE 474 4\"",
+        "quantity": 2.0,
+        "unit_price": 9.0,
+        "total": 9.0,
+        "valid": false,
+        "calculated_total": 18.0
+      }
+    ],
+    "calculated_total": 9.0,
+    "invoice_total": 9.0,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "WISMA YAP TIEH (TAG)",
+        "ground_truth": "NSK TRADE CITY-SELAYANG",
+        "ocr_value": null,
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "27/10/2017",
+        "ground_truth": "27-10-2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 9.0,
+        "ground_truth": "RM9.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.51,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+        "ground_truth": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 67.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "WISMA YAP TIEH (TAG)",
+    "date": "27/10/2017",
+    "address": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+    "total": 9.0,
+    "tax": 0.51,
+    "category": "retail",
+    "items": [
+      {
+        "name": "KIWI KNIFE 474 4\"",
+        "quantity": 2.0,
+        "unit_price": 9.0,
+        "total": 9.0,
+        "valid": false,
+        "calculated_total": 18.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 9.0
+  }
+}

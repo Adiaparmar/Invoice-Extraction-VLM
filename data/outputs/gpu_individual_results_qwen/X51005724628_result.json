@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005724628.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "KEDAI PAPAN YEW CHUAN",
+      "date": "10/03/2018",
+      "address": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR",
+      "total": "84.80",
+      "tax": "4.80",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "BESI R 5.5 (CQ)",
+          "quantity": 10,
+          "unit_price": 8.0,
+          "total": 80.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"KEDAI PAPAN YEW CHUAN\",\n  \"date\": \"10/03/2018\",\n  \"address\": \"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR\",\n  \"total\": \"84.80\",\n  \"tax\": \"4.80\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"BESI R 5.5 (CQ)\",\n      \"quantity\": 10,\n      \"unit_price\": 8.00,\n      \"total\": 80.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "BESI R 5.5 (CQ)",
+        "quantity": 10.0,
+        "unit_price": 8.0,
+        "total": 80.0,
+        "valid": true,
+        "calculated_total": 80.0
+      }
+    ],
+    "calculated_total": 80.0,
+    "invoice_total": 84.8,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.799999999999997,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI PAPAN YEW CHUAN",
+        "ground_truth": "KEDAI PAPAN YEW CHUAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "10/03/2018",
+        "ground_truth": "10/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "84.80",
+        "ground_truth": "84.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.80",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR",
+        "ground_truth": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI PAPAN YEW CHUAN",
+    "date": "10/03/2018",
+    "address": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR",
+    "total": "84.80",
+    "tax": "4.80",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "BESI R 5.5 (CQ)",
+        "quantity": 10.0,
+        "unit_price": 8.0,
+        "total": 80.0,
+        "valid": true,
+        "calculated_total": 80.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 80.0
+  }
+}

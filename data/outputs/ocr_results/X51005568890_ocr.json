@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005568890.jpg",
+  "image_name": "X51005568890.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 47,
+    "extracted_fields": {
+      "date": "05/01/2017",
+      "total": "5.00",
+      "tax": "5.00",
+      "company": "HON HWA HARDWARE TRADING",
+      "address": "603-9130 2672 GST Reg : 001125220352 TAX INVOICE CB#: 66549 05/01/2017 4:47:51 PM M# : C2-0 Cashier : cash1 - Oty Description Price Total(RM) 5 PVC WALLPLUG 1.00 5.00 SR (50PCS) 5 Type: Total 5.00 Discount: 0.00 Rounding Adj 0.00 Tofal Inclusive GST: 5.00 CASH 5.00 GST Summary Code % Nel Amt GST Tofak(RM) SR SR 4.72 0.28 5.00 Total 4.72 0.28 5.00 Thank you ! & Please come again !! Goods sold are not feturnable for relund or exchange \"I"
+    },
+    "full_text_length": 559
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "HON HWA HARDWARE TRADING",
+        "ocr_value": "HON HWA HARDWARE TRADING",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05/01/2017",
+        "ocr_value": "05/01/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "5.00",
+        "ocr_value": "5.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "5.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR.",
+        "ocr_value": "603-9130 2672 GST Reg : 001125220352 TAX INVOICE CB#: 66549 05/01/2017 4:47:51 PM M# : C2-0 Cashier : cash1 - Oty Description Price Total(RM) 5 PVC WALLPLUG 1.00 5.00 SR (50PCS) 5 Type: Total 5.00 Discount: 0.00 Rounding Adj 0.00 Tofal Inclusive GST: 5.00 CASH 5.00 GST Summary Code % Nel Amt GST Tofak(RM) SR SR 4.72 0.28 5.00 Total 4.72 0.28 5.00 Thank you ! & Please come again !! Goods sold are not feturnable for relund or exchange \"I",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 67.8
+    }
+  },
+  "errors": []
+}

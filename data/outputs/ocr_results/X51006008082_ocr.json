@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006008082.jpg",
+  "image_name": "X51006008082.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 98,
+    "extracted_fields": {
+      "date": "25/03/2018",
+      "total": "192.64",
+      "tax": "11.56",
+      "company": "PRINT EXPERT SDN BHD",
+      "address": "03-55250588 GST ID : 000886677504 TAX INVOICE Receipt #: CS00534185 Table 92 Staff SYAHID Date: 25/03/2018 Cashier: USER Time: 15:17:00 Description Qty Price Amt Tax BANNER 8X4FEET 1 28.58 28.58 SR DESIGN BANNER 1 31.80 31.80 SR BUSINESS SPOT UV - 159.00 159.00 SR DIE-CUT TRANSPARENT PP! 5 12.40 62.01 SR DESIGN STICKER 1 31.80 31.80 SR T SHIRT PRINTING 5 11.13 55.65 SR DEPOSIT (CS00530344) - -200.00 -200.00 SR BANNER 8 X 4 - 35.36 35.36 SR Total. 16 204.20 Totai Sales (Excluding GST) : 192 64 Discount : 0.00 Service Charge : 0.00 Total GST : 11.56 Rounding : 0.00 Total Sales (Inclusive of GsT) 204.20 (41005926) VISA 204.20 CHANGE 0.00 GST SUMMARY Tax Code % Amt (RM) Iax(RM) SR 6 192.64 11.56 Total : 192.64 11.56 # Indicaled thls tax code belong to service charges. GOODS SOLD ARE NOT RETURNABLE, ITEM NOT LECTED MORE THAN 1 MONTH WILL BE DISPOSED"
+    },
+    "full_text_length": 962
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PRINT EXPERT SDN BHD",
+        "ocr_value": "PRINT EXPERT SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25/03/2018",
+        "ocr_value": "25/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "204.20",
+        "ocr_value": "192.64",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "11.56",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": "03-55250588 GST ID : 000886677504 TAX INVOICE Receipt #: CS00534185 Table 92 Staff SYAHID Date: 25/03/2018 Cashier: USER Time: 15:17:00 Description Qty Price Amt Tax BANNER 8X4FEET 1 28.58 28.58 SR DESIGN BANNER 1 31.80 31.80 SR BUSINESS SPOT UV - 159.00 159.00 SR DIE-CUT TRANSPARENT PP! 5 12.40 62.01 SR DESIGN STICKER 1 31.80 31.80 SR T SHIRT PRINTING 5 11.13 55.65 SR DEPOSIT (CS00530344) - -200.00 -200.00 SR BANNER 8 X 4 - 35.36 35.36 SR Total. 16 204.20 Totai Sales (Excluding GST) : 192 64 Discount : 0.00 Service Charge : 0.00 Total GST : 11.56 Rounding : 0.00 Total Sales (Inclusive of GsT) 204.20 (41005926) VISA 204.20 CHANGE 0.00 GST SUMMARY Tax Code % Amt (RM) Iax(RM) SR 6 192.64 11.56 Total : 192.64 11.56 # Indicaled thls tax code belong to service charges. GOODS SOLD ARE NOT RETURNABLE, ITEM NOT LECTED MORE THAN 1 MONTH WILL BE DISPOSED",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 57.8
+    }
+  },
+  "errors": []
+}

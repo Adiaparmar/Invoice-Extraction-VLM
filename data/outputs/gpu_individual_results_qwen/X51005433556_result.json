@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51005433556.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "VHM AEON TEBRAU CITY",
+      "date": "11/03/2018",
+      "address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR",
+      "total": "49.70",
+      "tax": "2.60",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Green Tea",
+          "quantity": 1,
+          "unit_price": 1.5,
+          "total": 1.5
+        },
+        {
+          "name": "FG-Y00030",
+          "quantity": 1,
+          "unit_price": 12.8,
+          "total": 12.8
+        },
+        {
+          "name": "Yakiniku Bowl R",
+          "quantity": 2,
+          "unit_price": 15.8,
+          "total": 31.6
+        },
+        {
+          "name": "Negi Tama Beef Bowl R",
+          "quantity": 1,
+          "unit_price": 3.6,
+          "total": 3.6
+        },
+        {
+          "name": "Miso/Wakame+Green Tea",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Miso Soup",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"VHM AEON TEBRAU CITY\",\n  \"date\": \"11/03/2018\",\n  \"address\": \"S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR\",\n  \"total\": \"49.70\",\n  \"tax\": \"2.60\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Green Tea\", \"quantity\": 1, \"unit_price\": 1.50, \"total\": 1.50},\n    {\"name\": \"FG-Y00030\", \"quantity\": 1, \"unit_price\": 12.80, \"total\": 12.80},\n    {\"name\": \"Yakiniku Bowl R\", \"quantity\": 2, \"unit_price\": 15.80, \"total\": 31.60},\n    {\"name\": \"Negi Tama Beef Bowl R\", \"quantity\": 1, \"unit_price\": 3.60, \"total\": 3.60},\n    {\"name\": \"Miso/Wakame+Green Tea\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00},\n    {\"name\": \"Miso Soup\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Green Tea",
+        "quantity": 1.0,
+        "unit_price": 1.5,
+        "total": 1.5,
+        "valid": true,
+        "calculated_total": 1.5
+      },
+      {
+        "name": "FG-Y00030",
+        "quantity": 1.0,
+        "unit_price": 12.8,
+        "total": 12.8,
+        "valid": true,
+        "calculated_total": 12.8
+      },
+      {
+        "name": "Yakiniku Bowl R",
+        "quantity": 2.0,
+        "unit_price": 15.8,
+        "total": 31.6,
+        "valid": true,
+        "calculated_total": 31.6
+      },
+      {
+        "name": "Negi Tama Beef Bowl R",
+        "quantity": 1.0,
+        "unit_price": 3.6,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      },
+      {
+        "name": "Miso/Wakame+Green Tea",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Miso Soup",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 49.5,
+    "invoice_total": 49.7,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.19999999999999574,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "VHM AEON TEBRAU CITY",
+        "ground_truth": "YHM AEON TEBRAU CITY",
+        "ocr_value": null,
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "11/03/2018",
+        "ground_truth": "11/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "49.70",
+        "ground_truth": "49.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.60",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR",
+        "ground_truth": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "VHM AEON TEBRAU CITY",
+    "date": "11/03/2018",
+    "address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR",
+    "total": "49.70",
+    "tax": "2.60",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Green Tea",
+        "quantity": 1.0,
+        "unit_price": 1.5,
+        "total": 1.5,
+        "valid": true,
+        "calculated_total": 1.5
+      },
+      {
+        "name": "FG-Y00030",
+        "quantity": 1.0,
+        "unit_price": 12.8,
+        "total": 12.8,
+        "valid": true,
+        "calculated_total": 12.8
+      },
+      {
+        "name": "Yakiniku Bowl R",
+        "quantity": 2.0,
+        "unit_price": 15.8,
+        "total": 31.6,
+        "valid": true,
+        "calculated_total": 31.6
+      },
+      {
+        "name": "Negi Tama Beef Bowl R",
+        "quantity": 1.0,
+        "unit_price": 3.6,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      },
+      {
+        "name": "Miso/Wakame+Green Tea",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Miso Soup",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 49.5
+  }
+}

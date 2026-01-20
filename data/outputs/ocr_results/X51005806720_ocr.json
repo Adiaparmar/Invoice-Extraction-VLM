@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005806720.jpg",
+  "image_name": "X51005806720.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 63,
+    "extracted_fields": {
+      "date": null,
+      "total": "18.87",
+      "tax": "1.13",
+      "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+      "address": "43300 SERi KTMBANGAN. SELANGOR. TEL : 03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID : 000816205824 TAX INVOICE Doc No : CS00039038 Date: 13/01201: Cashier : USER Time: 23 5C 00 Salesperson : Ref. (GST) (GST) Item Qty S/Price S/Price Amount T. HHT006 1 18.87 20.00 20.00 35X40 TRASPERENT BAG I 1 Tolal Qty: - 20.00 Total Sales (Excluding GST) 18 87 Discount : 0.00 Total GST 1.13 Rounding 0.00 Total Sales (Inclusive of GST) 20.00 CASH 20.00 Change : 0.00 GST SUMMARY Tax Code % An (RM) Tax(RM) SR 6 1. 113 Total : 18.87 1 GOODS SOLD ARE NOT RETURNABLE THANK YCU"
+    },
+    "full_text_length": 654
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "ocr_value": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "20.00",
+        "ocr_value": "18.87",
+        "gt_similarity": 20,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "1.13",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.42, PASAR BORONG SELANGOR. JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN. SELANGOR.",
+        "ocr_value": "43300 SERi KTMBANGAN. SELANGOR. TEL : 03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID : 000816205824 TAX INVOICE Doc No : CS00039038 Date: 13/01201: Cashier : USER Time: 23 5C 00 Salesperson : Ref. (GST) (GST) Item Qty S/Price S/Price Amount T. HHT006 1 18.87 20.00 20.00 35X40 TRASPERENT BAG I 1 Tolal Qty: - 20.00 Total Sales (Excluding GST) 18 87 Discount : 0.00 Total GST 1.13 Rounding 0.00 Total Sales (Inclusive of GST) 20.00 CASH 20.00 Change : 0.00 GST SUMMARY Tax Code % An (RM) Tax(RM) SR 6 1. 113 Total : 18.87 1 GOODS SOLD ARE NOT RETURNABLE THANK YCU",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 31.2
+    }
+  },
+  "errors": []
+}

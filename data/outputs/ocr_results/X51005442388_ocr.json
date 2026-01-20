@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005442388.jpg",
+  "image_name": "X51005442388.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 30,
+    "extracted_fields": {
+      "date": "20/03/18",
+      "total": "21.60",
+      "tax": null,
+      "company": "A03125",
+      "address": "03125 CONTENTO (JN0761170-K) 15. JALAN PERMAS 10/7. PERMAS 81750 MASAI JOHOR 20/03/18 17:19 000000#001429 2x5.90 (Dm) RH 11.80 Bubble N T 1x 4.90 RM 4.90 Yam N T 1×1.00 (snack.) RM 1.00 ADD ON 1x 3 90 RH 3.90 W.Cho ITEMS 50 **ATOTAL RM 21.60 CASH RM 30.00 CHANGE RM B.40 THaNK YOU FORWARD TO YOUR NEXT VISIT G 4."
+    },
+    "full_text_length": 313
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "CONTENTO",
+        "ocr_value": "A03125",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "20/03/18",
+        "ocr_value": "20/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "21.60",
+        "ocr_value": "21.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",
+        "ocr_value": "03125 CONTENTO (JN0761170-K) 15. JALAN PERMAS 10/7. PERMAS 81750 MASAI JOHOR 20/03/18 17:19 000000#001429 2x5.90 (Dm) RH 11.80 Bubble N T 1x 4.90 RM 4.90 Yam N T 1×1.00 (snack.) RM 1.00 ADD ON 1x 3 90 RH 3.90 W.Cho ITEMS 50 **ATOTAL RM 21.60 CASH RM 30.00 CHANGE RM B.40 THaNK YOU FORWARD TO YOUR NEXT VISIT G 4.",
+        "gt_similarity": 93,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 58.6
+    }
+  },
+  "errors": []
+}

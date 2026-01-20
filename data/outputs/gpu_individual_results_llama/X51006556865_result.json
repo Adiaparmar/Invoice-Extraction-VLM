@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006556865.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Gardenia Bakeries (KL) SDN BHD",
+      "date": "06/09/2017",
+      "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+      "total": 62.82,
+      "tax": 1.66,
+      "category": "retail",
+      "items": [
+        {
+          "name": "O.C. White",
+          "quantity": 2.13,
+          "unit_price": 2.13,
+          "total": 2.13
+        },
+        {
+          "name": "Wholemeal",
+          "quantity": 2.78,
+          "unit_price": 2.78,
+          "total": 2.78
+        },
+        {
+          "name": "O.C. Jumbo",
+          "quantity": 2.97,
+          "unit_price": 2.97,
+          "total": 2.97
+        },
+        {
+          "name": "Cr-Choclt",
+          "quantity": 0.72,
+          "unit_price": 0.72,
+          "total": 0.72
+        },
+        {
+          "name": "Twig-Choc",
+          "quantity": 1.33,
+          "unit_price": 1.33,
+          "total": 1.33
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Gardenia Bakeries (KL) SDN BHD\", \"date\": \"06/09/2017\", \"address\": \"Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor\", \"total\": 62.82, \"tax\": 1.66, \"category\": \"retail\", \"items\": [ { \"name\": \"O.C. White\", \"quantity\": 2.13, \"unit_price\": 2.13, \"total\": 2.13 }, { \"name\": \"Wholemeal\", \"quantity\": 2.78, \"unit_price\": 2.78, \"total\": 2.78 }, { \"name\": \"O.C. Jumbo\", \"quantity\": 2.97, \"unit_price\": 2.97, \"total\": 2.97 }, { \"name\": \"Cr-Choclt\", \"quantity\": 0.72, \"unit_price\": 0.72, \"total\": 0.72 }, { \"name\": \"Twig-Choc\", \"quantity\": 1.33, \"unit_price\": 1.33, \"total\": 1.33 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. White",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "Wholemeal",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. Jumbo",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "Cr-Choclt",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "Twig-Choc",
+        "quantity": 1.33,
+        "unit_price": 1.33,
+        "total": 1.33,
+        "valid": false,
+        "calculated_total": 1.77
+      }
+    ],
+    "calculated_total": 9.93,
+    "invoice_total": 62.82,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 52.89,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gardenia Bakeries (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/09/2017",
+        "ground_truth": "06/09/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 62.82,
+        "ground_truth": "62.82",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.66,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gardenia Bakeries (KL) SDN BHD",
+    "date": "06/09/2017",
+    "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor",
+    "total": 62.82,
+    "tax": 1.66,
+    "category": "retail",
+    "items": [
+      {
+        "name": "O.C. White",
+        "quantity": 2.13,
+        "unit_price": 2.13,
+        "total": 2.13,
+        "valid": false,
+        "calculated_total": 4.54
+      },
+      {
+        "name": "Wholemeal",
+        "quantity": 2.78,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": false,
+        "calculated_total": 7.73
+      },
+      {
+        "name": "O.C. Jumbo",
+        "quantity": 2.97,
+        "unit_price": 2.97,
+        "total": 2.97,
+        "valid": false,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "Cr-Choclt",
+        "quantity": 0.72,
+        "unit_price": 0.72,
+        "total": 0.72,
+        "valid": false,
+        "calculated_total": 0.52
+      },
+      {
+        "name": "Twig-Choc",
+        "quantity": 1.33,
+        "unit_price": 1.33,
+        "total": 1.33,
+        "valid": false,
+        "calculated_total": 1.77
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 9.93
+  }
+}

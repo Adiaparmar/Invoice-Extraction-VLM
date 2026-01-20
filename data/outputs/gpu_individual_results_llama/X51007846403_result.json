@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51007846403.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Royaltea",
+      "date": "02/06/2018",
+      "address": "Jalan Seladang Taman Abad, 80250 Johor Bahru, Johor, Malaysia",
+      "total": "13.10",
+      "tax": "0.00",
+      "category": "Retail",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Royaltea\n*   **Date:** 02/06/2018\n*   **Address:** Jalan Seladang Taman Abad, 80250 Johor Bahru, Johor, Malaysia\n*   **Total:** 13.10\n*   **Tax:** 0.00\n*   **Category:** Retail\n*   **Items:**\n\n    *   **Cheese Matcha:** 1, 13.10\n    *   **Cold:** 1, 0.00\n\n**JSON Output:**\n\n{\n    \"company\": \"Royaltea\",\n    \"date\": \"02/06/2018\",\n    \"address\": \"Jalan Seladang Taman Abad, 80250 Johor Bahru, Johor, Malaysia\",\n    \"total\": 13.10,\n    \"tax\": 0.00,\n    \"category\": \"retail\",\n    \"items\": [\n        {\n            \"name\": \"Cheese Matcha\",\n            \"quantity\": 1,\n            \"unit_price\": 13.10,\n            \"total\": 13.10\n        },\n        {\n            \"name\": \"Cold\",\n            \"quantity\": 1,\n            \"unit_price\": 0.00,\n            \"total\": 0.00\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 13.1,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Royaltea",
+        "ground_truth": "ROYALTEA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/06/2018",
+        "ground_truth": "02/06/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "13.10",
+        "ground_truth": "13.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Jalan Seladang Taman Abad, 80250 Johor Bahru, Johor, Malaysia",
+        "ground_truth": "NO.33,JALAN SELADANG TAMAN ABAD, 80250 JOHOR BAHRU, JOHOR ,MALAYSIA.",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Royaltea",
+    "date": "02/06/2018",
+    "address": "Jalan Seladang Taman Abad, 80250 Johor Bahru, Johor, Malaysia",
+    "total": "13.10",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

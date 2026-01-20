@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846355.jpg",
+  "image_name": "X51007846355.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 74,
+    "extracted_fields": {
+      "date": "17/06/2018",
+      "total": "8.96",
+      "tax": "50.00",
+      "company": "AEON CO. (M) BHD (126926-H)",
+      "address": "4 AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI . •• CHERAS, 55100 KUALA LUMPUR • 4 GST ID : 002017394688 SHOPPING HOURS * SUN-THU: 1000 HRS - 2200 HRS FRI-SAT:1000 HRS - 2300 HRS 2.83SR 1x 000000416405 SAKURA WALNUT B 6.13SR 1x 000000416993 GRAIN & SEEDS B 8.96 Sub-total 8.96 Total Sales Incl GST \"\" -0.01 Rounding Adj 8.95 Total After Adj Incl GST 50.00 CASH Change Amt 41.05 Item Count 2 * Invoice No: 2018061710130220258 Tax GST Summary Amount SR @ 0% 8.96 0.00 Total 8.96 0.00 + 17/06/2018 18:35 1013 022 0220258 0305103 NORSUHAILA BINTI ABD RASHID AEON Stamps Loyalty Program \"Product(s)\" sold are neither exchangeable nor refundable AEON TEBRAU CITY 4 TEL 1-300-80-AEON (2366) THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN $ : M ' 4 C st S i : +"
+    },
+    "full_text_length": 802
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "AEON CO. (M) BHD (126926-H)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "17/06/2018",
+        "ocr_value": "17/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.95",
+        "ocr_value": "8.96",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "50.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "4 AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI . •• CHERAS, 55100 KUALA LUMPUR • 4 GST ID : 002017394688 SHOPPING HOURS * SUN-THU: 1000 HRS - 2200 HRS FRI-SAT:1000 HRS - 2300 HRS 2.83SR 1x 000000416405 SAKURA WALNUT B 6.13SR 1x 000000416993 GRAIN & SEEDS B 8.96 Sub-total 8.96 Total Sales Incl GST \"\" -0.01 Rounding Adj 8.95 Total After Adj Incl GST 50.00 CASH Change Amt 41.05 Item Count 2 * Invoice No: 2018061710130220258 Tax GST Summary Amount SR @ 0% 8.96 0.00 Total 8.96 0.00 + 17/06/2018 18:35 1013 022 0220258 0305103 NORSUHAILA BINTI ABD RASHID AEON Stamps Loyalty Program \"Product(s)\" sold are neither exchangeable nor refundable AEON TEBRAU CITY 4 TEL 1-300-80-AEON (2366) THANK YOU FOR YOUR PATRONAGE PLEASE COME AGAIN $ : M ' 4 C st S i : +",
+        "gt_similarity": 94,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 73.8
+    }
+  },
+  "errors": []
+}

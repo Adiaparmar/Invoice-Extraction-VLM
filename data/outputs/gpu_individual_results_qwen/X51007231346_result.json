@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51007231346.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "De Jelita Stesen Minyak",
+      "date": "02/05/2018",
+      "address": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+      "total": "60.00",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "FuelSave 95",
+          "quantity": 1,
+          "unit_price": 2.2,
+          "total": 60.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"De Jelita Stesen Minyak\",\n  \"date\": \"02/05/2018\",\n  \"address\": \"Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru\",\n  \"total\": \"60.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"FuelSave 95\",\n      \"quantity\": 1,\n      \"unit_price\": 2.20,\n      \"total\": 60.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "FuelSave 95",
+        "quantity": 1.0,
+        "unit_price": 2.2,
+        "total": 60.0,
+        "valid": false,
+        "calculated_total": 2.2
+      }
+    ],
+    "calculated_total": 60.0,
+    "invoice_total": 60.0,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "De Jelita Stesen Minyak",
+        "ground_truth": "DE JELITA STESEN MINYAK",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/05/2018",
+        "ground_truth": "02/05/18",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "60.00",
+        "ground_truth": "60.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+        "ground_truth": "JLN PERMAS 9/5, BDR PERMAS JAYA 81750, JOHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "De Jelita Stesen Minyak",
+    "date": "02/05/2018",
+    "address": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+    "total": "60.00",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "FuelSave 95",
+        "quantity": 1.0,
+        "unit_price": 2.2,
+        "total": 60.0,
+        "valid": false,
+        "calculated_total": 2.2
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 60.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005582745.jpg",
+  "image_name": "X51005582745.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 53,
+    "extracted_fields": {
+      "date": "04/12/2016",
+      "total": "141.51",
+      "tax": "8.49",
+      "company": "MODERN DEPOT SDN BHD",
+      "address": "603-6242 8076 FAX: +603-6242 8176 GST NO: 002098102272 CASH RECEIPT #: C900090733 DATE: 04/12/2016 SALESPERSON: TIME: 09:58:00 CASHIER : THYE ITEM QTY U/P AMOUNT CLStEl670 1 141.51 141.51 SR:STEL670 HEATGUN 2OOOW \"STANLEY\" S/N: 031274 TOTAL QUANTITY eperof SUB-TOTAL 141.51 DISC 0.00 TOTAL GST 8.49 TAX 0.00 ROUNDING 0.00 TOTAL 150-00 CASH 150.00 CHANGE 0,00 GST SUMMAry CODE AMOUNT % TAX/AMT SR 141.51 6 8.49 TAX TOtal: 8.49 Goons Sold are not Returnable, THank You. # gST @ 6% InCludeD In tOtal"
+    },
+    "full_text_length": 596
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MODERN DEPOT SDN BHD",
+        "ocr_value": "MODERN DEPOT SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/12/2016",
+        "ocr_value": "04/12/2016",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "150.00",
+        "ocr_value": "141.51",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "8.49",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.19, PT18685, JALAN JAMBU MELAKA 2, JINJANG SELATAN, KEPONG.",
+        "ocr_value": "603-6242 8076 FAX: +603-6242 8176 GST NO: 002098102272 CASH RECEIPT #: C900090733 DATE: 04/12/2016 SALESPERSON: TIME: 09:58:00 CASHIER : THYE ITEM QTY U/P AMOUNT CLStEl670 1 141.51 141.51 SR:STEL670 HEATGUN 2OOOW \"STANLEY\" S/N: 031274 TOTAL QUANTITY eperof SUB-TOTAL 141.51 DISC 0.00 TOTAL GST 8.49 TAX 0.00 ROUNDING 0.00 TOTAL 150-00 CASH 150.00 CHANGE 0,00 GST SUMMAry CODE AMOUNT % TAX/AMT SR 141.51 6 8.49 TAX TOtal: 8.49 Goons Sold are not Returnable, THank You. # gST @ 6% InCludeD In tOtal",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 53.6
+    }
+  },
+  "errors": []
+}

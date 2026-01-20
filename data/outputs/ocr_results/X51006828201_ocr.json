@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006828201.jpg",
+  "image_name": "X51006828201.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 56,
+    "extracted_fields": {
+      "date": "15/12/2017",
+      "total": "39.70",
+      "tax": "2.25",
+      "company": "THE COFFEE BEAN",
+      "address": "59200 Kuala Lumpur GST No.:000384106496 Tax invoice 15/12/2017 18:01 A546756 Qty Descriptions Amount ICED CAFE LATTE -R 12.08 T ICEd DOUBLE CHOC-S 11.14 T BLACKFORESI CHZ 10.84 T STTL 34.06 10% SVC CHG 3.41 6% GST 2.25 TTL 39.72 Rounding Adj. -0.02 TOTAL 39.70 3 CASH 39.70 CHANGE 0.00 GST Summary Amount Tax T:O. GST 37.47 2.25 Z:Zero Rated 0.00 0.00 Simply The Best! I Bean Points earned from Jan-Dec will expire by 31st March the following year Scan and provide us your feedback! TBL10 Csh:FO106 OL-BICKY RANA 600 POS:T002 Shf:201712151"
+    },
+    "full_text_length": 695
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "THE COFFEE BEAN & TEA LEAF (M) SDN. BHD.",
+        "ocr_value": "THE COFFEE BEAN",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "15/12/2017",
+        "ocr_value": "15/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "39.70",
+        "ocr_value": "39.70",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "2.25",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "UNIT G047, GROUND FLOOR MID VALLEY MEGAMALL MID VALLEY CITY, LINGKARAN SYED PUT 59200 KUALA LUMPUR",
+        "ocr_value": "59200 Kuala Lumpur GST No.:000384106496 Tax invoice 15/12/2017 18:01 A546756 Qty Descriptions Amount ICED CAFE LATTE -R 12.08 T ICEd DOUBLE CHOC-S 11.14 T BLACKFORESI CHZ 10.84 T STTL 34.06 10% SVC CHG 3.41 6% GST 2.25 TTL 39.72 Rounding Adj. -0.02 TOTAL 39.70 3 CASH 39.70 CHANGE 0.00 GST Summary Amount Tax T:O. GST 37.47 2.25 Z:Zero Rated 0.00 0.00 Simply The Best! I Bean Points earned from Jan-Dec will expire by 31st March the following year Scan and provide us your feedback! TBL10 Csh:FO106 OL-BICKY RANA 600 POS:T002 Shf:201712151",
+        "gt_similarity": 43,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 68.6
+    }
+  },
+  "errors": []
+}

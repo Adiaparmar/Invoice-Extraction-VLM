@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005806720.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+      "date": "13/01/2019",
+      "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.",
+      "total": 20.0,
+      "tax": 1.13,
+      "category": "retail",
+      "items": [
+        {
+          "name": "35X40 TRASPERENT BAG 1",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"SATU KAMPUNG ENTERPRISE SDN BHD\",\n  \"date\": \"13/01/2019\",\n  \"address\": \"NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.\",\n  \"total\": 20.00,\n  \"tax\": 1.13,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"35X40 TRASPERENT BAG 1\",\n      \"quantity\": 1,\n      \"unit_price\": 20.00,\n      \"total\": 20.00\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "35X40 TRASPERENT BAG 1",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      }
+    ],
+    "calculated_total": 20.0,
+    "invoice_total": 20.0,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "ground_truth": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "13/01/2019",
+        "ground_truth": "13/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 90,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 20.0,
+        "ground_truth": "20.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.13,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.",
+        "ground_truth": "NO.42, PASAR BORONG SELANGOR. JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN. SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SATU KAMPUNG ENTERPRISE SDN BHD",
+    "date": "13/01/2019",
+    "address": "NO.42, PASAR BORONG SELANGOR, JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN, SELANGOR.",
+    "total": 20.0,
+    "tax": 1.13,
+    "category": "retail",
+    "items": [
+      {
+        "name": "35X40 TRASPERENT BAG 1",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 20.0
+  }
+}

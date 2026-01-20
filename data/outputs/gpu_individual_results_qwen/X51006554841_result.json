@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51006554841.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "NSK TRADE CITY-SELAYANG",
+      "date": "27/10/2017",
+      "address": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+      "total": "9.00",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "US KIMI KNIFE 474 4\"",
+          "quantity": 2,
+          "unit_price": 4.5,
+          "total": 9.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"NSK TRADE CITY-SELAYANG\",\n  \"date\": \"27/10/2017\",\n  \"address\": \"LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES\",\n  \"total\": \"9.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"US KIMI KNIFE 474 4\\\"\",\n      \"quantity\": 2,\n      \"unit_price\": 4.50,\n      \"total\": 9.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "US KIMI KNIFE 474 4\"",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      }
+    ],
+    "calculated_total": 9.0,
+    "invoice_total": 9.0,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "NSK TRADE CITY-SELAYANG",
+        "ground_truth": "NSK TRADE CITY-SELAYANG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "27/10/2017",
+        "ground_truth": "27-10-2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "9.00",
+        "ground_truth": "RM9.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+        "ground_truth": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "NSK TRADE CITY-SELAYANG",
+    "date": "27/10/2017",
+    "address": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+    "total": "9.00",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "US KIMI KNIFE 474 4\"",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 9.0
+  }
+}

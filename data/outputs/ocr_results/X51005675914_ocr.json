@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005675914.jpg",
+  "image_name": "X51005675914.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 101,
+    "extracted_fields": {
+      "date": "10/1/2017",
+      "total": "64.00",
+      "tax": "3.84",
+      "company": "BEYOND BROTHERS HARDWARE",
+      "address": "1/50. DIAMOND SQUARE. OFF JLN GOMBAK 5:3000 KUALA LUMPUR TEl. : 03-40211233 FAX : 03-40223233 IVAN_KONG12@HOTMAIL.COM GST ID : 001921974272 TAX INVOICE Doc No. : CS00059502 Date 10/1/2017 Cashier : USER Time: 16.43:00 Salesperson : Ref. (GST) (GST) Item Gity S/Price S/Price Amount Tax 1765 1 5.00 5.30 5.30 SR PENTENS PUTTY FILLER 500G 1914 1 2.00 2.12 2.12 SR PAPAN CAT 3801 1 8.00 8.48 8.48 SR TUPAI ROLLER 7\" + SET) 4184 1 37.00 39 22 39.22 SR MAXILITE 7L 14139 4630 1 8.00 848 8.4ε SR ARROW TALI TAPE 7 SM (OFFER 1) 4485 1 4 00 4.24 4.24 SR SCAFPER BIASA 3' Total Q.y. 6 67.84 Total Sales (Excluding GST) 64.00 Discount 0.00 Total (GST : 3.84 Rounding : 0.01 Total Sales (Inclusive of GsT) : 67.85 CASH : 70.00 Change : 2.15 GST SUMMARY Tax Code OY Amt(RM) Tax(RM) SR 6 64.00 3 84 Total : 64.00 3.84 3.84 GOODS SOLD ARE NOT RETURNABLE. THANK YOU."
+    },
+    "full_text_length": 903
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BEYOND BROTHERS HARDWARE",
+        "ocr_value": "BEYOND BROTHERS HARDWARE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10/11/2017",
+        "ocr_value": "10/1/2017",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "67.85",
+        "ocr_value": "64.00",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "3.84",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1-0-2, JLN 1/50, DIAMOND SQUARE, OFF JLN GOMBAK 53000 KUALA LUMPUR",
+        "ocr_value": "1/50. DIAMOND SQUARE. OFF JLN GOMBAK 5:3000 KUALA LUMPUR TEl. : 03-40211233 FAX : 03-40223233 IVAN_KONG12@HOTMAIL.COM GST ID : 001921974272 TAX INVOICE Doc No. : CS00059502 Date 10/1/2017 Cashier : USER Time: 16.43:00 Salesperson : Ref. (GST) (GST) Item Gity S/Price S/Price Amount Tax 1765 1 5.00 5.30 5.30 SR PENTENS PUTTY FILLER 500G 1914 1 2.00 2.12 2.12 SR PAPAN CAT 3801 1 8.00 8.48 8.48 SR TUPAI ROLLER 7\" + SET) 4184 1 37.00 39 22 39.22 SR MAXILITE 7L 14139 4630 1 8.00 848 8.4ε SR ARROW TALI TAPE 7 SM (OFFER 1) 4485 1 4 00 4.24 4.24 SR SCAFPER BIASA 3' Total Q.y. 6 67.84 Total Sales (Excluding GST) 64.00 Discount 0.00 Total (GST : 3.84 Rounding : 0.01 Total Sales (Inclusive of GsT) : 67.85 CASH : 70.00 Change : 2.15 GST SUMMARY Tax Code OY Amt(RM) Tax(RM) SR 6 64.00 3 84 Total : 64.00 3.84 3.84 GOODS SOLD ARE NOT RETURNABLE. THANK YOU.",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 55.0
+    }
+  },
+  "errors": []
+}

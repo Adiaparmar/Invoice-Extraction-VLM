@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51009453729.jpg",
+  "image_name": "X51009453729.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 46,
+    "extracted_fields": {
+      "date": "27/03/2018",
+      "total": "75.00",
+      "tax": null,
+      "company": "LAN HING STATIONERY SDN BHD",
+      "address": "3180303 LAN HING STATIONERY SDN BHD (162761-M) NO.32 & 33. JALAN SR 1/9. SEKSYEN 9. TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN. SELANGOR DARUL EHSAN GSTID :002139201536 Tax Invoice 27/03/2018 No. : CS-20242 Qty Tax RM Durafile H399 (110 x 95mm) 100 SR 58.30 Name Badge (H) @ 0.5500 809 Metal Narne Badge Clip 1 SR 21.20 - 100's @ 20.0000 Total Amt Incl. GST @ 6%: 79.50 Rounding Adjustment: Total Arnt Payabie: 79.50 Paid Amount 100.00 Change : 20.50 Total Qty Tender : 101 GST Summary Amount Tax (RM) (RM) SR @A 75.00 4.50 Total 75.00 4.50 THANK YOU For anv enduirv nlease cantact us"
+    },
+    "full_text_length": 582
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "LIAN HING STATIONERY SDN BHD",
+        "ocr_value": "LAN HING STATIONERY SDN BHD",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "27/03/2018",
+        "ocr_value": "27/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "79.50",
+        "ocr_value": "75.00",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",
+        "ocr_value": "3180303 LAN HING STATIONERY SDN BHD (162761-M) NO.32 & 33. JALAN SR 1/9. SEKSYEN 9. TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN. SELANGOR DARUL EHSAN GSTID :002139201536 Tax Invoice 27/03/2018 No. : CS-20242 Qty Tax RM Durafile H399 (110 x 95mm) 100 SR 58.30 Name Badge (H) @ 0.5500 809 Metal Narne Badge Clip 1 SR 21.20 - 100's @ 20.0000 Total Amt Incl. GST @ 6%: 79.50 Rounding Adjustment: Total Arnt Payabie: 79.50 Paid Amount 100.00 Change : 20.50 Total Qty Tender : 101 GST Summary Amount Tax (RM) (RM) SR @A 75.00 4.50 Total 75.00 4.50 THANK YOU For anv enduirv nlease cantact us",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.8
+    }
+  },
+  "errors": []
+}

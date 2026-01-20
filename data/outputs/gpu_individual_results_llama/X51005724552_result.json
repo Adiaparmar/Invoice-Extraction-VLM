@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005724552.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "KEDAI PAPAN YEW CHUAN",
+      "date": "21/03/2018",
+      "address": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+      "total": 68.9,
+      "tax": 3.9,
+      "category": "retail",
+      "items": [
+        {
+          "name": "PASIR HALUS (D)",
+          "quantity": 1,
+          "unit_price": 68.9,
+          "total": 68.9
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"KEDAI PAPAN YEW CHUAN\",\n  \"date\": \"21/03/2018\",\n  \"address\": \"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.\",\n  \"total\": 68.90,\n  \"tax\": 3.90,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"PASIR HALUS (D)\",\n      \"quantity\": 1,\n      \"unit_price\": 68.90,\n      \"total\": 68.90\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 68.9,
+        "total": 68.9,
+        "valid": true,
+        "calculated_total": 68.9
+      }
+    ],
+    "calculated_total": 68.9,
+    "invoice_total": 68.9,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI PAPAN YEW CHUAN",
+        "ground_truth": "KEDAI PAPAN YEW CHUAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "21/03/2018",
+        "ground_truth": "21/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 68.9,
+        "ground_truth": "68.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 3.9,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+        "ground_truth": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI PAPAN YEW CHUAN",
+    "date": "21/03/2018",
+    "address": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+    "total": 68.9,
+    "tax": 3.9,
+    "category": "retail",
+    "items": [
+      {
+        "name": "PASIR HALUS (D)",
+        "quantity": 1.0,
+        "unit_price": 68.9,
+        "total": 68.9,
+        "valid": true,
+        "calculated_total": 68.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 68.9
+  }
+}

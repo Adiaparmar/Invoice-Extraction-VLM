@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006828199.jpg",
+  "image_name": "X51006828199.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 48,
+    "extracted_fields": {
+      "date": "12/10/2017",
+      "total": "31,70",
+      "tax": null,
+      "company": "Pu Tien (M) SDN BHD",
+      "address": "55100 Kuala Lumpur Tel: 03-9286 7228 GST ID.:001010892800 Tax Invoice DATE: 12/10/2017 TIME: 12:42 PM Operator: Apple Trans.#: 6186 Till: Putien Vc Till 1st Shift 12/1o/2017 Table No.26 Check # 1340 Guests: 1 Stir Fried Yam, Xs 1 12.90 Lor Mee, XS 1 13.90 Chrysanthemum Tea,Iced 1 4"
+    },
+    "full_text_length": 587
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PU TIEN (M) SDN BHD",
+        "ocr_value": "Pu Tien (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "12/10/2017",
+        "ocr_value": "12/10/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM36.96",
+        "ocr_value": "31,70",
+        "gt_similarity": 20,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 2-25, SUNWAY VELOCITY MALL LINGKARAN SV, SUNWAY VELOCITY, 55100 KUALA LUMPUR",
+        "ocr_value": "55100 Kuala Lumpur Tel: 03-9286 7228 GST ID.:001010892800 Tax Invoice DATE: 12/10/2017 TIME: 12:42 PM Operator: Apple Trans.#: 6186 Till: Putien Vc Till 1st Shift 12/1o/2017 Table No.26 Check # 1340 Guests: 1 Stir Fried Yam, Xs 1 12.90 Lor Mee, XS 1 13.90 Chrysanthemum Tea,Iced 1 4",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 50.8
+    }
+  },
+  "errors": []
+}

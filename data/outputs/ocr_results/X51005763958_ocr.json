@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005763958.jpg",
+  "image_name": "X51005763958.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "27-01-2018",
+      "total": "59.00",
+      "tax": null,
+      "company": "SUPER SEVEN CASH & CARRY SoN BHD",
+      "address": "590150-A) 4 PASARAYA EORONG SUPER SEVEN NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buloh Seksyen U3 Shah Alam, 40150 http://vww.sucer7.com.my TEL : 03-78590861 FAX : 03-78590864 GST ID : (00639090688 TAX INVOICE Customer : [77853745] Mrs. ONG GUAT CHYE TAX INVOICE NJ : 152164 COUNTER :006 OPERATOR : [NURUL FATEHA BT MOHD-ASST SUPERVISOR] 27-01-2018 04:32:13 PM (RM) KK KACANGGORENG 300G @5.90 95566240011403 *10 59.00 SR QUANTITY : 10 Units Total Sale:s (Incl. GST @6%) RM59.00 Rounding Adjustment RMO.00 Net Total RM59.00 Payment Method VISA CARD GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 3.34 √ 55.66 ZR (0%) 0.00 0.00 PLEASE VEFIFY YOUR RECEIPT 59 BEFORE LEAVING THE COUNTER. GOODS SOLD ARE NOT RETURNABLE. THANK YOu"
+    },
+    "full_text_length": 764
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ocr_value": "SUPER SEVEN CASH & CARRY SoN BHD",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "27-01-2018",
+        "ocr_value": "27-01-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM59.00",
+        "ocr_value": "59.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ocr_value": "590150-A) 4 PASARAYA EORONG SUPER SEVEN NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buloh Seksyen U3 Shah Alam, 40150 http://vww.sucer7.com.my TEL : 03-78590861 FAX : 03-78590864 GST ID : (00639090688 TAX INVOICE Customer : [77853745] Mrs. ONG GUAT CHYE TAX INVOICE NJ : 152164 COUNTER :006 OPERATOR : [NURUL FATEHA BT MOHD-ASST SUPERVISOR] 27-01-2018 04:32:13 PM (RM) KK KACANGGORENG 300G @5.90 95566240011403 *10 59.00 SR QUANTITY : 10 Units Total Sale:s (Incl. GST @6%) RM59.00 Rounding Adjustment RMO.00 Net Total RM59.00 Payment Method VISA CARD GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 3.34 √ 55.66 ZR (0%) 0.00 0.00 PLEASE VEFIFY YOUR RECEIPT 59 BEFORE LEAVING THE COUNTER. GOODS SOLD ARE NOT RETURNABLE. THANK YOu",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": []
+}

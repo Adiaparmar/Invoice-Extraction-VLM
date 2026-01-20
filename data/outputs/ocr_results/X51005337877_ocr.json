@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005337877.jpg",
+  "image_name": "X51005337877.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "20/03/2018",
+      "total": "46.00",
+      "tax": "3.00",
+      "company": "UROKO JAPANESE CUISINE SDN BHD",
+      "address": "03-7932 1023/0191 GST Reg No: 001126838272 Bill No 01H-25029 Date .. 20/03/2018 6:41:02 PM Cashier RESAN Table No : S09 Qty Description Amount 1 KO NABE INANIWA 24.00 SR UDON @ 24.00 1 GREEN TEA @ 1.00 1.00 SR 1 GYOZA 5pCs @ 15.00 15.00 SR 1 GARLIC CHAHAN @ [T 6.00 SR A] 4 Total : 46.00 Discount : (.00) Gervice Chg 10.00% : 4.00 GST : 3.00 Grand Total : 53.00 Net Total : 53.00 GST Summary % Amount(RM Tax(RM) M SR 6.00 50.00 3.00"
+    },
+    "full_text_length": 527
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UROKO JAPANESE CUISINE SDN BHD",
+        "ocr_value": "UROKO JAPANESE CUISINE SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "20/03/2018",
+        "ocr_value": "20/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "53.00",
+        "ocr_value": "46.00",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "3.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "22A-1, JALAN 17/54, SECTION 17, 46400 PETALING JAYA, SELANGOR.",
+        "ocr_value": "03-7932 1023/0191 GST Reg No: 001126838272 Bill No 01H-25029 Date .. 20/03/2018 6:41:02 PM Cashier RESAN Table No : S09 Qty Description Amount 1 KO NABE INANIWA 24.00 SR UDON @ 24.00 1 GREEN TEA @ 1.00 1.00 SR 1 GYOZA 5pCs @ 15.00 15.00 SR 1 GARLIC CHAHAN @ [T 6.00 SR A] 4 Total : 46.00 Discount : (.00) Gervice Chg 10.00% : 4.00 GST : 3.00 Grand Total : 53.00 Net Total : 53.00 GST Summary % Amount(RM Tax(RM) M SR 6.00 50.00 3.00",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 59.4
+    }
+  },
+  "errors": []
+}

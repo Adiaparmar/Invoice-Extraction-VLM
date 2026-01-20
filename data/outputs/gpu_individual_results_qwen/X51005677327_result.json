@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005677327.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "01/02/2018",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+      "total": "36.04",
+      "tax": "2.04",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CEMENT (50KG)",
+          "quantity": 2,
+          "unit_price": 18.02,
+          "total": 36.04
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"01/02/2018\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR\",\n  \"total\": \"36.04\",\n  \"tax\": \"2.04\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"CEMENT (50KG)\",\n      \"quantity\": 2,\n      \"unit_price\": 18.02,\n      \"total\": 36.04\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CEMENT (50KG)",
+        "quantity": 2.0,
+        "unit_price": 18.02,
+        "total": 36.04,
+        "valid": true,
+        "calculated_total": 36.04
+      }
+    ],
+    "calculated_total": 36.04,
+    "invoice_total": 36.04,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/02/2018",
+        "ground_truth": "01/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "36.04",
+        "ground_truth": "36.04",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.04",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "01/02/2018",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+    "total": "36.04",
+    "tax": "2.04",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CEMENT (50KG)",
+        "quantity": 2.0,
+        "unit_price": 18.02,
+        "total": 36.04,
+        "valid": true,
+        "calculated_total": 36.04
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 36.04
+  }
+}

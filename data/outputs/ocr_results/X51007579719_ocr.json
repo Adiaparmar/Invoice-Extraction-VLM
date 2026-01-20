@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007579719.jpg",
+  "image_name": "X51007579719.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 69,
+    "extracted_fields": {
+      "date": "05-06-2018",
+      "total": "20.70",
+      "tax": null,
+      "company": "SOUP & PORRIDGE",
+      "address": "03- 6151 9014 GST NO. 000613912576 Tax Invoice Table - INV NO.: 502192 Pax(s): 0 Date : 05-06-2018 07:24:41 Cashier: JAMAL Description Qty U.price Total TAX MEE GRG BERLAUK 1 x 7.00 7.00 SR TEH O AIS 1 x 1.60 1.60 SR TEH TARIK 1 x 1.50 1.50 SR TEH O AIS 1 x 1.60 1.60 SR MIHUN GRG BERLAUK 1 x 5.00 5.00 SR MIHUN GORENG 1 x 4.00 4.00 SR Total QTY: 6 Total (Excluding GST): 20.70 Total (Inclusive of GST): 20.70 TOTAL: 20.70 CASH : 21.00 CHANGE : 0.30 GST Summary Amount(RM) Tax(RM) SR (@ 0%) 20.70 0.00 K TERIMA KASIH SILA DATANG LAGI"
+    },
+    "full_text_length": 634
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SOUP & PORRIDGE",
+        "ocr_value": "SOUP & PORRIDGE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05-06-2018",
+        "ocr_value": "05-06-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "20.70",
+        "ocr_value": "20.70",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT S10NB & S12NB, RESTORAN JEJANTAS SG. BULOH, ARAH UTARA, PLUS BERHAD.",
+        "ocr_value": "03- 6151 9014 GST NO. 000613912576 Tax Invoice Table - INV NO.: 502192 Pax(s): 0 Date : 05-06-2018 07:24:41 Cashier: JAMAL Description Qty U.price Total TAX MEE GRG BERLAUK 1 x 7.00 7.00 SR TEH O AIS 1 x 1.60 1.60 SR TEH TARIK 1 x 1.50 1.50 SR TEH O AIS 1 x 1.60 1.60 SR MIHUN GRG BERLAUK 1 x 5.00 5.00 SR MIHUN GORENG 1 x 4.00 4.00 SR Total QTY: 6 Total (Excluding GST): 20.70 Total (Inclusive of GST): 20.70 TOTAL: 20.70 CASH : 21.00 CHANGE : 0.30 GST Summary Amount(RM) Tax(RM) SR (@ 0%) 20.70 0.00 K TERIMA KASIH SILA DATANG LAGI",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.2
+    }
+  },
+  "errors": []
+}

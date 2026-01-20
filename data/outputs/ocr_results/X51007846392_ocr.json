@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846392.jpg",
+  "image_name": "X51007846392.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 75,
+    "extracted_fields": {
+      "date": null,
+      "total": "8.45",
+      "tax": null,
+      "company": "3:=",
+      "address": "18061902170482 Total Item Qty SR 100100000056-Fried No0dle (S) RM1.88 RM1.88 1 \"M SR I00100000114-Add Chicken RM3.49 RM3.49 1 .. - SR I00100000015- Vegetable RM3.09 RM1.03 3 3 Tota! Amount: RM8.46 GST @0%: RM0.00 Rounding: -RM0.01 Nett Total: RM8.45 * Amount Payment Mode RM8.45 CASH RM0.00 Change Tax(RM) GST Summary Amount(RM) 0.00 8.46 SR = GST @0% GST REG #000656195584 BAR WANG RICE@PERMAS JAYA Thank You & Come Again! 5 Like and Follow Us on Facebook! Facebook.com/BarWangRice 1 4 * * - , dt ; F * , 3"
+    },
+    "full_text_length": 700
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "ocr_value": "3:=",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19 JUN 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM8.45",
+        "ocr_value": "8.45",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+        "ocr_value": "18061902170482 Total Item Qty SR 100100000056-Fried No0dle (S) RM1.88 RM1.88 1 \"M SR I00100000114-Add Chicken RM3.49 RM3.49 1 .. - SR I00100000015- Vegetable RM3.09 RM1.03 3 3 Tota! Amount: RM8.46 GST @0%: RM0.00 Rounding: -RM0.01 Nett Total: RM8.45 * Amount Payment Mode RM8.45 CASH RM0.00 Change Tax(RM) GST Summary Amount(RM) 0.00 8.46 SR = GST @0% GST REG #000656195584 BAR WANG RICE@PERMAS JAYA Thank You & Come Again! 5 Like and Follow Us on Facebook! Facebook.com/BarWangRice 1 4 * * - , dt ; F * , 3",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 26.8
+    }
+  },
+  "errors": []
+}

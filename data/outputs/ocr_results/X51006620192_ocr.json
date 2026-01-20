@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006620192.jpg",
+  "image_name": "X51006620192.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 35,
+    "extracted_fields": {
+      "date": "01/05/2016",
+      "total": "8.80",
+      "tax": null,
+      "company": "HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE",
+      "address": "1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 ) Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia Tel. 03-7729 9662 FaX. 03-7726 8124 ********* TAX INVOICE ********** 01/05/2016-13:19:16-29-NORBAIZURA BT-101 -002 Receipt No. : 135914 1) 4OO0O7-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194 1X 14.00-(30%= 4.20) = 8.82 1 0.00 8.82 Rounding Adj -0.02 Total 8.80 GST 6% INCLUDED 0.50 CASH 10.00 CHANGE 1.20 THANK YOU GOODS SOLD ARE NOT REFUNDABLE."
+    },
+    "full_text_length": 581
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MONSIEUR ( M ) SDN. BHD.",
+        "ocr_value": "HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE",
+        "gt_similarity": 42,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01/05/2016",
+        "ocr_value": "01/05/2016",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.80",
+        "ocr_value": "8.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT S319A, 2ND FLOOR, 1 UTAMA SHOPPING CENTRE - PHASE 2 PERSIARAN BANDAR UTAMA, 47800 PETALING JAYA. MALAYSIA",
+        "ocr_value": "1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 ) Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia Tel. 03-7729 9662 FaX. 03-7726 8124 ********* TAX INVOICE ********** 01/05/2016-13:19:16-29-NORBAIZURA BT-101 -002 Receipt No. : 135914 1) 4OO0O7-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194 1X 14.00-(30%= 4.20) = 8.82 1 0.00 8.82 Rounding Adj -0.02 Total 8.80 GST 6% INCLUDED 0.50 CASH 10.00 CHANGE 1.20 THANK YOU GOODS SOLD ARE NOT REFUNDABLE.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 68.4
+    }
+  },
+  "errors": []
+}

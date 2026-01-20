@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51006856982.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Guardian Health And Beauty Sdn Bhd",
+      "date": "16/08/17",
+      "address": "The Starling Mall Jalan SS21/60, Damansara Utama.",
+      "total": 108.21,
+      "tax": 22.99,
+      "category": "retail",
+      "items": [
+        {
+          "name": "OPTICARE 500X3",
+          "quantity": 3,
+          "unit_price": 13.78,
+          "total": 41.34
+        },
+        {
+          "name": "OPTICARE 500X3",
+          "quantity": 3,
+          "unit_price": 13.78,
+          "total": 41.34
+        },
+        {
+          "name": "OPTICARE 500X3",
+          "quantity": 1,
+          "unit_price": 13.78,
+          "total": 13.78
+        },
+        {
+          "name": "GDN PLASTIC BAG",
+          "quantity": 1,
+          "unit_price": 0.2,
+          "total": 0.2
+        },
+        {
+          "name": "HASK COND335 CHA",
+          "quantity": 1,
+          "unit_price": 39.01,
+          "total": 39.01
+        },
+        {
+          "name": "COUNTERPAIN 30G",
+          "quantity": 1,
+          "unit_price": 8.88,
+          "total": 8.88
+        },
+        {
+          "name": "SALONPAS 1*10S",
+          "quantity": 1,
+          "unit_price": 5.0,
+          "total": 5.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Guardian Health And Beauty Sdn Bhd\", \"date\": \"16/08/17\", \"address\": \"The Starling Mall Jalan SS21/60, Damansara Utama.\", \"total\": 108.21, \"tax\": 22.99, \"category\": \"retail\", \"items\": [ { \"name\": \"OPTICARE 500X3\", \"quantity\": 3, \"unit_price\": 13.78, \"total\": 41.34 }, { \"name\": \"OPTICARE 500X3\", \"quantity\": 3, \"unit_price\": 13.78, \"total\": 41.34 }, { \"name\": \"OPTICARE 500X3\", \"quantity\": 1, \"unit_price\": 13.78, \"total\": 13.78 }, { \"name\": \"GDN PLASTIC BAG\", \"quantity\": 1, \"unit_price\": 0.20, \"total\": 0.20 }, { \"name\": \"HASK COND335 CHA\", \"quantity\": 1, \"unit_price\": 39.01, \"total\": 39.01 }, { \"name\": \"COUNTERPAIN 30G\", \"quantity\": 1, \"unit_price\": 8.88, \"total\": 8.88 }, { \"name\": \"SALONPAS 1*10S\", \"quantity\": 1, \"unit_price\": 5.00, \"total\": 5.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 3.0,
+        "unit_price": 13.78,
+        "total": 41.34,
+        "valid": true,
+        "calculated_total": 41.34
+      },
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 3.0,
+        "unit_price": 13.78,
+        "total": 41.34,
+        "valid": true,
+        "calculated_total": 41.34
+      },
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 1.0,
+        "unit_price": 13.78,
+        "total": 13.78,
+        "valid": true,
+        "calculated_total": 13.78
+      },
+      {
+        "name": "GDN PLASTIC BAG",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "HASK COND335 CHA",
+        "quantity": 1.0,
+        "unit_price": 39.01,
+        "total": 39.01,
+        "valid": true,
+        "calculated_total": 39.01
+      },
+      {
+        "name": "COUNTERPAIN 30G",
+        "quantity": 1.0,
+        "unit_price": 8.88,
+        "total": 8.88,
+        "valid": true,
+        "calculated_total": 8.88
+      },
+      {
+        "name": "SALONPAS 1*10S",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      }
+    ],
+    "calculated_total": 149.55,
+    "invoice_total": 108.21,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 41.34000000000002,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Guardian Health And Beauty Sdn Bhd",
+        "ground_truth": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "16/08/17",
+        "ground_truth": "16/08/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 108.21,
+        "ground_truth": "108.21",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 22.99,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "The Starling Mall Jalan SS21/60, Damansara Utama.",
+        "ground_truth": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Guardian Health And Beauty Sdn Bhd",
+    "date": "16/08/17",
+    "address": "The Starling Mall Jalan SS21/60, Damansara Utama.",
+    "total": 108.21,
+    "tax": 22.99,
+    "category": "retail",
+    "items": [
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 3.0,
+        "unit_price": 13.78,
+        "total": 41.34,
+        "valid": true,
+        "calculated_total": 41.34
+      },
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 3.0,
+        "unit_price": 13.78,
+        "total": 41.34,
+        "valid": true,
+        "calculated_total": 41.34
+      },
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 1.0,
+        "unit_price": 13.78,
+        "total": 13.78,
+        "valid": true,
+        "calculated_total": 13.78
+      },
+      {
+        "name": "GDN PLASTIC BAG",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "HASK COND335 CHA",
+        "quantity": 1.0,
+        "unit_price": 39.01,
+        "total": 39.01,
+        "valid": true,
+        "calculated_total": 39.01
+      },
+      {
+        "name": "COUNTERPAIN 30G",
+        "quantity": 1.0,
+        "unit_price": 8.88,
+        "total": 8.88,
+        "valid": true,
+        "calculated_total": 8.88
+      },
+      {
+        "name": "SALONPAS 1*10S",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 149.55
+  }
+}

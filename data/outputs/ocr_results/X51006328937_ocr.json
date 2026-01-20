@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006328937.jpg",
+  "image_name": "X51006328937.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 59,
+    "extracted_fields": {
+      "date": "31/03/3017",
+      "total": "12.15",
+      "tax": "0.69",
+      "company": "YLIVE9 PHARMACY SDN BHD",
+      "address": "9 PHARMACY SDN BHD 1030214K GST/TAX NO: 000988880896 69 JALAN NOVA US/N. EBESYEN US SUBANG BB TBL: 03-77347762 FAX: 03-78327762 GST NO: 000988880896 TAX INVOICE B/L FOINTS : 0 RBCBIFT #: CS0016842D DATE: 31/03/3017 ITEM QTY U/P DISC% AMOUNT 2555060603117 1 4.90 0.00 4.90 S SR:(S HURIXS 9555060603162 1 5.60 0.00 6. 60 S :HU HURIXS IOTAL QUANTITY 2 SUB-TOTAL (GST) 12.19 DISC 0.00 GST 0.69 SVC CHG 0.00 ROUNDING ). 04 TOTAL 12.15 CASH 50.15 CHANGE 38.00 GST SUMMARY CODE AMOUNT % TAX/AMT 0.69√ SR 11.50 s TAX TOTAL: 0.69 * = STANDARD 6%, 7*=ZERO RATED THANE YOU. GST NO: 000988880896 SALES FOINTS : 0) B/L POINTS : 0"
+    },
+    "full_text_length": 621
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "OLIVE9 PHARMACY SDN BHD",
+        "ocr_value": "YLIVE9 PHARMACY SDN BHD",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31/03/2017",
+        "ocr_value": "31/03/3017",
+        "gt_similarity": 90,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "12.15",
+        "ocr_value": "12.15",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.69",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "69 JALAN NOVA U5/N, SEKSYEN U5 SUBANG BE",
+        "ocr_value": "9 PHARMACY SDN BHD 1030214K GST/TAX NO: 000988880896 69 JALAN NOVA US/N. EBESYEN US SUBANG BB TBL: 03-77347762 FAX: 03-78327762 GST NO: 000988880896 TAX INVOICE B/L FOINTS : 0 RBCBIFT #: CS0016842D DATE: 31/03/3017 ITEM QTY U/P DISC% AMOUNT 2555060603117 1 4.90 0.00 4.90 S SR:(S HURIXS 9555060603162 1 5.60 0.00 6. 60 S :HU HURIXS IOTAL QUANTITY 2 SUB-TOTAL (GST) 12.19 DISC 0.00 GST 0.69 SVC CHG 0.00 ROUNDING ). 04 TOTAL 12.15 CASH 50.15 CHANGE 38.00 GST SUMMARY CODE AMOUNT % TAX/AMT 0.69√ SR 11.50 s TAX TOTAL: 0.69 * = STANDARD 6%, 7*=ZERO RATED THANE YOU. GST NO: 000988880896 SALES FOINTS : 0) B/L POINTS : 0",
+        "gt_similarity": 85,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 74.2
+    }
+  },
+  "errors": []
+}

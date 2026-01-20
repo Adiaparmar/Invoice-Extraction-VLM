@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005764154.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": null,
+      "date": null,
+      "address": null,
+      "total": null,
+      "tax": null,
+      "category": null,
+      "items": []
+    },
+    "raw_response": "Here is the JSON object extracted from the invoice:\n\n{\n  \"company\": \"Pana Jaya Enterprise\",\n  \"date\": \"25/01/2018\",\n  \"address\": \"Ground Floor, Jalan Dinar D. U3/D Taman Subang Perdana, SEK U3, 40150 Shah Alam, Selangor\",\n  \"total\": 205.50,\n  \"tax\": 11.63,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"Crystal Catering Foil 1.15kg\",\n      \"quantity\": 1,\n      \"unit_price\": 35.00,\n      \"total\": 35.00\n    },\n    {\n      \"name\": \"EC 7 PP Plate (50pcs)\",\n      \"quantity\": 10,\n      \"unit_price\": 6.25,\n      \"total\": 62.50\n    },\n    {\n      \"name\": \"EC 9 PP Plate (500pcs)\",\n      \"quantity\": 1,\n      \"unit_price\": 108.00,\n      \"total\": 108.00\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 0.0,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "other",
+    "confidence": "low",
+    "source": "default",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": null,
+        "ground_truth": "PANA JAYA ENTERPRISE",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": null,
+        "ground_truth": "25-01-2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": null,
+        "ground_truth": "205.5",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": null,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": null,
+        "ground_truth": "NO . 10-G. GROUND FLOOR. JALAN DINAR D. U3/D TAMAN SUBANG PERDANA. SEK U3. 40150 SHAH ALAM. SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "missing"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 0,
+      "accuracy": 0.0,
+      "hallucinations": 0,
+      "avg_similarity": 0.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": null,
+    "date": null,
+    "address": null,
+    "total": null,
+    "tax": null,
+    "category": "other",
+    "items": [],
+    "category_confidence": "low",
+    "category_source": "default",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

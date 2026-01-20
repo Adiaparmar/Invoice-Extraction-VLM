@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51006557208.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "07/10/2017",
+      "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR",
+      "total": "32.12",
+      "tax": "0.86",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 4,
+          "unit_price": 8.52,
+          "total": 8.52
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 3,
+          "unit_price": 8.34,
+          "total": 8.34
+        },
+        {
+          "name": "CR-B'SCOTCH",
+          "quantity": 20,
+          "unit_price": 14.4,
+          "total": 14.4
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"07/10/2017\",\n  \"address\": \"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR\",\n  \"total\": \"32.12\",\n  \"tax\": \"0.86\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"O.C. WHITE\",\n      \"quantity\": 4,\n      \"unit_price\": 8.52,\n      \"total\": 8.52\n    },\n    {\n      \"name\": \"WHOLEMEAL\",\n      \"quantity\": 3,\n      \"unit_price\": 8.34,\n      \"total\": 8.34\n    },\n    {\n      \"name\": \"CR-B'SCOTCH\",\n      \"quantity\": 20,\n      \"unit_price\": 14.40,\n      \"total\": 14.40\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 4.0,
+        "unit_price": 8.52,
+        "total": 8.52,
+        "valid": false,
+        "calculated_total": 34.08
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 3.0,
+        "unit_price": 8.34,
+        "total": 8.34,
+        "valid": false,
+        "calculated_total": 25.02
+      },
+      {
+        "name": "CR-B'SCOTCH",
+        "quantity": 20.0,
+        "unit_price": 14.4,
+        "total": 14.4,
+        "valid": false,
+        "calculated_total": 288.0
+      }
+    ],
+    "calculated_total": 31.26,
+    "invoice_total": 32.12,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.8599999999999994,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "07/10/2017",
+        "ground_truth": "07/10/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "32.12",
+        "ground_truth": "32.12",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.86",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "07/10/2017",
+    "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR",
+    "total": "32.12",
+    "tax": "0.86",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 4.0,
+        "unit_price": 8.52,
+        "total": 8.52,
+        "valid": false,
+        "calculated_total": 34.08
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 3.0,
+        "unit_price": 8.34,
+        "total": 8.34,
+        "valid": false,
+        "calculated_total": 25.02
+      },
+      {
+        "name": "CR-B'SCOTCH",
+        "quantity": 20.0,
+        "unit_price": 14.4,
+        "total": 14.4,
+        "valid": false,
+        "calculated_total": 288.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 31.26
+  }
+}

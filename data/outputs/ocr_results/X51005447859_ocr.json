@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005447859.jpg",
+  "image_name": "X51005447859.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 42,
+    "extracted_fields": {
+      "date": "14/02/2018",
+      "total": null,
+      "tax": null,
+      "company": "PASARAYA BORONG PINTAR",
+      "address": "124525-H) NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 14/02/2018 5:37:44PM TAX INVOICE TRN: CR0005140 COUNTER 4 CASHIER:2 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code 100PLUS LIME 325ML 1 WALK 1.45 1.45 1.45 ZRL *Total Qty: 1.00 1.45 Total Includes GST 0% 1.45 Customer's Payment Cash 10.00 Change 8.55 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 1.45 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD"
+    },
+    "full_text_length": 535
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PASARAYA BORONG PINTAR SDN BHD",
+        "ocr_value": "PASARAYA BORONG PINTAR",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "14/02/2018",
+        "ocr_value": "14/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "1.45",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ocr_value": "124525-H) NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 14/02/2018 5:37:44PM TAX INVOICE TRN: CR0005140 COUNTER 4 CASHIER:2 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code 100PLUS LIME 325ML 1 WALK 1.45 1.45 1.45 ZRL *Total Qty: 1.00 1.45 Total Includes GST 0% 1.45 Customer's Payment Cash 10.00 Change 8.55 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 1.45 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

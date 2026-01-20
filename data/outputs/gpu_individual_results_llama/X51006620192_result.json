@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51006620192.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 )",
+      "date": "01/05/2016",
+      "address": "Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia",
+      "total": 8.8,
+      "tax": 0.5,
+      "category": "retail",
+      "items": [
+        {
+          "name": "400007-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194",
+          "quantity": 1,
+          "unit_price": 8.82,
+          "total": 8.82
+        },
+        {
+          "name": "Rounding Adj",
+          "quantity": 1,
+          "unit_price": -0.02,
+          "total": -0.02
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 )\", \"date\": \"01/05/2016\", \"address\": \"Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia\", \"total\": 8.80, \"tax\": 0.50, \"category\": \"retail\", \"items\": [ { \"name\": \"400007-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194\", \"quantity\": 1, \"unit_price\": 8.82, \"total\": 8.82 }, { \"name\": \"Rounding Adj\", \"quantity\": 1, \"unit_price\": -0.02, \"total\": -0.02 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "400007-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194",
+        "quantity": 1.0,
+        "unit_price": 8.82,
+        "total": 8.82,
+        "valid": true,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "Rounding Adj",
+        "quantity": 1.0,
+        "unit_price": -0.02,
+        "total": -0.02,
+        "valid": true,
+        "calculated_total": -0.02
+      }
+    ],
+    "calculated_total": 8.8,
+    "invoice_total": 8.8,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "shop"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 )",
+        "ground_truth": "MONSIEUR ( M ) SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/05/2016",
+        "ground_truth": "01/05/2016",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 8.8,
+        "ground_truth": "8.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.5,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia",
+        "ground_truth": "LOT S319A, 2ND FLOOR, 1 UTAMA SHOPPING CENTRE - PHASE 2 PERSIARAN BANDAR UTAMA, 47800 PETALING JAYA. MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "HOME'S HARMONY @ 1 UTAMA SHOPPING CENTRE MONSIEUR ( M ) SDN. BHD. ( 121889-W ) ( GST REG. NO. 000992739328 )",
+    "date": "01/05/2016",
+    "address": "Lot S319A, 2nd Floor, 1 Utama Shopping Centre - Phase 2 Persiaran Bandar Utama, 47800 Petaling Jaya. Malaysia",
+    "total": 8.8,
+    "tax": 0.5,
+    "category": "retail",
+    "items": [
+      {
+        "name": "400007-HH-STORG-LIME-STD <CASHIER> HH MILTON NYLON BASKET-HMT143194",
+        "quantity": 1.0,
+        "unit_price": 8.82,
+        "total": 8.82,
+        "valid": true,
+        "calculated_total": 8.82
+      },
+      {
+        "name": "Rounding Adj",
+        "quantity": 1.0,
+        "unit_price": -0.02,
+        "total": -0.02,
+        "valid": true,
+        "calculated_total": -0.02
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 8.8
+  }
+}

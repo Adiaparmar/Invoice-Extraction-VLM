@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719895.jpg",
+  "image_name": "X51005719895.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 61,
+    "extracted_fields": {
+      "date": "1/8/2018",
+      "total": null,
+      "tax": "0.51",
+      "company": "Green lane PharmAcy Son Bhd",
+      "address": "33 Jln Bangau 1,Kepong Baru, 52100 Kepong, Kl TEL : 62760693 FAX : 62760693 BRN : 631002-U GST No : 001888309248 TAX INVOICE Inv No : 18-001641 DATE : 1/8/2018 9:42:41 AM 1 )uamoo6k amoXicap Soomg CaPSU 1.00 X 6.00 6.0 z 2)0984k Noflux tab 9omg 10 2.00 X 4.51 9.01 * 3)9557892102639 IBUPR0FEN 400MG 10 3.00 X 3.00 9.00 z 4)9556492002837K FEBRICOL -RX 10 4.00 X 2.70 10.80 z Rounding -0.01 uS TOTAL =u 34.80 ( GST : 0.51 ****x*x*****x**x*x******x**x**x Payment : TOTAL PAYMENT $\\frac{ }$ 34.80 CHANGE is t 0.00 > MASTER 34.80 *********************************** Rate % TOTAL GST * : 6% 8.50 0.51 z : 0% 25.80 0.00 Lee meI yein Prev Balance : 1455 Points Earn ; 34 (Complete) FARMASI AlPHA"
+    },
+    "full_text_length": 812
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GREEN LANE PHARMACY SDN BHD",
+        "ocr_value": "Green lane PharmAcy Son Bhd",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "1/8/2018",
+        "ocr_value": "1/8/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "34.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.51",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL",
+        "ocr_value": "33 Jln Bangau 1,Kepong Baru, 52100 Kepong, Kl TEL : 62760693 FAX : 62760693 BRN : 631002-U GST No : 001888309248 TAX INVOICE Inv No : 18-001641 DATE : 1/8/2018 9:42:41 AM 1 )uamoo6k amoXicap Soomg CaPSU 1.00 X 6.00 6.0 z 2)0984k Noflux tab 9omg 10 2.00 X 4.51 9.01 * 3)9557892102639 IBUPR0FEN 400MG 10 3.00 X 3.00 9.00 z 4)9556492002837K FEBRICOL -RX 10 4.00 X 2.70 10.80 z Rounding -0.01 uS TOTAL =u 34.80 ( GST : 0.51 ****x*x*****x**x*x******x**x**x Payment : TOTAL PAYMENT $\\frac{ }$ 34.80 CHANGE is t 0.00 > MASTER 34.80 *********************************** Rate % TOTAL GST * : 6% 8.50 0.51 z : 0% 25.80 0.00 Lee meI yein Prev Balance : 1455 Points Earn ; 34 (Complete) FARMASI AlPHA",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 58.8
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,261 @@
+{
+  "image_path": "data/test/img/X51007339134.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SANYU STATIONERY SHOP",
+      "date": "06/10/2017",
+      "address": "NO. 31G, JALAN SETIA INDAH X, U13/X 40170 SETIA ALAM",
+      "total": 8.7,
+      "tax": 0.49,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "RESTAURANT ORDER CHIT NCR 3.5\"x6\"",
+          "quantity": 1,
+          "unit_price": 8.7,
+          "total": 8.7
+        },
+        {
+          "name": "GST Summary",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Discount",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Total",
+          "quantity": 1,
+          "unit_price": 8.7,
+          "total": 8.7
+        },
+        {
+          "name": "Round Adj",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Final Total",
+          "quantity": 1,
+          "unit_price": 8.7,
+          "total": 8.7
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"SANYU STATIONERY SHOP\", \"date\": \"06/10/2017\", \"address\": \"NO. 31G, JALAN SETIA INDAH X, U13/X 40170 SETIA ALAM\", \"total\": 8.70, \"tax\": 0.49, \"category\": \"supplies\", \"items\": [ { \"name\": \"RESTAURANT ORDER CHIT NCR 3.5\\\"x6\\\"\", \"quantity\": 1, \"unit_price\": 8.70, \"total\": 8.70 }, { \"name\": \"GST Summary\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"Discount\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"Total\", \"quantity\": 1, \"unit_price\": 8.70, \"total\": 8.70 }, { \"name\": \"Round Adj\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"Final Total\", \"quantity\": 1, \"unit_price\": 8.70, \"total\": 8.70 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "RESTAURANT ORDER CHIT NCR 3.5\"x6\"",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "GST Summary",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Discount",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Total",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "Round Adj",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Final Total",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      }
+    ],
+    "calculated_total": 26.1,
+    "invoice_total": 8.7,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 17.4,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SANYU STATIONERY SHOP",
+        "ground_truth": "SANYU STATIONERY SHOP",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/10/2017",
+        "ground_truth": "06/10/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 8.7,
+        "ground_truth": "8.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.49,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 31G, JALAN SETIA INDAH X, U13/X 40170 SETIA ALAM",
+        "ground_truth": "NO. 31G&33G, JALAN SETIA INDAH X ,U13/X 40170 SETIA ALAM",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SANYU STATIONERY SHOP",
+    "date": "06/10/2017",
+    "address": "NO. 31G, JALAN SETIA INDAH X, U13/X 40170 SETIA ALAM",
+    "total": 8.7,
+    "tax": 0.49,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "RESTAURANT ORDER CHIT NCR 3.5\"x6\"",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "GST Summary",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Discount",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Total",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      },
+      {
+        "name": "Round Adj",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Final Total",
+        "quantity": 1.0,
+        "unit_price": 8.7,
+        "total": 8.7,
+        "valid": true,
+        "calculated_total": 8.7
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 26.1
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006414728.jpg",
+  "image_name": "X51006414728.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 60,
+    "extracted_fields": {
+      "date": null,
+      "total": "13.00",
+      "tax": "0.00",
+      "company": "A04130",
+      "address": "0ice no: C4004290047 Station: C40 -V Date: 29-Apr-2018 04:19 PM Cashier: Ng We1 Cong Customer No: 1047 13.00 Kek Span klasik r to 13.00 Sub Total: 13.00 GST : 0.00 Grand Total: 13.00 Payment Type Amount Tips Changes CASH 13.00 0.00 0.00 GST Summary Amount (RM) GST (RM) SR=6% 0.00 0.00 5 ZR=0% 0.00 0.00 Thank You Please Come Again 6 . - - ' .• ; etnte c"
+    },
+    "full_text_length": 563
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "FOODELICO SDN. BHD.",
+        "ocr_value": "A04130",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29-APR-2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "13.00",
+        "ocr_value": "13.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT LG10, AEON TAMAN UNIVERSITI SHOPPING CENTER, NO. 4, JALAN PENDIDIKAN, TAMAN UNIVERSITI 81300 SKUDAI, JOHOR",
+        "ocr_value": "0ice no: C4004290047 Station: C40 -V Date: 29-Apr-2018 04:19 PM Cashier: Ng We1 Cong Customer No: 1047 13.00 Kek Span klasik r to 13.00 Sub Total: 13.00 GST : 0.00 Grand Total: 13.00 Payment Type Amount Tips Changes CASH 13.00 0.00 0.00 GST Summary Amount (RM) GST (RM) SR=6% 0.00 0.00 5 ZR=0% 0.00 0.00 Thank You Please Come Again 6 . - - ' .• ; etnte c",
+        "gt_similarity": 42,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 28.4
+    }
+  },
+  "errors": []
+}

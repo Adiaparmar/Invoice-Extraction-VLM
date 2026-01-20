@@ -2,7 +2,6 @@ import json
 from pathlib import Path
 from typing import List, Dict, Any, Optional
 from tqdm import tqdm
-from src.extraction.ocr_baseline import OCRBaseline
 from src.processing.table_detector import TableDetector
 from src.processing.categorizer import ExpenseCategorizer
 from src.validation.validator import ValidationLayer
@@ -14,9 +13,10 @@ logger = setup_logger(__name__)
 
 
 class BatchProcessorGPU:
-    def __init__(self, config_path: str = "config/config.yaml", use_gpu: bool = False):
+    def __init__(self, config_path: str = "config/config.yaml", use_gpu: bool = False, use_ocr: bool = True):
         self.config = load_config(config_path)
         self.use_gpu = use_gpu
+        self.use_ocr = use_ocr
         
         if use_gpu:
             logger.info("Initializing GPU-based VLM extractor")
@@ -29,7 +29,14 @@ class BatchProcessorGPU:
             from src.extraction.vlm_extractor import VLMExtractor
             self.vlm = VLMExtractor(model=self.config['vlm']['models'][0])
         
-        self.ocr = OCRBaseline()
+        if use_ocr:
+            logger.info("Initializing OCR baseline")
+            from src.extraction.ocr_baseline import OCRBaseline
+            self.ocr = OCRBaseline()
+        else:
+            logger.info("OCR disabled - skipping OCR initialization")
+            self.ocr = None
+        
         self.table_detector = TableDetector()
         self.categorizer = ExpenseCategorizer()
         self.validator = ValidationLayer()
@@ -59,12 +66,25 @@ class BatchProcessorGPU:
                 result['errors'].append(f"VLM extraction failed: {vlm_result.get('error')}")
                 return result
             
-            ocr_result = self.ocr.extract(image_path)
-            result['ocr_result'] = {
-                'success': ocr_result['success'],
-                'text_blocks': len(ocr_result.get('bounding_boxes', [])),
-                'extracted_fields': ocr_result.get('extracted_fields', {})
-            }
+            if self.ocr is not None:
+                ocr_result = self.ocr.extract(image_path)
+                result['ocr_result'] = {
+                    'success': ocr_result['success'],
+                    'text_blocks': len(ocr_result.get('bounding_boxes', [])),
+                    'extracted_fields': ocr_result.get('extracted_fields', {})
+                }
+            else:
+                ocr_result = {
+                    'success': False,
+                    'bounding_boxes': [],
+                    'extracted_fields': {}
+                }
+                result['ocr_result'] = {
+                    'success': False,
+                    'text_blocks': 0,
+                    'extracted_fields': {},
+                    'skipped': True
+                }
             
             table_result = self.table_detector.extract_line_items(
                 vlm_result['data'],

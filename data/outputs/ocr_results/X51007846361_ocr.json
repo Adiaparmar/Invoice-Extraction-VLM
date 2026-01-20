@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846361.jpg",
+  "image_name": "X51007846361.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 86,
+    "extracted_fields": {
+      "date": "11-06-2018",
+      "total": "102.40",
+      "tax": null,
+      "company": "*",
+      "address": "Johor. +6017-4130144 Date: 11-06-2018 07:23:28 PM Table No.: 12 1 TAX INVOICE (Receipt No.: REC-003763) W* QTY ITEM PRICE TOTAL (RM) (RM) 1x Set 48.00 48.00 B - Soup V 5.00 5.00 1x Herbal Chicken : Salted 5.00 5.00 1x Egg Dumplings √ * 5.00 5.00 1x Thai 4.90 4.90 1x Coffee BEER (C) 16.00 32.00 2x Luo 2.50 2.50 1x Han Guo Total 102.40 π 102.40 Bef. Rounding 0.00 Change 1 Thank You & Please Come Again [ www.facebook.com/1 18MJMookataHouse] 3 - • “ - J 4 ( +t i 7 . tHOP"
+    },
+    "full_text_length": 587
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "118 MJ MOOKATA HOUSE",
+        "ocr_value": "*",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11-06-2018",
+        "ocr_value": "11-06-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "102.40",
+        "ocr_value": "102.40",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.7G,JALAN PERMAS 11, BANDAR BARU PERMAS JAYA, 81750 MASAI, JOHOR.",
+        "ocr_value": "Johor. +6017-4130144 Date: 11-06-2018 07:23:28 PM Table No.: 12 1 TAX INVOICE (Receipt No.: REC-003763) W* QTY ITEM PRICE TOTAL (RM) (RM) 1x Set 48.00 48.00 B - Soup V 5.00 5.00 1x Herbal Chicken : Salted 5.00 5.00 1x Egg Dumplings √ * 5.00 5.00 1x Thai 4.90 4.90 1x Coffee BEER (C) 16.00 32.00 2x Luo 2.50 2.50 1x Han Guo Total 102.40 π 102.40 Bef. Rounding 0.00 Change 1 Thank You & Please Come Again [ www.facebook.com/1 18MJMookataHouse] 3 - • “ - J 4 ( +t i 7 . tHOP",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 47.4
+    }
+  },
+  "errors": []
+}

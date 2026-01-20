@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005745244.jpg",
+  "image_name": "X51005745244.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 31,
+    "extracted_fields": {
+      "date": "14/02/2018",
+      "total": null,
+      "tax": "11.23",
+      "company": "Subway#42210-0 Phone 03-78870693",
+      "address": "0SEPH 14/02/2018 11:13:31 Tax Invoice# 1/A-42210-138075 GST ID: 000220499968 Qty Size Item Price 1 MYEDV Meal RM11.90 6\" -Meatball Sub -16oz Fountain Drink -1 Cookies Total (Eat In) RM11.90 Cash RM11.90 Change RMO.00 Tax Info: GST 6% (6%) RM0.67 Total-Excl-GST RM11.23 Take our 1 Minute Survey at www.tellsubway.my and get a FREE CoOKIE with next purchase.Redempt ion of 1 cookie per transaction"
+    },
+    "full_text_length": 575
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "URBAN IDEA SDN BHD",
+        "ocr_value": "Subway#42210-0 Phone 03-78870693",
+        "gt_similarity": 28,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "14/02/2018",
+        "ocr_value": "14/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM11.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "11.23",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, MALAYSIA",
+        "ocr_value": "0SEPH 14/02/2018 11:13:31 Tax Invoice# 1/A-42210-138075 GST ID: 000220499968 Qty Size Item Price 1 MYEDV Meal RM11.90 6\" -Meatball Sub -16oz Fountain Drink -1 Cookies Total (Eat In) RM11.90 Cash RM11.90 Change RMO.00 Tax Info: GST 6% (6%) RM0.67 Total-Excl-GST RM11.23 Take our 1 Minute Survey at www.tellsubway.my and get a FREE CoOKIE with next purchase.Redempt ion of 1 cookie per transaction",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 32.6
+    }
+  },
+  "errors": []
+}

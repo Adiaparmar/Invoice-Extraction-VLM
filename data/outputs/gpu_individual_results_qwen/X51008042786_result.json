@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51008042786.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Gerbang Alaf Restaurants Sdn Bhd",
+      "date": "30/05/2018",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": "19.00",
+      "tax": "1.08",
+      "category": "meals",
+      "items": [
+        {
+          "name": "2 M McChicken",
+          "quantity": 2,
+          "unit_price": 9.5,
+          "total": 19.0
+        },
+        {
+          "name": "2 M Coke",
+          "quantity": 2,
+          "unit_price": 4.5,
+          "total": 9.0
+        },
+        {
+          "name": "2 M Fries",
+          "quantity": 2,
+          "unit_price": 4.5,
+          "total": 9.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Gerbang Alaf Restaurants Sdn Bhd\",\n  \"date\": \"30/05/2018\",\n  \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor\",\n  \"total\": \"19.00\",\n  \"tax\": \"1.08\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"2 M McChicken\", \"quantity\": 2, \"unit_price\": 9.50, \"total\": 19.00},\n    {\"name\": \"2 M Coke\", \"quantity\": 2, \"unit_price\": 4.50, \"total\": 9.00},\n    {\"name\": \"2 M Fries\", \"quantity\": 2, \"unit_price\": 4.50, \"total\": 9.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "2 M McChicken",
+        "quantity": 2.0,
+        "unit_price": 9.5,
+        "total": 19.0,
+        "valid": true,
+        "calculated_total": 19.0
+      },
+      {
+        "name": "2 M Coke",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      },
+      {
+        "name": "2 M Fries",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      }
+    ],
+    "calculated_total": 37.0,
+    "invoice_total": 19.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 18.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "30/05/2018",
+        "ground_truth": "30/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "19.00",
+        "ground_truth": "19.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.08",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3 , JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gerbang Alaf Restaurants Sdn Bhd",
+    "date": "30/05/2018",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": "19.00",
+    "tax": "1.08",
+    "category": "meals",
+    "items": [
+      {
+        "name": "2 M McChicken",
+        "quantity": 2.0,
+        "unit_price": 9.5,
+        "total": 19.0,
+        "valid": true,
+        "calculated_total": 19.0
+      },
+      {
+        "name": "2 M Coke",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      },
+      {
+        "name": "2 M Fries",
+        "quantity": 2.0,
+        "unit_price": 4.5,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 37.0
+  }
+}

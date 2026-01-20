@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51005568894.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "VIVOPAC MARKETING SDN BHD",
+      "date": "17/01/2017",
+      "address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+      "total": "46.65",
+      "tax": "2.64",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "PP - 14x20 0.04mm",
+          "quantity": 1,
+          "unit_price": 14.6,
+          "total": 14.6
+        },
+        {
+          "name": "PP - 16x26 0.04mm",
+          "quantity": 1,
+          "unit_price": 14.6,
+          "total": 14.6
+        },
+        {
+          "name": "24 x 28 (75HT) Red",
+          "quantity": 1,
+          "unit_price": 6.0,
+          "total": 6.0
+        },
+        {
+          "name": "26 x 33 (85HT) Red",
+          "quantity": 1,
+          "unit_price": 8.0,
+          "total": 8.0
+        },
+        {
+          "name": "1 OPP Tapes",
+          "quantity": 1,
+          "unit_price": 0.8,
+          "total": 0.8
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"VIVOPAC MARKETING SDN BHD\",\n  \"date\": \"17/01/2017\",\n  \"address\": \"14 JALAN MANIS 4 TAMAN SEGAR 56100 KL\",\n  \"total\": \"46.65\",\n  \"tax\": \"2.64\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"PP - 14x20 0.04mm\",\n      \"quantity\": 1,\n      \"unit_price\": 14.60,\n      \"total\": 14.60\n    },\n    {\n      \"name\": \"PP - 16x26 0.04mm\",\n      \"quantity\": 1,\n      \"unit_price\": 14.60,\n      \"total\": 14.60\n    },\n    {\n      \"name\": \"24 x 28 (75HT) Red\",\n      \"quantity\": 1,\n      \"unit_price\": 6.00,\n      \"total\": 6.00\n    },\n    {\n      \"name\": \"26 x 33 (85HT) Red\",\n      \"quantity\": 1,\n      \"unit_price\": 8.00,\n      \"total\": 8.00\n    },\n    {\n      \"name\": \"1 OPP Tapes\",\n      \"quantity\": 1,\n      \"unit_price\": 0.80,\n      \"total\": 0.80\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PP - 14x20 0.04mm",
+        "quantity": 1.0,
+        "unit_price": 14.6,
+        "total": 14.6,
+        "valid": true,
+        "calculated_total": 14.6
+      },
+      {
+        "name": "PP - 16x26 0.04mm",
+        "quantity": 1.0,
+        "unit_price": 14.6,
+        "total": 14.6,
+        "valid": true,
+        "calculated_total": 14.6
+      },
+      {
+        "name": "24 x 28 (75HT) Red",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "26 x 33 (85HT) Red",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "1 OPP Tapes",
+        "quantity": 1.0,
+        "unit_price": 0.8,
+        "total": 0.8,
+        "valid": true,
+        "calculated_total": 0.8
+      }
+    ],
+    "calculated_total": 44.0,
+    "invoice_total": 46.65,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 2.6499999999999986,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "VIVOPAC MARKETING SDN BHD",
+        "ground_truth": "VIVOPAC MARKETING SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "17/01/2017",
+        "ground_truth": "17/01/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "46.65",
+        "ground_truth": "46.65",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "2.64",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ground_truth": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "VIVOPAC MARKETING SDN BHD",
+    "date": "17/01/2017",
+    "address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+    "total": "46.65",
+    "tax": "2.64",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "PP - 14x20 0.04mm",
+        "quantity": 1.0,
+        "unit_price": 14.6,
+        "total": 14.6,
+        "valid": true,
+        "calculated_total": 14.6
+      },
+      {
+        "name": "PP - 16x26 0.04mm",
+        "quantity": 1.0,
+        "unit_price": 14.6,
+        "total": 14.6,
+        "valid": true,
+        "calculated_total": 14.6
+      },
+      {
+        "name": "24 x 28 (75HT) Red",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "26 x 33 (85HT) Red",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "1 OPP Tapes",
+        "quantity": 1.0,
+        "unit_price": 0.8,
+        "total": 0.8,
+        "valid": true,
+        "calculated_total": 0.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 44.0
+  }
+}

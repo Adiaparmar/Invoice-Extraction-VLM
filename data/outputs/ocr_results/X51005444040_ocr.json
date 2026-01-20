@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005444040.jpg",
+  "image_name": "X51005444040.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 55,
+    "extracted_fields": {
+      "date": "09/03/18",
+      "total": "133.70",
+      "tax": null,
+      "company": "B.I.G.",
+      "address": "03-2093 7358 |F: 03-2093 7359 (GST REG NO 000243941376) Tax Invoice : BAT01201803090220 09/03/18 Cashier : Jorvilyn 18:08:53 Evian Mineral Water 6x1.25L 3068320113784 53.50*2 107.00 S Fresh Cut Honey Jackfruit Peeled 400g 1430018201 8.90*3 26.70 Z Item 2 Total with GST @ 6% 133.70 Qty 5 Rounding 0.00 Totai Saving 0.00 Total 133.70 Tender Cash 140.00 Change 6.30 GST Analysis Goods Tax Amount S = 6% 100.94 6.06 7 = 0% 26.70 0.00 BIG.COM.MY FACEBOOK.COM/THEBIGGROUP EXCHANGE & REFUND MAY BE ALLOWED WITHIN 3 DAYS WITH ORIGINAL TAX INVOICE THANK YOU, PLEASE COME AGAIN BAT01201803090220"
+    },
+    "full_text_length": 735
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BENS INDEPENDENT GROCER SDN. BHD",
+        "ocr_value": "B.I.G.",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/03/18",
+        "ocr_value": "09/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "133.70",
+        "ocr_value": "133.70",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+        "ocr_value": "03-2093 7358 |F: 03-2093 7359 (GST REG NO 000243941376) Tax Invoice : BAT01201803090220 09/03/18 Cashier : Jorvilyn 18:08:53 Evian Mineral Water 6x1.25L 3068320113784 53.50*2 107.00 S Fresh Cut Honey Jackfruit Peeled 400g 1430018201 8.90*3 26.70 Z Item 2 Total with GST @ 6% 133.70 Qty 5 Rounding 0.00 Totai Saving 0.00 Total 133.70 Tender Cash 140.00 Change 6.30 GST Analysis Goods Tax Amount S = 6% 100.94 6.06 7 = 0% 26.70 0.00 BIG.COM.MY FACEBOOK.COM/THEBIGGROUP EXCHANGE & REFUND MAY BE ALLOWED WITHIN 3 DAYS WITH ORIGINAL TAX INVOICE THANK YOU, PLEASE COME AGAIN BAT01201803090220",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 53.4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,347 @@
+{
+  "image_path": "data/test/img/X51007579714.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "NASI KANDAR PELITA",
+      "date": "03/06/2018",
+      "address": "NO.2-1, JALAN KAMARUDDIN ISA 31400 IPOH, PERAK DARUL RIDZUAN",
+      "total": "61.70",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "TEH TARIK",
+          "quantity": 3,
+          "unit_price": 1.5,
+          "total": 4.51
+        },
+        {
+          "name": "MAGGI SUP",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "ROTI BAWANG",
+          "quantity": 1,
+          "unit_price": 1.6,
+          "total": 1.6
+        },
+        {
+          "name": "AYAM GORENG",
+          "quantity": 4,
+          "unit_price": 4.1,
+          "total": 16.4
+        },
+        {
+          "name": "NASI KANDAR",
+          "quantity": 1,
+          "unit_price": 7.8,
+          "total": 7.8
+        },
+        {
+          "name": "MAGGI GORENG TELUR",
+          "quantity": 1,
+          "unit_price": 5.1,
+          "total": 5.1
+        },
+        {
+          "name": "INDONMIE DOUBLE",
+          "quantity": 1,
+          "unit_price": 6.1,
+          "total": 6.1
+        },
+        {
+          "name": "INDONMIE DOUBLE",
+          "quantity": 1,
+          "unit_price": 6.1,
+          "total": 6.1
+        },
+        {
+          "name": "MAGGI GORENG TELUR",
+          "quantity": 1,
+          "unit_price": 5.1,
+          "total": 5.1
+        },
+        {
+          "name": "TEH O LIMAU AIS",
+          "quantity": 3,
+          "unit_price": 1.7,
+          "total": 5.11
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"NASI KANDAR PELITA\",\n  \"date\": \"03/06/2018\",\n  \"address\": \"NO.2-1, JALAN KAMARUDDIN ISA 31400 IPOH, PERAK DARUL RIDZUAN\",\n  \"total\": \"61.70\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"TEH TARIK\", \"quantity\": 3, \"unit_price\": 1.50, \"total\": 4.51},\n    {\"name\": \"MAGGI SUP\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"ROTI BAWANG\", \"quantity\": 1, \"unit_price\": 1.60, \"total\": 1.60},\n    {\"name\": \"AYAM GORENG\", \"quantity\": 4, \"unit_price\": 4.10, \"total\": 16.40},\n    {\"name\": \"NASI KANDAR\", \"quantity\": 1, \"unit_price\": 7.80, \"total\": 7.80},\n    {\"name\": \"MAGGI GORENG TELUR\", \"quantity\": 1, \"unit_price\": 5.10, \"total\": 5.10},\n    {\"name\": \"INDONMIE DOUBLE\", \"quantity\": 1, \"unit_price\": 6.10, \"total\": 6.10},\n    {\"name\": \"INDONMIE DOUBLE\", \"quantity\": 1, \"unit_price\": 6.10, \"total\": 6.10},\n    {\"name\": \"MAGGI GORENG TELUR\", \"quantity\": 1, \"unit_price\": 5.10, \"total\": 5.10},\n    {\"name\": \"TEH O LIMAU AIS\", \"quantity\": 3, \"unit_price\": 1.70, \"total\": 5.11}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "TEH TARIK",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.51,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "MAGGI SUP",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "ROTI BAWANG",
+        "quantity": 1.0,
+        "unit_price": 1.6,
+        "total": 1.6,
+        "valid": true,
+        "calculated_total": 1.6
+      },
+      {
+        "name": "AYAM GORENG",
+        "quantity": 4.0,
+        "unit_price": 4.1,
+        "total": 16.4,
+        "valid": true,
+        "calculated_total": 16.4
+      },
+      {
+        "name": "NASI KANDAR",
+        "quantity": 1.0,
+        "unit_price": 7.8,
+        "total": 7.8,
+        "valid": true,
+        "calculated_total": 7.8
+      },
+      {
+        "name": "MAGGI GORENG TELUR",
+        "quantity": 1.0,
+        "unit_price": 5.1,
+        "total": 5.1,
+        "valid": true,
+        "calculated_total": 5.1
+      },
+      {
+        "name": "INDONMIE DOUBLE",
+        "quantity": 1.0,
+        "unit_price": 6.1,
+        "total": 6.1,
+        "valid": true,
+        "calculated_total": 6.1
+      },
+      {
+        "name": "INDONMIE DOUBLE",
+        "quantity": 1.0,
+        "unit_price": 6.1,
+        "total": 6.1,
+        "valid": true,
+        "calculated_total": 6.1
+      },
+      {
+        "name": "MAGGI GORENG TELUR",
+        "quantity": 1.0,
+        "unit_price": 5.1,
+        "total": 5.1,
+        "valid": true,
+        "calculated_total": 5.1
+      },
+      {
+        "name": "TEH O LIMAU AIS",
+        "quantity": 3.0,
+        "unit_price": 1.7,
+        "total": 5.11,
+        "valid": false,
+        "calculated_total": 5.1
+      }
+    ],
+    "calculated_total": 61.72,
+    "invoice_total": 61.7,
+    "totals_match": false,
+    "item_count": 10,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.01999999999999602,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "NASI KANDAR PELITA",
+        "ground_truth": "PELITA SAMUDRA PERTAMA (M) SDN BHD.",
+        "ocr_value": null,
+        "gt_similarity": 56,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/06/2018",
+        "ground_truth": "03/06/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "61.70",
+        "ground_truth": "61.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.2-1, JALAN KAMARUDDIN ISA 31400 IPOH, PERAK DARUL RIDZUAN",
+        "ground_truth": "NO.2-1,JALAN KAMARUDDIN ISA 31400 IPOH,PERAK DARUL RIDZUAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 71.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "NASI KANDAR PELITA",
+    "date": "03/06/2018",
+    "address": "NO.2-1, JALAN KAMARUDDIN ISA 31400 IPOH, PERAK DARUL RIDZUAN",
+    "total": "61.70",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "TEH TARIK",
+        "quantity": 3.0,
+        "unit_price": 1.5,
+        "total": 4.51,
+        "valid": true,
+        "calculated_total": 4.5
+      },
+      {
+        "name": "MAGGI SUP",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "ROTI BAWANG",
+        "quantity": 1.0,
+        "unit_price": 1.6,
+        "total": 1.6,
+        "valid": true,
+        "calculated_total": 1.6
+      },
+      {
+        "name": "AYAM GORENG",
+        "quantity": 4.0,
+        "unit_price": 4.1,
+        "total": 16.4,
+        "valid": true,
+        "calculated_total": 16.4
+      },
+      {
+        "name": "NASI KANDAR",
+        "quantity": 1.0,
+        "unit_price": 7.8,
+        "total": 7.8,
+        "valid": true,
+        "calculated_total": 7.8
+      },
+      {
+        "name": "MAGGI GORENG TELUR",
+        "quantity": 1.0,
+        "unit_price": 5.1,
+        "total": 5.1,
+        "valid": true,
+        "calculated_total": 5.1
+      },
+      {
+        "name": "INDONMIE DOUBLE",
+        "quantity": 1.0,
+        "unit_price": 6.1,
+        "total": 6.1,
+        "valid": true,
+        "calculated_total": 6.1
+      },
+      {
+        "name": "INDONMIE DOUBLE",
+        "quantity": 1.0,
+        "unit_price": 6.1,
+        "total": 6.1,
+        "valid": true,
+        "calculated_total": 6.1
+      },
+      {
+        "name": "MAGGI GORENG TELUR",
+        "quantity": 1.0,
+        "unit_price": 5.1,
+        "total": 5.1,
+        "valid": true,
+        "calculated_total": 5.1
+      },
+      {
+        "name": "TEH O LIMAU AIS",
+        "quantity": 3.0,
+        "unit_price": 1.7,
+        "total": 5.11,
+        "valid": false,
+        "calculated_total": 5.1
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 10,
+    "totals_match": false,
+    "calculated_total": 61.72
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51006388089.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "YONG CEN ENTERPRISE",
+      "date": "21/05/2017",
+      "address": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR",
+      "total": "108.00",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "ikan bilis pek boot putih 100g",
+          "quantity": 1,
+          "unit_price": 50.0,
+          "total": 50.0
+        },
+        {
+          "name": "FEI YAN BRAND YOUNG CORN 425G",
+          "quantity": 1,
+          "unit_price": 50.0,
+          "total": 50.0
+        },
+        {
+          "name": "Caffe Latte",
+          "quantity": 1,
+          "unit_price": 55.0,
+          "total": 55.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"YONG CEN ENTERPRISE\",\n  \"date\": \"21/05/2017\",\n  \"address\": \"9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR\",\n  \"total\": \"108.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"ikan bilis pek boot putih 100g\", \"quantity\": 1, \"unit_price\": 50.00, \"total\": 50.00},\n    {\"name\": \"FEI YAN BRAND YOUNG CORN 425G\", \"quantity\": 1, \"unit_price\": 50.00, \"total\": 50.00},\n    {\"name\": \"Caffe Latte\", \"quantity\": 1, \"unit_price\": 55.00, \"total\": 55.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ikan bilis pek boot putih 100g",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      },
+      {
+        "name": "FEI YAN BRAND YOUNG CORN 425G",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      },
+      {
+        "name": "Caffe Latte",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      }
+    ],
+    "calculated_total": 155.0,
+    "invoice_total": 108.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 47.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "YONG CEN ENTERPRISE",
+        "ground_truth": "YONG CEN ENTERPRISE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "21/05/2017",
+        "ground_truth": "21/05/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "108.00",
+        "ground_truth": "108.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR",
+        "ground_truth": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "YONG CEN ENTERPRISE",
+    "date": "21/05/2017",
+    "address": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR",
+    "total": "108.00",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "ikan bilis pek boot putih 100g",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      },
+      {
+        "name": "FEI YAN BRAND YOUNG CORN 425G",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      },
+      {
+        "name": "Caffe Latte",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 155.0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619842.jpg",
+  "image_name": "X51006619842.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 38,
+    "extracted_fields": {
+      "date": null,
+      "total": null,
+      "tax": "32.70",
+      "company": "YIN MA (M) SDN.BHD.(974306-T)",
+      "address": "52000 Kuala lumpur. GST REG NO.:000119906304 Invoice No : 44795 Date : 03 Jun 2016 12:26pm Counter : 401 9555112913331 STORAGE BOX(SM 10.90.5 9555112913331 STORAGE BOX(SM 10,90 S 9555112913331 STORAGE BOX(SM 10.90 5 No of items: 3 Total Incl, GST:RM 32.70 Cash:RM 50.00 Change:RM 17.30 Served by YINMA SEGAMBUT ************** GST Summar) ************* GST Code Amount(RM) Tax(RM) S 06.0Z 30.84 1v86 ************************************** Ref No: 00500055998044795 ExChAnGe ARE AlloWEd WIthIn 3 DAY WItH RECEIPT. STRICTLY NO CASH REFUND. THANK YOU. WELCOME AGAIN."
+    },
+    "full_text_length": 638
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "YIN MA (M) SDN.BHD.",
+        "ocr_value": "YIN MA (M) SDN.BHD.(974306-T)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03 JUN 2016",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "32.70",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "32.70",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN UDANG SIAR 2, TAMAN SRI SEGAMBUT, 52000 KUALA LUMPUR.",
+        "ocr_value": "52000 Kuala lumpur. GST REG NO.:000119906304 Invoice No : 44795 Date : 03 Jun 2016 12:26pm Counter : 401 9555112913331 STORAGE BOX(SM 10.90.5 9555112913331 STORAGE BOX(SM 10,90 S 9555112913331 STORAGE BOX(SM 10.90 5 No of items: 3 Total Incl, GST:RM 32.70 Cash:RM 50.00 Change:RM 17.30 Served by YINMA SEGAMBUT ************** GST Summar) ************* GST Code Amount(RM) Tax(RM) S 06.0Z 30.84 1v86 ************************************** Ref No: 00500055998044795 ExChAnGe ARE AlloWEd WIthIn 3 DAY WItH RECEIPT. STRICTLY NO CASH REFUND. THANK YOU. WELCOME AGAIN.",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 27.6
+    }
+  },
+  "errors": []
+}

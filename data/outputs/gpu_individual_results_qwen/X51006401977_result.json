@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51006401977.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "B & BEST RESTAURANT",
+      "date": "19/04/2017",
+      "address": "NO.12, JALAN SS4C/5, PETALING JAYA, SELANGOR DARUL EHSAN",
+      "total": "14.85",
+      "tax": "0.84",
+      "category": "meals",
+      "items": [
+        {
+          "name": "FISHBALL NOODLE",
+          "quantity": 2,
+          "unit_price": 7.0,
+          "total": 14.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"B & BEST RESTAURANT\",\n  \"date\": \"19/04/2017\",\n  \"address\": \"NO.12, JALAN SS4C/5, PETALING JAYA, SELANGOR DARUL EHSAN\",\n  \"total\": \"14.85\",\n  \"tax\": \"0.84\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"FISHBALL NOODLE\", \"quantity\": 2, \"unit_price\": 7.00, \"total\": 14.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "FISHBALL NOODLE",
+        "quantity": 2.0,
+        "unit_price": 7.0,
+        "total": 14.0,
+        "valid": true,
+        "calculated_total": 14.0
+      }
+    ],
+    "calculated_total": 14.0,
+    "invoice_total": 14.85,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.8499999999999996,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "B & BEST RESTAURANT",
+        "ground_truth": "B & BEST RESTAURANT",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/04/2017",
+        "ground_truth": "19/04/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "14.85",
+        "ground_truth": "14.85",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.84",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.12, JALAN SS4C/5, PETALING JAYA, SELANGOR DARUL EHSAN",
+        "ground_truth": "NO.12,JALAN SS4C/5,PETALING JAYA SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "B & BEST RESTAURANT",
+    "date": "19/04/2017",
+    "address": "NO.12, JALAN SS4C/5, PETALING JAYA, SELANGOR DARUL EHSAN",
+    "total": "14.85",
+    "tax": "0.84",
+    "category": "meals",
+    "items": [
+      {
+        "name": "FISHBALL NOODLE",
+        "quantity": 2.0,
+        "unit_price": 7.0,
+        "total": 14.0,
+        "valid": true,
+        "calculated_total": 14.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 14.0
+  }
+}

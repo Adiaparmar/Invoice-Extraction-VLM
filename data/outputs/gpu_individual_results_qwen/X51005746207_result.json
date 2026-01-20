@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51005746207.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+      "date": "21/03/2018",
+      "address": "NO. 1 JALAN EURO 1\nOFF JALAN BATU TIGA\nSUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+      "total": "18.30",
+      "tax": "0.76",
+      "category": "retail",
+      "items": [
+        {
+          "name": "FRUIT",
+          "quantity": 1,
+          "unit_price": 2.99,
+          "total": 2.99
+        },
+        {
+          "name": "NANGKA 1 PINGGAN",
+          "quantity": 1,
+          "unit_price": 2.0,
+          "total": 2.0
+        },
+        {
+          "name": "KIMBALL TOMATO PUREE 430G",
+          "quantity": 2,
+          "unit_price": 3.8,
+          "total": 7.6
+        },
+        {
+          "name": "URO MUSHROOM 425G",
+          "quantity": 1,
+          "unit_price": 2.8,
+          "total": 2.8
+        },
+        {
+          "name": "YOUNG CORN 425G (MS)",
+          "quantity": 1,
+          "unit_price": 2.9,
+          "total": 2.9
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SUPER SEVEN CASH & CARRY SDN BHD\",\n  \"date\": \"21/03/2018\",\n  \"address\": \"NO. 1 JALAN EURO 1\\nOFF JALAN BATU TIGA\\nSUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150\",\n  \"total\": \"18.30\",\n  \"tax\": \"0.76\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"FRUIT\", \"quantity\": 1, \"unit_price\": 2.99, \"total\": 2.99},\n    {\"name\": \"NANGKA 1 PINGGAN\", \"quantity\": 1, \"unit_price\": 2.00, \"total\": 2.00},\n    {\"name\": \"KIMBALL TOMATO PUREE 430G\", \"quantity\": 2, \"unit_price\": 3.80, \"total\": 7.60},\n    {\"name\": \"URO MUSHROOM 425G\", \"quantity\": 1, \"unit_price\": 2.80, \"total\": 2.80},\n    {\"name\": \"YOUNG CORN 425G (MS)\", \"quantity\": 1, \"unit_price\": 2.90, \"total\": 2.90}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "FRUIT",
+        "quantity": 1.0,
+        "unit_price": 2.99,
+        "total": 2.99,
+        "valid": true,
+        "calculated_total": 2.99
+      },
+      {
+        "name": "NANGKA 1 PINGGAN",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "KIMBALL TOMATO PUREE 430G",
+        "quantity": 2.0,
+        "unit_price": 3.8,
+        "total": 7.6,
+        "valid": true,
+        "calculated_total": 7.6
+      },
+      {
+        "name": "URO MUSHROOM 425G",
+        "quantity": 1.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": true,
+        "calculated_total": 2.8
+      },
+      {
+        "name": "YOUNG CORN 425G (MS)",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      }
+    ],
+    "calculated_total": 18.29,
+    "invoice_total": 18.3,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.010000000000001563,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ground_truth": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "21/03/2018",
+        "ground_truth": "21-03-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "18.30",
+        "ground_truth": "RM18.30",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.76",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 1 JALAN EURO 1\nOFF JALAN BATU TIGA\nSUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ground_truth": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+    "date": "21/03/2018",
+    "address": "NO. 1 JALAN EURO 1\nOFF JALAN BATU TIGA\nSUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+    "total": "18.30",
+    "tax": "0.76",
+    "category": "retail",
+    "items": [
+      {
+        "name": "FRUIT",
+        "quantity": 1.0,
+        "unit_price": 2.99,
+        "total": 2.99,
+        "valid": true,
+        "calculated_total": 2.99
+      },
+      {
+        "name": "NANGKA 1 PINGGAN",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "KIMBALL TOMATO PUREE 430G",
+        "quantity": 2.0,
+        "unit_price": 3.8,
+        "total": 7.6,
+        "valid": true,
+        "calculated_total": 7.6
+      },
+      {
+        "name": "URO MUSHROOM 425G",
+        "quantity": 1.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": true,
+        "calculated_total": 2.8
+      },
+      {
+        "name": "YOUNG CORN 425G (MS)",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 18.29
+  }
+}

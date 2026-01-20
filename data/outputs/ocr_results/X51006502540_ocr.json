@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006502540.jpg",
+  "image_name": "X51006502540.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 38,
+    "extracted_fields": {
+      "date": "27/04/2018",
+      "total": null,
+      "tax": "6.17",
+      "company": "***** DUPLICATE *****",
+      "address": "47400 Petaling Jaya Selangor (GST ID NO: 000504664064) McDonald's Silang(#005) Tel No. 03-2031-5235 TAX INVOICE MFY Side 1 INV# 000051300003910 ORD #17 -REG #13- 27/04/2018 15:20:22 QTY ITEM TOTAL 4 M Nasi Lemak Burger 75.80 4 M Fries 4 M 100Plus 2 M McC Deluxe 29.00 2 M Coke 2 M Fries 1 MDS Charge 4.25 Other Total (incl GST) 109.05 Total Rounded 109.05 Cash Tendered 150.00 Change 40.95 TOTAL INCLUDES 6% GST 6.17 Thank You and Please Come Again. Guest Relations Center : 1300-13-1300"
+    },
+    "full_text_length": 635
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": "***** DUPLICATE *****",
+        "gt_similarity": 24,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "27/04/2018",
+        "ocr_value": "27/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "109.05",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "6.17",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR",
+        "ocr_value": "47400 Petaling Jaya Selangor (GST ID NO: 000504664064) McDonald's Silang(#005) Tel No. 03-2031-5235 TAX INVOICE MFY Side 1 INV# 000051300003910 ORD #17 -REG #13- 27/04/2018 15:20:22 QTY ITEM TOTAL 4 M Nasi Lemak Burger 75.80 4 M Fries 4 M 100Plus 2 M McC Deluxe 29.00 2 M Coke 2 M Fries 1 MDS Charge 4.25 Other Total (incl GST) 109.05 Total Rounded 109.05 Cash Tendered 150.00 Change 40.95 TOTAL INCLUDES 6% GST 6.17 Thank You and Please Come Again. Guest Relations Center : 1300-13-1300",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 31.8
+    }
+  },
+  "errors": []
+}

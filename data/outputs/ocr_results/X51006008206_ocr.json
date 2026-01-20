@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006008206.jpg",
+  "image_name": "X51006008206.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 33,
+    "extracted_fields": {
+      "date": "18/03/27",
+      "total": null,
+      "tax": "3.62",
+      "company": "Burger King",
+      "address": "434286-P) GST ID 000806879232 Tel: 603-87766625 Tax Invoice: 001-731709 Dine In Date: 2018/03/27 23:30:45 Whopper JR. 4 RM40.60 Ice Lemon Tea(L) 2 RM12.80 Coke (L) 1 RM5.30 Americano(L) 1 RM5.20 Total After Rounding RM63.90 (Bill Inclusive of 6% GST : RM3.62) CASH RM70.00 Change RM6.10 Thank You,Please Come Again. Free Open Wifi @Burger King No Password Needed 001-2018/03/27 23:39:28 AZLINDA 001-731709 [1]"
+    },
+    "full_text_length": 526
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "DEWINA HOST SDN BHD",
+        "ocr_value": "Burger King",
+        "gt_similarity": 27,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "2018/03/27",
+        "ocr_value": "18/03/27",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM63.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "3.62",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT SATMZ 23, MEZZANINE LEVEL SATELLITE BUILDING KUALA LUMPUR INTERNATIONAL AIRPORT",
+        "ocr_value": "434286-P) GST ID 000806879232 Tel: 603-87766625 Tax Invoice: 001-731709 Dine In Date: 2018/03/27 23:30:45 Whopper JR. 4 RM40.60 Ice Lemon Tea(L) 2 RM12.80 Coke (L) 1 RM5.30 Americano(L) 1 RM5.20 Total After Rounding RM63.90 (Bill Inclusive of 6% GST : RM3.62) CASH RM70.00 Change RM6.10 Thank You,Please Come Again. Free Open Wifi @Burger King No Password Needed 001-2018/03/27 23:39:28 AZLINDA 001-731709 [1]",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 32.6
+    }
+  },
+  "errors": []
+}

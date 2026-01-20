@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51005444046.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "STAR GROCER SDN BHD",
+      "date": "25/03/18",
+      "address": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+      "total": 66.15,
+      "tax": 0.02,
+      "category": "retail",
+      "items": [
+        {
+          "name": "CARROT S/M 500GM CH (PKT)",
+          "quantity": 1.59,
+          "unit_price": 8.6,
+          "total": 13.72
+        },
+        {
+          "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+          "quantity": 6.92,
+          "unit_price": 1.48,
+          "total": 10.14
+        },
+        {
+          "name": "MANGO HONEY (SUSU) (KG)",
+          "quantity": 4.91,
+          "unit_price": 2.59,
+          "total": 25.9
+        },
+        {
+          "name": "PINEAPPLE LOCAL 1S",
+          "quantity": 8.6,
+          "unit_price": 17.2,
+          "total": 148.0
+        },
+        {
+          "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+          "quantity": 1.29,
+          "unit_price": 1.08,
+          "total": 1.37
+        },
+        {
+          "name": "US GREEN APPLE (175) 1QS",
+          "quantity": 7.5,
+          "unit_price": 7.5,
+          "total": 56.25
+        },
+        {
+          "name": "VALENCIA SA (105) 8S",
+          "quantity": 5.9,
+          "unit_price": 23.6,
+          "total": 138.6
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"STAR GROCER SDN BHD\",\n  \"date\": \"25/03/18\",\n  \"address\": \"No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur\",\n  \"total\": 66.15,\n  \"tax\": 0.02,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"CARROT S/M 500GM CH (PKT)\",\n      \"quantity\": 1.59,\n      \"unit_price\": 8.60,\n      \"total\": 13.72\n    },\n    {\n      \"name\": \"JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG\",\n      \"quantity\": 6.92,\n      \"unit_price\": 1.48,\n      \"total\": 10.14\n    },\n    {\n      \"name\": \"MANGO HONEY (SUSU) (KG)\",\n      \"quantity\": 4.91,\n      \"unit_price\": 2.59,\n      \"total\": 25.90\n    },\n    {\n      \"name\": \"PINEAPPLE LOCAL 1S\",\n      \"quantity\": 8.60,\n      \"unit_price\": 17.20,\n      \"total\": 148.00\n    },\n    {\n      \"name\": \"TIMUN JEPUN (JAPANESE CUCUMBER) KG\",\n      \"quantity\": 1.29,\n      \"unit_price\": 1.08,\n      \"total\": 1.37\n    },\n    {\n      \"name\": \"US GREEN APPLE (175) 1QS\",\n      \"quantity\": 7.50,\n      \"unit_price\": 7.50,\n      \"total\": 56.25\n    },\n    {\n      \"name\": \"VALENCIA SA (105) 8S\",\n      \"quantity\": 5.90,\n      \"unit_price\": 23.60,\n      \"total\": 138.60\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CARROT S/M 500GM CH (PKT)",
+        "quantity": 1.59,
+        "unit_price": 8.6,
+        "total": 13.72,
+        "valid": false,
+        "calculated_total": 13.67
+      },
+      {
+        "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+        "quantity": 6.92,
+        "unit_price": 1.48,
+        "total": 10.14,
+        "valid": false,
+        "calculated_total": 10.24
+      },
+      {
+        "name": "MANGO HONEY (SUSU) (KG)",
+        "quantity": 4.91,
+        "unit_price": 2.59,
+        "total": 25.9,
+        "valid": false,
+        "calculated_total": 12.72
+      },
+      {
+        "name": "PINEAPPLE LOCAL 1S",
+        "quantity": 8.6,
+        "unit_price": 17.2,
+        "total": 148.0,
+        "valid": false,
+        "calculated_total": 147.92
+      },
+      {
+        "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+        "quantity": 1.29,
+        "unit_price": 1.08,
+        "total": 1.37,
+        "valid": false,
+        "calculated_total": 1.39
+      },
+      {
+        "name": "US GREEN APPLE (175) 1QS",
+        "quantity": 7.5,
+        "unit_price": 7.5,
+        "total": 56.25,
+        "valid": true,
+        "calculated_total": 56.25
+      },
+      {
+        "name": "VALENCIA SA (105) 8S",
+        "quantity": 5.9,
+        "unit_price": 23.6,
+        "total": 138.6,
+        "valid": false,
+        "calculated_total": 139.24
+      }
+    ],
+    "calculated_total": 393.98,
+    "invoice_total": 66.15,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 327.83000000000004,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "STAR GROCER SDN BHD",
+        "ground_truth": "STAR GROCER SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "25/03/18",
+        "ground_truth": "25/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 66.15,
+        "ground_truth": "66.15",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.02,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+        "ground_truth": "NO 4, DESA PANDAN, OFF KAMPONG PANDAN, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "STAR GROCER SDN BHD",
+    "date": "25/03/18",
+    "address": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+    "total": 66.15,
+    "tax": 0.02,
+    "category": "retail",
+    "items": [
+      {
+        "name": "CARROT S/M 500GM CH (PKT)",
+        "quantity": 1.59,
+        "unit_price": 8.6,
+        "total": 13.72,
+        "valid": false,
+        "calculated_total": 13.67
+      },
+      {
+        "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+        "quantity": 6.92,
+        "unit_price": 1.48,
+        "total": 10.14,
+        "valid": false,
+        "calculated_total": 10.24
+      },
+      {
+        "name": "MANGO HONEY (SUSU) (KG)",
+        "quantity": 4.91,
+        "unit_price": 2.59,
+        "total": 25.9,
+        "valid": false,
+        "calculated_total": 12.72
+      },
+      {
+        "name": "PINEAPPLE LOCAL 1S",
+        "quantity": 8.6,
+        "unit_price": 17.2,
+        "total": 148.0,
+        "valid": false,
+        "calculated_total": 147.92
+      },
+      {
+        "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+        "quantity": 1.29,
+        "unit_price": 1.08,
+        "total": 1.37,
+        "valid": false,
+        "calculated_total": 1.39
+      },
+      {
+        "name": "US GREEN APPLE (175) 1QS",
+        "quantity": 7.5,
+        "unit_price": 7.5,
+        "total": 56.25,
+        "valid": true,
+        "calculated_total": 56.25
+      },
+      {
+        "name": "VALENCIA SA (105) 8S",
+        "quantity": 5.9,
+        "unit_price": 23.6,
+        "total": 138.6,
+        "valid": false,
+        "calculated_total": 139.24
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 393.98
+  }
+}

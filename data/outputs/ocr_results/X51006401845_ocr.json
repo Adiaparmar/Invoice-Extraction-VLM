@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006401845.jpg",
+  "image_name": "X51006401845.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 39,
+    "extracted_fields": {
+      "date": "04/02/2017",
+      "total": null,
+      "tax": null,
+      "company": "By Sell Trade Sdn. Bhd.",
+      "address": "604412-X Tax Invoice GST ID: 001869250560 Z & 2A, Jalan Kasuarina 1/Ks 7, Bandar Botanik, 41200 KTang"
+    },
+    "full_text_length": 468
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BUY SELL TRADE SDN. BHD.",
+        "ocr_value": "By Sell Trade Sdn. Bhd.",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/02/2017",
+        "ocr_value": "04/02/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "26.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "2 & 2A, JALAN KASUARINA 1/KS 7, BANDAR BOTANIK, 41200 KLANG, SELANGOR",
+        "ocr_value": "604412-X Tax Invoice GST ID: 001869250560 Z & 2A, Jalan Kasuarina 1/Ks 7, Bandar Botanik, 41200 KTang",
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 57.4
+    }
+  },
+  "errors": []
+}

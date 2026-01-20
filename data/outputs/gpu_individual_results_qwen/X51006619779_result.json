@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51006619779.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Yam Fresh",
+      "date": "31/07/2016",
+      "address": "No.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+      "total": "7.95",
+      "tax": "0.45",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Oyster Mee Sua",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Yam Fresh\",\n  \"date\": \"31/07/2016\",\n  \"address\": \"No.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR\",\n  \"total\": \"7.95\",\n  \"tax\": \"0.45\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\n      \"name\": \"Oyster Mee Sua\",\n      \"quantity\": 1,\n      \"unit_price\": 7.50,\n      \"total\": 7.50\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Oyster Mee Sua",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      }
+    ],
+    "calculated_total": 7.5,
+    "invoice_total": 7.95,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.4500000000000002,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Yam Fresh",
+        "ground_truth": "YAM FRESH",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "31/07/2016",
+        "ground_truth": "2016-07-31",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "7.95",
+        "ground_truth": "RM7.95",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.45",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+        "ground_truth": "NO.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Yam Fresh",
+    "date": "31/07/2016",
+    "address": "No.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+    "total": "7.95",
+    "tax": "0.45",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Oyster Mee Sua",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 7.5
+  }
+}

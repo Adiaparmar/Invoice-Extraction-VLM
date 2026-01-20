@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005745213.jpg",
+  "image_name": "X51005745213.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 60,
+    "extracted_fields": {
+      "date": "01/02/2018",
+      "total": "6.60",
+      "tax": null,
+      "company": "MUN HENG ELECTRICAL &",
+      "address": "001960450-U) GST ID No:000372871168 No.52, Jalan Bulan US/8T, Bandar Pinggiran Subang, Sungal Buloh"
+    },
+    "full_text_length": 611
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MUN HENG ELECTRICAL & HARDWARE SUPPLY",
+        "ocr_value": "MUN HENG ELECTRICAL &",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01/02/2018",
+        "ocr_value": "01/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.00",
+        "ocr_value": "6.60",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.52, JALAN BULAN U5/BT, BANDAR PINGGLRAN SUBANG, SUNGAL BULOH, 40150 SHAH ALAM, SEL.",
+        "ocr_value": "001960450-U) GST ID No:000372871168 No.52, Jalan Bulan US/8T, Bandar Pinggiran Subang, Sungal Buloh",
+        "gt_similarity": 81,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 66.2
+    }
+  },
+  "errors": []
+}

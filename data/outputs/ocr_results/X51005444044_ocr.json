@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005444044.jpg",
+  "image_name": "X51005444044.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 26,
+    "extracted_fields": {
+      "date": "10-03-18",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (519537-X)",
+      "address": "1572-TMN BKT PANDAN GST ID. NO : 000181747712 INVOICE NO : 18332/103/T0157 02:27PM 570285 10-03-18 104 SUnQUICK OreN 33OML RM5.35 s Total Sales (Inclusive GST) RM 5.35 CASH RM 6.00 CHANGE RM .65 GST Summary Amount(RM) Tax(RM) s = 6% 5.05 .30 Thank You, Please come again Keep the invoice for applicable returns"
+    },
+    "full_text_length": 404
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (519537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10-03-18",
+        "ocr_value": "10-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "5.35",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1572-TMN BKT PANDAN",
+        "ocr_value": "1572-TMN BKT PANDAN GST ID. NO : 000181747712 INVOICE NO : 18332/103/T0157 02:27PM 570285 10-03-18 104 SUnQUICK OreN 33OML RM5.35 s Total Sales (Inclusive GST) RM 5.35 CASH RM 6.00 CHANGE RM .65 GST Summary Amount(RM) Tax(RM) s = 6% 5.05 .30 Thank You, Please come again Keep the invoice for applicable returns",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.4
+    }
+  },
+  "errors": []
+}

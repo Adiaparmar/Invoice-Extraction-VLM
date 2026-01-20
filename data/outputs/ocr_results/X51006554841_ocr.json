@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006554841.jpg",
+  "image_name": "X51006554841.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 47,
+    "extracted_fields": {
+      "date": "27-10-2017",
+      "total": "9.00",
+      "tax": null,
+      "company": "NSK TRADE CITY-SELAYANG (626470-P)",
+      "address": "626470-P) WISMA YAP TIEH (TAG) LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES EL: 03-612C7484 FAX: 03-61207487 CNT I0 : 000431112192 TAX INVOICE TAX INVOICE NO : 300048 COUNTER :502 OPERATOR :[CR63-AZUAN] 27-10-2017 10:51:52 AM (RM) US KIWI KNIFE 474 4\" 04,50 6851130050258 *2 9.00 SR QUANTITY : 2 Units Total Sales (Incl. GST @6%) RM9.00 Rounding Adjustment RMO.00 Net Total RM9.00 Payment Method CASH Feceived Cash RM9.00 Change RMO.00 GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 8.49 0.51 ZR (OX) 0.00 0.00 SEBAPANG ADUAN HANYA AKAN DILAYAN BERSAMA RESIT DALAM TEMPOH 3 HARI TERIMA KASIH DAN SILA DATANG LAGI Thank vl"
+    },
+    "full_text_length": 662
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "NSK TRADE CITY-SELAYANG",
+        "ocr_value": "NSK TRADE CITY-SELAYANG (626470-P)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "27-10-2017",
+        "ocr_value": "27-10-2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM9.00",
+        "ocr_value": "9.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES",
+        "ocr_value": "626470-P) WISMA YAP TIEH (TAG) LOT 4674 & 4675 SELAYANG BATU 8 JALAN IPOH 68100 BATU CAVES EL: 03-612C7484 FAX: 03-61207487 CNT I0 : 000431112192 TAX INVOICE TAX INVOICE NO : 300048 COUNTER :502 OPERATOR :[CR63-AZUAN] 27-10-2017 10:51:52 AM (RM) US KIWI KNIFE 474 4\" 04,50 6851130050258 *2 9.00 SR QUANTITY : 2 Units Total Sales (Incl. GST @6%) RM9.00 Rounding Adjustment RMO.00 Net Total RM9.00 Payment Method CASH Feceived Cash RM9.00 Change RMO.00 GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 8.49 0.51 ZR (OX) 0.00 0.00 SEBAPANG ADUAN HANYA AKAN DILAYAN BERSAMA RESIT DALAM TEMPOH 3 HARI TERIMA KASIH DAN SILA DATANG LAGI Thank vl",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": []
+}

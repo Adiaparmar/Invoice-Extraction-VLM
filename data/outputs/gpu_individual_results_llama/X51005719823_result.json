@@ -1,0 +1,217 @@
+{
+  "image_path": "data/test/img/X51005719823.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "AA PHARMACY",
+      "date": "29/01/2018",
+      "address": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+      "total": 46.2,
+      "tax": 1.26,
+      "category": "healthcare",
+      "items": [
+        {
+          "name": "930602",
+          "quantity": 4,
+          "unit_price": 12.0,
+          "total": 48.0
+        },
+        {
+          "name": "IBUPROFEN FILM COATED TAB",
+          "quantity": 4,
+          "unit_price": 3.0,
+          "total": 12.0
+        },
+        {
+          "name": "FEBRICOL - RX 10X10'S",
+          "quantity": 6,
+          "unit_price": 3.49,
+          "total": 20.94
+        },
+        {
+          "name": "NOFLUX TABLET",
+          "quantity": 6,
+          "unit_price": 3.49,
+          "total": 20.94
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"AA PHARMACY\", \"date\": \"29/01/2018\", \"address\": \"NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR\", \"total\": 46.20, \"tax\": 1.26, \"category\": \"healthcare\", \"items\": [ { \"name\": \"930602\", \"quantity\": 4, \"unit_price\": 12.00, \"total\": 48.00 }, { \"name\": \"IBUPROFEN FILM COATED TAB\", \"quantity\": 4, \"unit_price\": 3.00, \"total\": 12.00 }, { \"name\": \"FEBRICOL - RX 10X10'S\", \"quantity\": 6, \"unit_price\": 3.49, \"total\": 20.94 }, { \"name\": \"NOFLUX TABLET\", \"quantity\": 6, \"unit_price\": 3.49, \"total\": 20.94 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "930602",
+        "quantity": 4.0,
+        "unit_price": 12.0,
+        "total": 48.0,
+        "valid": true,
+        "calculated_total": 48.0
+      },
+      {
+        "name": "IBUPROFEN FILM COATED TAB",
+        "quantity": 4.0,
+        "unit_price": 3.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "FEBRICOL - RX 10X10'S",
+        "quantity": 6.0,
+        "unit_price": 3.49,
+        "total": 20.94,
+        "valid": true,
+        "calculated_total": 20.94
+      },
+      {
+        "name": "NOFLUX TABLET",
+        "quantity": 6.0,
+        "unit_price": 3.49,
+        "total": 20.94,
+        "valid": true,
+        "calculated_total": 20.94
+      }
+    ],
+    "calculated_total": 101.88,
+    "invoice_total": 46.2,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 55.67999999999999,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "healthcare",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "pharmacy"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "AA PHARMACY",
+        "ground_truth": "AA PHARMACY",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "29/01/2018",
+        "ground_truth": "29/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 46.2,
+        "ground_truth": "46.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.26,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+        "ground_truth": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "AA PHARMACY",
+    "date": "29/01/2018",
+    "address": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+    "total": 46.2,
+    "tax": 1.26,
+    "category": "healthcare",
+    "items": [
+      {
+        "name": "930602",
+        "quantity": 4.0,
+        "unit_price": 12.0,
+        "total": 48.0,
+        "valid": true,
+        "calculated_total": 48.0
+      },
+      {
+        "name": "IBUPROFEN FILM COATED TAB",
+        "quantity": 4.0,
+        "unit_price": 3.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      },
+      {
+        "name": "FEBRICOL - RX 10X10'S",
+        "quantity": 6.0,
+        "unit_price": 3.49,
+        "total": 20.94,
+        "valid": true,
+        "calculated_total": 20.94
+      },
+      {
+        "name": "NOFLUX TABLET",
+        "quantity": 6.0,
+        "unit_price": 3.49,
+        "total": 20.94,
+        "valid": true,
+        "calculated_total": 20.94
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 101.88
+  }
+}

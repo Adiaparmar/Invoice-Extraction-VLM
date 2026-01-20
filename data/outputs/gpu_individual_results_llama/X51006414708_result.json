@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51006414708.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "RESTORAN HWA MUI SUTERA SDN BHD",
+      "date": "29/04/2018",
+      "address": "50, JALAN SUTERA TANJUNG 5/4, TAMAN SUTERA UTAMA, 81300 SKUDAI, JOHOR",
+      "total": 91.5,
+      "tax": 5.18,
+      "category": "meals",
+      "items": [
+        {
+          "name": "BLACK PEPPER",
+          "quantity": 1,
+          "unit_price": 18.9,
+          "total": 18.9
+        },
+        {
+          "name": "CHEESY CHICKEN CHOP",
+          "quantity": 1,
+          "unit_price": 20.9,
+          "total": 20.9
+        },
+        {
+          "name": "GRILLED BLACK PEPPER KEN CHOP",
+          "quantity": 1,
+          "unit_price": 20.9,
+          "total": 20.9
+        },
+        {
+          "name": "FRIED KUEY TEOW",
+          "quantity": 1,
+          "unit_price": 9.0,
+          "total": 9.0
+        },
+        {
+          "name": "BUTTER & KAYA TOAST",
+          "quantity": 1,
+          "unit_price": 2.4,
+          "total": 2.4
+        },
+        {
+          "name": "TEA (B)",
+          "quantity": 1,
+          "unit_price": 3.3,
+          "total": 3.3
+        },
+        {
+          "name": "APPLE JUICE (ICE)",
+          "quantity": 1,
+          "unit_price": 8.8,
+          "total": 8.8
+        },
+        {
+          "name": "SOURSOP SMOOTHIES",
+          "quantity": 1,
+          "unit_price": 7.3,
+          "total": 7.3
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"RESTORAN HWA MUI SUTERA SDN BHD\", \"date\": \"29/04/2018\", \"address\": \"50, JALAN SUTERA TANJUNG 5/4, TAMAN SUTERA UTAMA, 81300 SKUDAI, JOHOR\", \"total\": 91.50, \"tax\": 5.18, \"category\": \"meals\", \"items\": [ { \"name\": \"BLACK PEPPER\", \"quantity\": 1, \"unit_price\": 18.90, \"total\": 18.90 }, { \"name\": \"CHEESY CHICKEN CHOP\", \"quantity\": 1, \"unit_price\": 20.90, \"total\": 20.90 }, { \"name\": \"GRILLED BLACK PEPPER KEN CHOP\", \"quantity\": 1, \"unit_price\": 20.90, \"total\": 20.90 }, { \"name\": \"FRIED KUEY TEOW\", \"quantity\": 1, \"unit_price\": 9.00, \"total\": 9.00 }, { \"name\": \"BUTTER & KAYA TOAST\", \"quantity\": 1, \"unit_price\": 2.40, \"total\": 2.40 }, { \"name\": \"TEA (B)\", \"quantity\": 1, \"unit_price\": 3.30, \"total\": 3.30 }, { \"name\": \"APPLE JUICE (ICE)\", \"quantity\": 1, \"unit_price\": 8.80, \"total\": 8.80 }, { \"name\": \"SOURSOP SMOOTHIES\", \"quantity\": 1, \"unit_price\": 7.30, \"total\": 7.30 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "BLACK PEPPER",
+        "quantity": 1.0,
+        "unit_price": 18.9,
+        "total": 18.9,
+        "valid": true,
+        "calculated_total": 18.9
+      },
+      {
+        "name": "CHEESY CHICKEN CHOP",
+        "quantity": 1.0,
+        "unit_price": 20.9,
+        "total": 20.9,
+        "valid": true,
+        "calculated_total": 20.9
+      },
+      {
+        "name": "GRILLED BLACK PEPPER KEN CHOP",
+        "quantity": 1.0,
+        "unit_price": 20.9,
+        "total": 20.9,
+        "valid": true,
+        "calculated_total": 20.9
+      },
+      {
+        "name": "FRIED KUEY TEOW",
+        "quantity": 1.0,
+        "unit_price": 9.0,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      },
+      {
+        "name": "BUTTER & KAYA TOAST",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "TEA (B)",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "APPLE JUICE (ICE)",
+        "quantity": 1.0,
+        "unit_price": 8.8,
+        "total": 8.8,
+        "valid": true,
+        "calculated_total": 8.8
+      },
+      {
+        "name": "SOURSOP SMOOTHIES",
+        "quantity": 1.0,
+        "unit_price": 7.3,
+        "total": 7.3,
+        "valid": true,
+        "calculated_total": 7.3
+      }
+    ],
+    "calculated_total": 91.5,
+    "invoice_total": 91.5,
+    "totals_match": true,
+    "item_count": 8,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.4210854715202004e-14,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTORAN HWA MUI SUTERA SDN BHD",
+        "ground_truth": "RESTORAN HWA MUI SUTERA SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "29/04/2018",
+        "ground_truth": "29/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 91.5,
+        "ground_truth": "91.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 5.18,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "50, JALAN SUTERA TANJUNG 5/4, TAMAN SUTERA UTAMA, 81300 SKUDAI, JOHOR",
+        "ground_truth": "50,JALAN SUTERA TANJUNG 5/4 TAMAN SUTERA UTAMA, 81300 SKUDAI ,JOHOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTORAN HWA MUI SUTERA SDN BHD",
+    "date": "29/04/2018",
+    "address": "50, JALAN SUTERA TANJUNG 5/4, TAMAN SUTERA UTAMA, 81300 SKUDAI, JOHOR",
+    "total": 91.5,
+    "tax": 5.18,
+    "category": "meals",
+    "items": [
+      {
+        "name": "BLACK PEPPER",
+        "quantity": 1.0,
+        "unit_price": 18.9,
+        "total": 18.9,
+        "valid": true,
+        "calculated_total": 18.9
+      },
+      {
+        "name": "CHEESY CHICKEN CHOP",
+        "quantity": 1.0,
+        "unit_price": 20.9,
+        "total": 20.9,
+        "valid": true,
+        "calculated_total": 20.9
+      },
+      {
+        "name": "GRILLED BLACK PEPPER KEN CHOP",
+        "quantity": 1.0,
+        "unit_price": 20.9,
+        "total": 20.9,
+        "valid": true,
+        "calculated_total": 20.9
+      },
+      {
+        "name": "FRIED KUEY TEOW",
+        "quantity": 1.0,
+        "unit_price": 9.0,
+        "total": 9.0,
+        "valid": true,
+        "calculated_total": 9.0
+      },
+      {
+        "name": "BUTTER & KAYA TOAST",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "TEA (B)",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "APPLE JUICE (ICE)",
+        "quantity": 1.0,
+        "unit_price": 8.8,
+        "total": 8.8,
+        "valid": true,
+        "calculated_total": 8.8
+      },
+      {
+        "name": "SOURSOP SMOOTHIES",
+        "quantity": 1.0,
+        "unit_price": 7.3,
+        "total": 7.3,
+        "valid": true,
+        "calculated_total": 7.3
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": true,
+    "calculated_total": 91.5
+  }
+}

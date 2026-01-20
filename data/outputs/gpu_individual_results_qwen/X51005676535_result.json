@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005676535.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "30/12/2017",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+      "total": "89.04",
+      "tax": "5.04",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CEMENT (50KG)",
+          "quantity": 10,
+          "unit_price": 5.3,
+          "total": 53.0
+        },
+        {
+          "name": "PASIR KASAR (BAG)",
+          "quantity": 12,
+          "unit_price": 7.42,
+          "total": 89.04
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"30/12/2017\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR\",\n  \"total\": \"89.04\",\n  \"tax\": \"5.04\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"CEMENT (50KG)\", \"quantity\": 10, \"unit_price\": 5.30, \"total\": 53.00},\n    {\"name\": \"PASIR KASAR (BAG)\", \"quantity\": 12, \"unit_price\": 7.42, \"total\": 89.04}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CEMENT (50KG)",
+        "quantity": 10.0,
+        "unit_price": 5.3,
+        "total": 53.0,
+        "valid": true,
+        "calculated_total": 53.0
+      },
+      {
+        "name": "PASIR KASAR (BAG)",
+        "quantity": 12.0,
+        "unit_price": 7.42,
+        "total": 89.04,
+        "valid": true,
+        "calculated_total": 89.04
+      }
+    ],
+    "calculated_total": 142.04,
+    "invoice_total": 89.04,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 53.000000000000014,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "30/12/2017",
+        "ground_truth": "30/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "89.04",
+        "ground_truth": "89.04",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "5.04",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "30/12/2017",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+    "total": "89.04",
+    "tax": "5.04",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CEMENT (50KG)",
+        "quantity": 10.0,
+        "unit_price": 5.3,
+        "total": 53.0,
+        "valid": true,
+        "calculated_total": 53.0
+      },
+      {
+        "name": "PASIR KASAR (BAG)",
+        "quantity": 12.0,
+        "unit_price": 7.42,
+        "total": 89.04,
+        "valid": true,
+        "calculated_total": 89.04
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 142.04
+  }
+}

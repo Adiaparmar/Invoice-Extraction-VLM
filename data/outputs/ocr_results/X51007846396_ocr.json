@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846396.jpg",
+  "image_name": "X51007846396.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "24/06/2018",
+      "total": null,
+      "tax": null,
+      "company": "A06101",
+      "address": "6 Y 4 - A06101 Gerbang Alaf Restaurants Sdn Bhd * (65351-M) Licensee of McDonald's Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39"
+    },
+    "full_text_length": 568
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": "A06101",
+        "gt_similarity": 17,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "24/06/2018",
+        "ocr_value": "24/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.35",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR",
+        "ocr_value": "6 Y 4 - A06101 Gerbang Alaf Restaurants Sdn Bhd * (65351-M) Licensee of McDonald's Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39",
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 1,
+      "avg_similarity": 36.8
+    }
+  },
+  "errors": []
+}

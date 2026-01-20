@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51007846321.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "CHEF HENRY RIBS HOUSE",
+      "date": "05/06/2018",
+      "address": "4, Jalan Kebudayaan 1 Taman Universiti 81300, Skudai",
+      "total": 103.85,
+      "tax": 0.0,
+      "category": "meals",
+      "items": [
+        {
+          "name": "CHICKEN Black Pepper Sauce",
+          "quantity": 1,
+          "unit_price": 37.6,
+          "total": 37.6
+        },
+        {
+          "name": "Chic PASTA w Tomato",
+          "quantity": 1,
+          "unit_price": 14.8,
+          "total": 14.8
+        },
+        {
+          "name": "GREEN TEA",
+          "quantity": 1,
+          "unit_price": 4.8,
+          "total": 4.8
+        },
+        {
+          "name": "LEMON TEA",
+          "quantity": 1,
+          "unit_price": 5.8,
+          "total": 5.8
+        },
+        {
+          "name": "Mashed Potato",
+          "quantity": 1,
+          "unit_price": 5.0,
+          "total": 5.0
+        },
+        {
+          "name": "MIXED COMBO",
+          "quantity": 1,
+          "unit_price": 36.8,
+          "total": 36.8
+        },
+        {
+          "name": "MOJITO",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        },
+        {
+          "name": "Seafood PASTA w 0/0il-LESS SPICY",
+          "quantity": 1,
+          "unit_price": 15.8,
+          "total": 15.8
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"CHEF HENRY RIBS HOUSE\", \"date\": \"05/06/2018\", \"address\": \"4, Jalan Kebudayaan 1 Taman Universiti 81300, Skudai\", \"total\": 103.85, \"tax\": 0.00, \"category\": \"meals\", \"items\": [ { \"name\": \"CHICKEN Black Pepper Sauce\", \"quantity\": 1, \"unit_price\": 37.60, \"total\": 37.60 }, { \"name\": \"Chic PASTA w Tomato\", \"quantity\": 1, \"unit_price\": 14.80, \"total\": 14.80 }, { \"name\": \"GREEN TEA\", \"quantity\": 1, \"unit_price\": 4.80, \"total\": 4.80 }, { \"name\": \"LEMON TEA\", \"quantity\": 1, \"unit_price\": 5.80, \"total\": 5.80 }, { \"name\": \"Mashed Potato\", \"quantity\": 1, \"unit_price\": 5.00, \"total\": 5.00 }, { \"name\": \"MIXED COMBO\", \"quantity\": 1, \"unit_price\": 36.80, \"total\": 36.80 }, { \"name\": \"MOJITO\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 }, { \"name\": \"Seafood PASTA w 0/0il-LESS SPICY\", \"quantity\": 1, \"unit_price\": 15.80, \"total\": 15.80 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CHICKEN Black Pepper Sauce",
+        "quantity": 1.0,
+        "unit_price": 37.6,
+        "total": 37.6,
+        "valid": true,
+        "calculated_total": 37.6
+      },
+      {
+        "name": "Chic PASTA w Tomato",
+        "quantity": 1.0,
+        "unit_price": 14.8,
+        "total": 14.8,
+        "valid": true,
+        "calculated_total": 14.8
+      },
+      {
+        "name": "GREEN TEA",
+        "quantity": 1.0,
+        "unit_price": 4.8,
+        "total": 4.8,
+        "valid": true,
+        "calculated_total": 4.8
+      },
+      {
+        "name": "LEMON TEA",
+        "quantity": 1.0,
+        "unit_price": 5.8,
+        "total": 5.8,
+        "valid": true,
+        "calculated_total": 5.8
+      },
+      {
+        "name": "Mashed Potato",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      },
+      {
+        "name": "MIXED COMBO",
+        "quantity": 1.0,
+        "unit_price": 36.8,
+        "total": 36.8,
+        "valid": true,
+        "calculated_total": 36.8
+      },
+      {
+        "name": "MOJITO",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Seafood PASTA w 0/0il-LESS SPICY",
+        "quantity": 1.0,
+        "unit_price": 15.8,
+        "total": 15.8,
+        "valid": true,
+        "calculated_total": 15.8
+      }
+    ],
+    "calculated_total": 120.6,
+    "invoice_total": 103.85,
+    "totals_match": false,
+    "item_count": 8,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 16.75,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "CHEF HENRY RIBS HOUSE",
+        "ground_truth": "CHEF HENRY RIBS HOUSE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "05/06/2018",
+        "ground_truth": "05/06/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 103.85,
+        "ground_truth": "103.85",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "4, Jalan Kebudayaan 1 Taman Universiti 81300, Skudai",
+        "ground_truth": "4, JALAN KEBUDAYAAN 1 TAMAN UNIVERSITI 81300, SKUDAI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "CHEF HENRY RIBS HOUSE",
+    "date": "05/06/2018",
+    "address": "4, Jalan Kebudayaan 1 Taman Universiti 81300, Skudai",
+    "total": 103.85,
+    "tax": 0.0,
+    "category": "meals",
+    "items": [
+      {
+        "name": "CHICKEN Black Pepper Sauce",
+        "quantity": 1.0,
+        "unit_price": 37.6,
+        "total": 37.6,
+        "valid": true,
+        "calculated_total": 37.6
+      },
+      {
+        "name": "Chic PASTA w Tomato",
+        "quantity": 1.0,
+        "unit_price": 14.8,
+        "total": 14.8,
+        "valid": true,
+        "calculated_total": 14.8
+      },
+      {
+        "name": "GREEN TEA",
+        "quantity": 1.0,
+        "unit_price": 4.8,
+        "total": 4.8,
+        "valid": true,
+        "calculated_total": 4.8
+      },
+      {
+        "name": "LEMON TEA",
+        "quantity": 1.0,
+        "unit_price": 5.8,
+        "total": 5.8,
+        "valid": true,
+        "calculated_total": 5.8
+      },
+      {
+        "name": "Mashed Potato",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      },
+      {
+        "name": "MIXED COMBO",
+        "quantity": 1.0,
+        "unit_price": 36.8,
+        "total": 36.8,
+        "valid": true,
+        "calculated_total": 36.8
+      },
+      {
+        "name": "MOJITO",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      },
+      {
+        "name": "Seafood PASTA w 0/0il-LESS SPICY",
+        "quantity": 1.0,
+        "unit_price": 15.8,
+        "total": 15.8,
+        "valid": true,
+        "calculated_total": 15.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": false,
+    "calculated_total": 120.6
+  }
+}

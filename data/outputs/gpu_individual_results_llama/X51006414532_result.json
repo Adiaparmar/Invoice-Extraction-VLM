@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51006414532.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "The GeoVenture (Freedom Optimum Sdn Bhd)",
+      "date": "06/04/2018",
+      "address": "C1 Seafront, Berjaya Waterfront Complex, B8 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor.",
+      "total": 98.0,
+      "tax": 5.54,
+      "category": "meals",
+      "items": [
+        {
+          "name": "Special TG Tower 01",
+          "quantity": 1,
+          "unit_price": 75.47,
+          "total": 75.47
+        },
+        {
+          "name": "Iced Cafe Latte",
+          "quantity": 1,
+          "unit_price": 8.58,
+          "total": 8.58
+        },
+        {
+          "name": "BNA22",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"The GeoVenture (Freedom Optimum Sdn Bhd)\", \"date\": \"06/04/2018\", \"address\": \"C1 Seafront, Berjaya Waterfront Complex, B8 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor.\", \"total\": 98.00, \"tax\": 5.54, \"category\": \"meals\", \"items\": [ { \"name\": \"Special TG Tower 01\", \"quantity\": 1, \"unit_price\": 75.47, \"total\": 75.47 }, { \"name\": \"Iced Cafe Latte\", \"quantity\": 1, \"unit_price\": 8.58, \"total\": 8.58 }, { \"name\": \"BNA22\", \"quantity\": 1, \"unit_price\": 0.0, \"total\": 0.0 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Special TG Tower 01",
+        "quantity": 1.0,
+        "unit_price": 75.47,
+        "total": 75.47,
+        "valid": true,
+        "calculated_total": 75.47
+      },
+      {
+        "name": "Iced Cafe Latte",
+        "quantity": 1.0,
+        "unit_price": 8.58,
+        "total": 8.58,
+        "valid": true,
+        "calculated_total": 8.58
+      },
+      {
+        "name": "BNA22",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 84.05,
+    "invoice_total": 98.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 13.950000000000003,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "The GeoVenture (Freedom Optimum Sdn Bhd)",
+        "ground_truth": "FREEDOM OPTIMUM SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/04/2018",
+        "ground_truth": "6/4/2018",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 98.0,
+        "ground_truth": "98.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 5.54,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "C1 Seafront, Berjaya Waterfront Complex, B8 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor.",
+        "ground_truth": "C1 SEAFRONT, BER JAYA WATERFRONT COMPLEX, 88 JALAN IBRAHIM SULTAN, STULANG LAUT 80300, JOHOR BAHRU, JOHOR.",
+        "ocr_value": null,
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "The GeoVenture (Freedom Optimum Sdn Bhd)",
+    "date": "06/04/2018",
+    "address": "C1 Seafront, Berjaya Waterfront Complex, B8 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor.",
+    "total": 98.0,
+    "tax": 5.54,
+    "category": "meals",
+    "items": [
+      {
+        "name": "Special TG Tower 01",
+        "quantity": 1.0,
+        "unit_price": 75.47,
+        "total": 75.47,
+        "valid": true,
+        "calculated_total": 75.47
+      },
+      {
+        "name": "Iced Cafe Latte",
+        "quantity": 1.0,
+        "unit_price": 8.58,
+        "total": 8.58,
+        "valid": true,
+        "calculated_total": 8.58
+      },
+      {
+        "name": "BNA22",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 84.05
+  }
+}

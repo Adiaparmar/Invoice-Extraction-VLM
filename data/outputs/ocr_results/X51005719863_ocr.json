@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719863.jpg",
+  "image_name": "X51005719863.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 50,
+    "extracted_fields": {
+      "date": "12-01-2018",
+      "total": "73.00",
+      "tax": null,
+      "company": "SEN LEE HEONG RESTAURANT",
+      "address": "0.(002083199-T) GST ID N0(001115316224) G-0-1,M.AVENUE NO.1,JLN 1/38A, SEGAMBUT BAHAGIA"
+    },
+    "full_text_length": 488
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SEN LEE HEONG RESTAURANT",
+        "ocr_value": "SEN LEE HEONG RESTAURANT",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "12-01-2018",
+        "ocr_value": "12-01-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "77.40",
+        "ocr_value": "73.00",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "G-0-1 ,M.AVENUE NO.1 ,JLN 1/38A, SEGAMBUT BAHAGIA,51200, K.LUMPUL",
+        "ocr_value": "0.(002083199-T) GST ID N0(001115316224) G-0-1,M.AVENUE NO.1,JLN 1/38A, SEGAMBUT BAHAGIA",
+        "gt_similarity": 84,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 68.8
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006620182.jpg",
+  "image_name": "X51006620182.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 54,
+    "extracted_fields": {
+      "date": "08/05/2016",
+      "total": "70.50",
+      "tax": null,
+      "company": "Win Soon Cafe",
+      "address": "1164418D ) ( GST NO : 001400385536 ) No.35, Ground Floor Jln Metro Perdana Barat 1 Taman Usahawan Kepong 52100 KL TEL : 03-6242 7258 [ TAX INVOICE ] TABLE : 04 INV N0: WINS09/00010042 CaShIER: 66 INV DT: 08/05/2016 12:08:00 PM RM QTY ITEM AMOUNT 7 *021 16.90 SR LING FISH HEAD MEEHOON ~ 10.90 SR COMBO SET - 502 11.90 SR T.YAM FISH PASTE M/HOON - 601C 4.90 SR WHITE COFFEE-COLD - *029 25.90 SR F.PRAWN&LING F.HEAD MHOON 5 SUB TOTAL 70.50 SV Charge 5% 3.55 GST S.RATE 6% 4.45 78.50 NET TOTAL 100.00 CASH 21.50 CHANGE Tax Summary Amount Tax SR GST S.RATE 74.05 4.45 THANK YOU, PLEASE COME AGAIN"
+    },
+    "full_text_length": 653
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PACIFIC ASIAN FOOD DELIGHTS S/B",
+        "ocr_value": "Win Soon Cafe",
+        "gt_similarity": 54,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "08/05/2016",
+        "ocr_value": "08/05/2016",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "78.50",
+        "ocr_value": "70.50",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.35,GROUND FLOOR JLN METRO PERDANA BARAT 1 TAMAN USAHAWAN KEPONG 52100 KL",
+        "ocr_value": "1164418D ) ( GST NO : 001400385536 ) No.35, Ground Floor Jln Metro Perdana Barat 1 Taman Usahawan Kepong 52100 KL TEL : 03-6242 7258 [ TAX INVOICE ] TABLE : 04 INV N0: WINS09/00010042 CaShIER: 66 INV DT: 08/05/2016 12:08:00 PM RM QTY ITEM AMOUNT 7 *021 16.90 SR LING FISH HEAD MEEHOON ~ 10.90 SR COMBO SET - 502 11.90 SR T.YAM FISH PASTE M/HOON - 601C 4.90 SR WHITE COFFEE-COLD - *029 25.90 SR F.PRAWN&LING F.HEAD MHOON 5 SUB TOTAL 70.50 SV Charge 5% 3.55 GST S.RATE 6% 4.45 78.50 NET TOTAL 100.00 CASH 21.50 CHANGE Tax Summary Amount Tax SR GST S.RATE 74.05 4.45 THANK YOU, PLEASE COME AGAIN",
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 66.6
+    }
+  },
+  "errors": []
+}

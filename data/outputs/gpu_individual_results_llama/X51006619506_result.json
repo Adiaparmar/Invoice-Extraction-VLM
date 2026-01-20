@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006619506.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+      "date": "24/12/2016",
+      "address": "NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+      "total": 24.1,
+      "tax": 1.43,
+      "category": "retail",
+      "items": [
+        {
+          "name": "VT JIN PLAN",
+          "quantity": 1,
+          "unit_price": 3.0,
+          "total": 3.0
+        },
+        {
+          "name": "TIAN QI",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        },
+        {
+          "name": "GARDENIA CR-CHOCLT",
+          "quantity": 1,
+          "unit_price": 0.83,
+          "total": 0.83
+        },
+        {
+          "name": "MASSIMO DUE-COFFEE",
+          "quantity": 1,
+          "unit_price": 0.83,
+          "total": 0.83
+        },
+        {
+          "name": "MASSIMO DUE-COFFEE",
+          "quantity": 1,
+          "unit_price": 0.83,
+          "total": 0.83
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"KEDAI UBAT & RUNCIT HONG NING SDN. BHD.\", \"date\": \"24/12/2016\", \"address\": \"NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR\", \"total\": 24.10, \"tax\": 1.43, \"category\": \"retail\", \"items\": [ { \"name\": \"VT JIN PLAN\", \"quantity\": 1, \"unit_price\": 3.00, \"total\": 3.00 }, { \"name\": \"TIAN QI\", \"quantity\": 1, \"unit_price\": 20.00, \"total\": 20.00 }, { \"name\": \"GARDENIA CR-CHOCLT\", \"quantity\": 1, \"unit_price\": 0.83, \"total\": 0.83 }, { \"name\": \"MASSIMO DUE-COFFEE\", \"quantity\": 1, \"unit_price\": 0.83, \"total\": 0.83 }, { \"name\": \"MASSIMO DUE-COFFEE\", \"quantity\": 1, \"unit_price\": 0.83, \"total\": 0.83 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "VT JIN PLAN",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "TIAN QI",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "GARDENIA CR-CHOCLT",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      },
+      {
+        "name": "MASSIMO DUE-COFFEE",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      },
+      {
+        "name": "MASSIMO DUE-COFFEE",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      }
+    ],
+    "calculated_total": 25.49,
+    "invoice_total": 24.1,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.3899999999999935,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ground_truth": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "24/12/2016",
+        "ground_truth": "24/12/16",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 24.1,
+        "ground_truth": "25.55",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.43,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+        "ground_truth": "NO.8,JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 67.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+    "date": "24/12/2016",
+    "address": "NO.8, JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+    "total": 24.1,
+    "tax": 1.43,
+    "category": "retail",
+    "items": [
+      {
+        "name": "VT JIN PLAN",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "TIAN QI",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "GARDENIA CR-CHOCLT",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      },
+      {
+        "name": "MASSIMO DUE-COFFEE",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      },
+      {
+        "name": "MASSIMO DUE-COFFEE",
+        "quantity": 1.0,
+        "unit_price": 0.83,
+        "total": 0.83,
+        "valid": true,
+        "calculated_total": 0.83
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 25.49
+  }
+}

@@ -1,0 +1,66 @@
+================================================================================
+EDGE CASE PERFORMANCE REPORT
+================================================================================
+
+OVERALL SUMMARY
+--------------------------------------------------------------------------------
+Total Edge Case Images: 130
+Successful Extractions: 102
+Failed Extractions: 28
+Overall Success Rate: 78.46%
+
+
+PERFORMANCE BY EDGE CASE TYPE
+--------------------------------------------------------------------------------
+
+Edge Case                 Total    Success    Failed   Rate       Field Acc   
+--------------------------------------------------------------------------------
+Blurry                    20       20         0        100.00   % 100.00     %
+Low Contrast              20       20         0        100.00   % 100.00     %
+Noisy                     20       12         8        60.00    % 100.00     %
+Rotated                   10       10         0        100.00   % 100.00     %
+Watermarked               10       10         0        100.00   % 100.00     %
+Dark/Underexposed         10       10         0        100.00   % 100.00     %
+Overexposed               10       10         0        100.00   % 100.00     %
+Compressed                10       10         0        100.00   % 100.00     %
+Partial Crop              10       0          10       0.00     % 0.00       %
+Skewed/Distorted          10       0          10       0.00     % 0.00       %
+
+
+MOST CHALLENGING EDGE CASES
+--------------------------------------------------------------------------------
+
+1. Partial Crop              Success: 0.00% Failure: 100.00% Severity: High
+2. Skewed/Distorted          Success: 0.00% Failure: 100.00% Severity: High
+3. Noisy                     Success: 60.00% Failure: 40.00% Severity: Medium
+4. Blurry                    Success: 100.00% Failure: 0.00% Severity: Low
+5. Low Contrast              Success: 100.00% Failure: 0.00% Severity: Low
+
+
+ROBUSTNESS ANALYSIS
+--------------------------------------------------------------------------------
+
+High Severity Cases (Success < 50%): 2
+Medium Severity Cases (50% ≤ Success < 80%): 1
+Low Severity Cases (Success ≥ 80%): 7
+
+
+Critical Issues:
+  - Partial Crop: 0.00% success rate
+  - Skewed/Distorted: 0.00% success rate
+
+
+RECOMMENDATIONS
+--------------------------------------------------------------------------------
+
+1. CRITICAL: Address high-severity edge cases:
+   - Partial Crop: Consider preprocessing or manual review
+   - Skewed/Distorted: Consider preprocessing or manual review
+
+2. MEDIUM PRIORITY: Improve handling of:
+   - Noisy: May benefit from image enhancement
+
+3. GENERAL: Consider implementing:
+   - Image quality detection and warnings
+   - Preprocessing pipeline for low-quality images
+   - Confidence-based flagging for manual review

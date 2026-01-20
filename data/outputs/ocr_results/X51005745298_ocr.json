@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005745298.jpg",
+  "image_name": "X51005745298.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 33,
+    "extracted_fields": {
+      "date": "31-03-18",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (S19537-X)",
+      "address": "1317-TRILLIUM SG BESI GST ID. NO : 000181747712 INVOICE NO : 18353/102/T0311 04:06PM 570842 31-03-18 503 100 PLUS CAN 32SML (ICE RM1.49 s 501 MALTA CAN 320ML (ICE) RM2.50s Total Sales (Inclusive GST) RM 3.99 Rounding Hdjustment RM .01 RoundingRM 4 4.00 CASH RM 10.00 CHANGE RM 6.00 GST Summary Amount(RM) Tax(RM) s = 6% 3.77 .22 Thank You. Please come again Keep the invoice for applicable returns"
+    },
+    "full_text_length": 491
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (S19537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31-03-18",
+        "ocr_value": "31-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "4.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317-TRILLIUM SG BESI",
+        "ocr_value": "1317-TRILLIUM SG BESI GST ID. NO : 000181747712 INVOICE NO : 18353/102/T0311 04:06PM 570842 31-03-18 503 100 PLUS CAN 32SML (ICE RM1.49 s 501 MALTA CAN 320ML (ICE) RM2.50s Total Sales (Inclusive GST) RM 3.99 Rounding Hdjustment RM .01 RoundingRM 4 4.00 CASH RM 10.00 CHANGE RM 6.00 GST Summary Amount(RM) Tax(RM) s = 6% 3.77 .22 Thank You. Please come again Keep the invoice for applicable returns",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.2
+    }
+  },
+  "errors": []
+}

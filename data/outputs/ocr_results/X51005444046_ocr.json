@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005444046.jpg",
+  "image_name": "X51005444046.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 66,
+    "extracted_fields": {
+      "date": "25/03/18",
+      "total": "66.15",
+      "tax": null,
+      "company": "STAR GROCER SDN BHD (1171881-W)",
+      "address": "55100 Kuala Lumpur (GST REG NO: 000915943424) Tax Invoices Tax Invoice : [ DSP05201803250022 25/03/18 Cashier : Raja Nur 13:43:11 CARROT S/M 500GM CH (PKT) 1800001501 1.59*8 12.72 Z. JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG 200033100148002149 6.92-0.214 1.48 Z MANGO HONEY (SUSU) (KG) 200010800259005280 4.91*0.528 2.59 Z PINEAPPLE LOCAL 1S 1810064501 8.60*2 17.20 Z TIMUN JEPUN (JAPANESE CUCUMBER) KG 200017100108008367 1.29*0.837 1.08 Z US GREEN APPLE (175) 10S 1810078202 7.50*1 7.50 Z VALENCIA SA (105) 8S 1810061602 5.90*4 23.60 Z Item 7 Total with GST @ 6% 66.17 Qty 18 Rounding -0.02 Total Saving 0.00 Total 66.15 Tender Cash 67.00 Change 0.85 GST Analysis Goods Tax Amount S = 6% 0.00 0.00 Z = 0% 66.17 0.00 Consider PTS: 66"
+    },
+    "full_text_length": 802
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "STAR GROCER SDN BHD",
+        "ocr_value": "STAR GROCER SDN BHD (1171881-W)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25/03/18",
+        "ocr_value": "25/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "66.15",
+        "ocr_value": "66.15",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 4, DESA PANDAN, OFF KAMPONG PANDAN, 55100 KUALA LUMPUR",
+        "ocr_value": "55100 Kuala Lumpur (GST REG NO: 000915943424) Tax Invoices Tax Invoice : [ DSP05201803250022 25/03/18 Cashier : Raja Nur 13:43:11 CARROT S/M 500GM CH (PKT) 1800001501 1.59*8 12.72 Z. JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG 200033100148002149 6.92-0.214 1.48 Z MANGO HONEY (SUSU) (KG) 200010800259005280 4.91*0.528 2.59 Z PINEAPPLE LOCAL 1S 1810064501 8.60*2 17.20 Z TIMUN JEPUN (JAPANESE CUCUMBER) KG 200017100108008367 1.29*0.837 1.08 Z US GREEN APPLE (175) 10S 1810078202 7.50*1 7.50 Z VALENCIA SA (105) 8S 1810061602 5.90*4 23.60 Z Item 7 Total with GST @ 6% 66.17 Qty 18 Rounding -0.02 Total Saving 0.00 Total 66.15 Tender Cash 67.00 Change 0.85 GST Analysis Goods Tax Amount S = 6% 0.00 0.00 Z = 0% 66.17 0.00 Consider PTS: 66",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

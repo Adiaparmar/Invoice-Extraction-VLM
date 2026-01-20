@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006008092.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Popular Book Co. (M) Sdn Bhd",
+      "date": "06/03/18",
+      "address": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+      "total": 30.7,
+      "tax": 1.74,
+      "category": "retail",
+      "items": [
+        {
+          "name": "No Plastic Bag Campaign",
+          "quantity": 1,
+          "unit_price": 0.2,
+          "total": 0.2
+        },
+        {
+          "name": "70g P. Copy 450's",
+          "quantity": 1,
+          "unit_price": 13.69,
+          "total": 13.69
+        },
+        {
+          "name": "PB 0/Tape 48x40x45BX3",
+          "quantity": 2,
+          "unit_price": 15.98,
+          "total": 15.98
+        },
+        {
+          "name": "Stat-Buy 2eRM 12",
+          "quantity": 1,
+          "unit_price": -3.98,
+          "total": -3.98
+        },
+        {
+          "name": "PB S/Tape 18x40 4IN1",
+          "quantity": 1,
+          "unit_price": 5.99,
+          "total": 5.99
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Popular Book Co. (M) Sdn Bhd\", \"date\": \"06/03/18\", \"address\": \"No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia\", \"total\": 30.70, \"tax\": 1.74, \"category\": \"retail\", \"items\": [ { \"name\": \"No Plastic Bag Campaign\", \"quantity\": 1, \"unit_price\": 0.20, \"total\": 0.20 }, { \"name\": \"70g P. Copy 450's\", \"quantity\": 1, \"unit_price\": 13.69, \"total\": 13.69 }, { \"name\": \"PB 0/Tape 48x40x45BX3\", \"quantity\": 2, \"unit_price\": 15.98, \"total\": 15.98 }, { \"name\": \"Stat-Buy 2eRM 12\", \"quantity\": 1, \"unit_price\": -3.98, \"total\": -3.98 }, { \"name\": \"PB S/Tape 18x40 4IN1\", \"quantity\": 1, \"unit_price\": 5.99, \"total\": 5.99 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "No Plastic Bag Campaign",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "70g P. Copy 450's",
+        "quantity": 1.0,
+        "unit_price": 13.69,
+        "total": 13.69,
+        "valid": true,
+        "calculated_total": 13.69
+      },
+      {
+        "name": "PB 0/Tape 48x40x45BX3",
+        "quantity": 2.0,
+        "unit_price": 15.98,
+        "total": 15.98,
+        "valid": false,
+        "calculated_total": 31.96
+      },
+      {
+        "name": "Stat-Buy 2eRM 12",
+        "quantity": 1.0,
+        "unit_price": -3.98,
+        "total": -3.98,
+        "valid": true,
+        "calculated_total": -3.98
+      },
+      {
+        "name": "PB S/Tape 18x40 4IN1",
+        "quantity": 1.0,
+        "unit_price": 5.99,
+        "total": 5.99,
+        "valid": true,
+        "calculated_total": 5.99
+      }
+    ],
+    "calculated_total": 31.88,
+    "invoice_total": 30.7,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.1799999999999962,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Popular Book Co. (M) Sdn Bhd",
+        "ground_truth": "POPULAR BOOK CO. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/03/18",
+        "ground_truth": "06/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 30.7,
+        "ground_truth": "30.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.74,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+        "ground_truth": "NO 8, JALAN 7/118B, DESA TUN RAZAK 56000 KUALA LUMPUR, MALAYSIA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Popular Book Co. (M) Sdn Bhd",
+    "date": "06/03/18",
+    "address": "No 8, Jalan 7/118B, Desa Tun Razak 56000 Kuala Lumpur, Malaysia",
+    "total": 30.7,
+    "tax": 1.74,
+    "category": "retail",
+    "items": [
+      {
+        "name": "No Plastic Bag Campaign",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "70g P. Copy 450's",
+        "quantity": 1.0,
+        "unit_price": 13.69,
+        "total": 13.69,
+        "valid": true,
+        "calculated_total": 13.69
+      },
+      {
+        "name": "PB 0/Tape 48x40x45BX3",
+        "quantity": 2.0,
+        "unit_price": 15.98,
+        "total": 15.98,
+        "valid": false,
+        "calculated_total": 31.96
+      },
+      {
+        "name": "Stat-Buy 2eRM 12",
+        "quantity": 1.0,
+        "unit_price": -3.98,
+        "total": -3.98,
+        "valid": true,
+        "calculated_total": -3.98
+      },
+      {
+        "name": "PB S/Tape 18x40 4IN1",
+        "quantity": 1.0,
+        "unit_price": 5.99,
+        "total": 5.99,
+        "valid": true,
+        "calculated_total": 5.99
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 31.88
+  }
+}

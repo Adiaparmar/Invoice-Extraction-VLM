@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846268.jpg",
+  "image_name": "X51007846268.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 74,
+    "extracted_fields": {
+      "date": null,
+      "total": "10.35",
+      "tax": null,
+      "company": "~",
+      "address": "18060202170385 Qty Total Item SR I00100000053- Herbal Tea (Iced) RM1.88 RM1.88 1 + SR I00100000031- 3 Vege RM4.15 RM4.15 1 \"\" SR I00100000171-Meat Dish RM2.83 RM2.83 1 SR l00100000170- Imported Veggies RM1.50 RM1.50 1 Total Amount: RM10.36 GST @0%: RM0.00 Rounding: -RM0.01 Nett Total: RM10.35 ′ Amount Payment Mode CASH RM10.35 Change RM0.00 Amount(RM) Tax(RM) GST Summary 10 36 0.00 SR = GST @0% GST REG #000656195584 * BAR WANG RICE@PERMAS JAYA Thank You & Come Again! π Like and Follow Us on Facebook! C Facebook.com/BarWangRice 0 - t 4 . - . ; - 8 4"
+    },
+    "full_text_length": 733
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "ocr_value": "~",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02 JUN 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM10.35",
+        "ocr_value": "10.35",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+        "ocr_value": "18060202170385 Qty Total Item SR I00100000053- Herbal Tea (Iced) RM1.88 RM1.88 1 + SR I00100000031- 3 Vege RM4.15 RM4.15 1 \"\" SR I00100000171-Meat Dish RM2.83 RM2.83 1 SR l00100000170- Imported Veggies RM1.50 RM1.50 1 Total Amount: RM10.36 GST @0%: RM0.00 Rounding: -RM0.01 Nett Total: RM10.35 ′ Amount Payment Mode CASH RM10.35 Change RM0.00 Amount(RM) Tax(RM) GST Summary 10 36 0.00 SR = GST @0% GST REG #000656195584 * BAR WANG RICE@PERMAS JAYA Thank You & Come Again! π Like and Follow Us on Facebook! C Facebook.com/BarWangRice 0 - t 4 . - . ; - 8 4",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 27.2
+    }
+  },
+  "errors": []
+}

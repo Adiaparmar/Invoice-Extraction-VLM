@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005724622.jpg",
+  "image_name": "X51005724622.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 79,
+    "extracted_fields": {
+      "date": "07/03/2018",
+      "total": "86.00",
+      "tax": "5.16",
+      "company": "0o0047",
+      "address": "0o0047 KEDAI PAPAN YEW CHUAN (0005583085-K) LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR TEL : 03-87686092 FAX : 03-87686092 GST ID : 000781500416 TAX INVOICE Bill To : SUCI ALAM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGKIL SELANGOR 017-6057770 Doc No. : CS00010562 Date: 07/03/2018 Cashier : USER Time: :08:31:00 Salesperson Ref.: (GST) (GST) Item Qty S/Price S/Price Amount Tax 101870 1 65.00 68.90 68.90 SR PASIR HALUS (D) 100160 7 3.00 3.18 22.26 SR KAPUR AIR (A1) Total Qty: 8 91.16 Total Sales (Excluding GST): 86.00 Discount: 0.00 Total GST : 5.16 Rounding 0.00 Total Sales (Inclusive of GsT) : 91.16 CASH : 91.16 Change : 0.00 GST SUMMARY Tax Code % Amt(RM) Tax(RM) SR 6 86.00 5.16 Total : 86.00 5.16 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 773
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI PAPAN YEW CHUAN",
+        "ocr_value": "0o0047",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "07/03/2018",
+        "ocr_value": "07/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "91.16",
+        "ocr_value": "86.00",
+        "gt_similarity": 20,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "5.16",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+        "ocr_value": "0o0047 KEDAI PAPAN YEW CHUAN (0005583085-K) LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR TEL : 03-87686092 FAX : 03-87686092 GST ID : 000781500416 TAX INVOICE Bill To : SUCI ALAM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGKIL SELANGOR 017-6057770 Doc No. : CS00010562 Date: 07/03/2018 Cashier : USER Time: :08:31:00 Salesperson Ref.: (GST) (GST) Item Qty S/Price S/Price Amount Tax 101870 1 65.00 68.90 68.90 SR PASIR HALUS (D) 100160 7 3.00 3.18 22.26 SR KAPUR AIR (A1) Total Qty: 8 91.16 Total Sales (Excluding GST): 86.00 Discount: 0.00 Total GST : 5.16 Rounding 0.00 Total Sales (Inclusive of GsT) : 91.16 CASH : 91.16 Change : 0.00 GST SUMMARY Tax Code % Amt(RM) Tax(RM) SR 6 86.00 5.16 Total : 86.00 5.16 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 43.6
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619338.jpg",
+  "image_name": "X51006619338.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 24,
+    "extracted_fields": {
+      "date": "31-01-16",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (519537-X)",
+      "address": "4 JALAN KAPAR, MUKIH KAPAR 42100 KLANG, SELANGOR 1320-TMN BATU GST IO. NO : 000181747712 INVOICE NO : 17563/102/T0224 01:43PH 559843 31-01-16 2838 YONGCHUN LOKAM MANDARI RN262. 20 z @19 X RM 13.80 Total Sales (Inclusive GST) RM 262.20 CREDIT RM 262.20 CHANGE RM .00 GST Summary Amount(RM) Tax(RM) 2 = 0% 262.20 .00 Thank You. Please come again Keep the invoice for applicable returns"
+    },
+    "full_text_length": 434
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (519537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31-01-16",
+        "ocr_value": "31-01-16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "262.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1320-TMN BATU",
+        "ocr_value": "4 JALAN KAPAR, MUKIH KAPAR 42100 KLANG, SELANGOR 1320-TMN BATU GST IO. NO : 000181747712 INVOICE NO : 17563/102/T0224 01:43PH 559843 31-01-16 2838 YONGCHUN LOKAM MANDARI RN262. 20 z @19 X RM 13.80 Total Sales (Inclusive GST) RM 262.20 CREDIT RM 262.20 CHANGE RM .00 GST Summary Amount(RM) Tax(RM) 2 = 0% 262.20 .00 Thank You. Please come again Keep the invoice for applicable returns",
+        "gt_similarity": 69,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 53.8
+    }
+  },
+  "errors": []
+}

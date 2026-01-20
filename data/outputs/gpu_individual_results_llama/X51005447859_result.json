@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005447859.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "PASARAYA BORONG PINTAR SDN BHD",
+      "date": "14/02/2018",
+      "address": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+      "total": 10.0,
+      "tax": 0.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "100PLUS LIME 325ML",
+          "quantity": 1,
+          "unit_price": 1.45,
+          "total": 1.45
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"PASARAYA BORONG PINTAR SDN BHD\",\n  \"date\": \"14/02/2018\",\n  \"address\": \"NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI\",\n  \"total\": 10.00,\n  \"tax\": 0.00,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"100PLUS LIME 325ML\",\n      \"quantity\": 1,\n      \"unit_price\": 1.45,\n      \"total\": 1.45\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "100PLUS LIME 325ML",
+        "quantity": 1.0,
+        "unit_price": 1.45,
+        "total": 1.45,
+        "valid": true,
+        "calculated_total": 1.45
+      }
+    ],
+    "calculated_total": 1.45,
+    "invoice_total": 10.0,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 8.55,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PASARAYA BORONG PINTAR SDN BHD",
+        "ground_truth": "PASARAYA BORONG PINTAR SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "14/02/2018",
+        "ground_truth": "14/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 10.0,
+        "ground_truth": "1.45",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ground_truth": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "14/02/2018",
+    "address": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+    "total": 10.0,
+    "tax": 0.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "100PLUS LIME 325ML",
+        "quantity": 1.0,
+        "unit_price": 1.45,
+        "total": 1.45,
+        "valid": true,
+        "calculated_total": 1.45
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 1.45
+  }
+}

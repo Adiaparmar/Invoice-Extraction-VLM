@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51005676534.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "03/01/2018",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+      "total": "72.08",
+      "tax": "4.08",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "1512",
+          "quantity": 1,
+          "unit_price": 10.6,
+          "total": 10.6
+        },
+        {
+          "name": "104 COTTON GLOVE (DOZEN)",
+          "quantity": 1,
+          "unit_price": 23.32,
+          "total": 23.32
+        },
+        {
+          "name": "FACE MASK",
+          "quantity": 1,
+          "unit_price": 23.32,
+          "total": 23.32
+        },
+        {
+          "name": "3313",
+          "quantity": 2,
+          "unit_price": 19.08,
+          "total": 38.16
+        },
+        {
+          "name": "CS 200A CUTTING WHEEL",
+          "quantity": 1,
+          "unit_price": 19.08,
+          "total": 19.08
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"03/01/2018\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR\",\n  \"total\": \"72.08\",\n  \"tax\": \"4.08\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"1512\", \"quantity\": 1, \"unit_price\": 10.60, \"total\": 10.60},\n    {\"name\": \"104 COTTON GLOVE (DOZEN)\", \"quantity\": 1, \"unit_price\": 23.32, \"total\": 23.32},\n    {\"name\": \"FACE MASK\", \"quantity\": 1, \"unit_price\": 23.32, \"total\": 23.32},\n    {\"name\": \"3313\", \"quantity\": 2, \"unit_price\": 19.08, \"total\": 38.16},\n    {\"name\": \"CS 200A CUTTING WHEEL\", \"quantity\": 1, \"unit_price\": 19.08, \"total\": 19.08}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "1512",
+        "quantity": 1.0,
+        "unit_price": 10.6,
+        "total": 10.6,
+        "valid": true,
+        "calculated_total": 10.6
+      },
+      {
+        "name": "104 COTTON GLOVE (DOZEN)",
+        "quantity": 1.0,
+        "unit_price": 23.32,
+        "total": 23.32,
+        "valid": true,
+        "calculated_total": 23.32
+      },
+      {
+        "name": "FACE MASK",
+        "quantity": 1.0,
+        "unit_price": 23.32,
+        "total": 23.32,
+        "valid": true,
+        "calculated_total": 23.32
+      },
+      {
+        "name": "3313",
+        "quantity": 2.0,
+        "unit_price": 19.08,
+        "total": 38.16,
+        "valid": true,
+        "calculated_total": 38.16
+      },
+      {
+        "name": "CS 200A CUTTING WHEEL",
+        "quantity": 1.0,
+        "unit_price": 19.08,
+        "total": 19.08,
+        "valid": true,
+        "calculated_total": 19.08
+      }
+    ],
+    "calculated_total": 114.48,
+    "invoice_total": 72.08,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 42.400000000000006,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/01/2018",
+        "ground_truth": "03/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "72.08",
+        "ground_truth": "72.08",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.08",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "03/01/2018",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+    "total": "72.08",
+    "tax": "4.08",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "1512",
+        "quantity": 1.0,
+        "unit_price": 10.6,
+        "total": 10.6,
+        "valid": true,
+        "calculated_total": 10.6
+      },
+      {
+        "name": "104 COTTON GLOVE (DOZEN)",
+        "quantity": 1.0,
+        "unit_price": 23.32,
+        "total": 23.32,
+        "valid": true,
+        "calculated_total": 23.32
+      },
+      {
+        "name": "FACE MASK",
+        "quantity": 1.0,
+        "unit_price": 23.32,
+        "total": 23.32,
+        "valid": true,
+        "calculated_total": 23.32
+      },
+      {
+        "name": "3313",
+        "quantity": 2.0,
+        "unit_price": 19.08,
+        "total": 38.16,
+        "valid": true,
+        "calculated_total": 38.16
+      },
+      {
+        "name": "CS 200A CUTTING WHEEL",
+        "quantity": 1.0,
+        "unit_price": 19.08,
+        "total": 19.08,
+        "valid": true,
+        "calculated_total": 19.08
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 114.48
+  }
+}

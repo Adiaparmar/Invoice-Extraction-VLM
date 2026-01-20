@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006334139.jpg",
+  "image_name": "X51006334139.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 34,
+    "extracted_fields": {
+      "date": "05/01/17",
+      "total": "90.00",
+      "tax": null,
+      "company": "FIVE STAR CASH & CARRY",
+      "address": "1 Jalan SS 9/1, 47300 PJ, Selangor. Tel/Fax : 603-7877 9712 (P0S 3) (GST No.: 000610435072) TAX INVOICE RECEIPT NO. [00519738] 05/01/17 10:55 339300051 x 2 90.00 S [AKS]APPALAM 3KG @.45.00 Quantity Out NET TOTAL 90.00 CASH : 100.80 VCHANGE : 10.00 GST Summary Amount(RM) Tax(RM) S = 6% 84.90 5.10 Z = 0% 0.00 0.00 ..THANK YOU AND DO VISIT US AGAIN...... Cashier TM.SAMY 1 Machine [003]"
+    },
+    "full_text_length": 454
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "FIVE STAR CASH & CARRY",
+        "ocr_value": "FIVE STAR CASH & CARRY",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05/01/17",
+        "ocr_value": "05/01/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "90.00",
+        "ocr_value": "90.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "G.23 & G.22, PLAZA SERI SETIA, NO.1 JALAN SS 9/1, 47300 PJ, SELANGOR.",
+        "ocr_value": "1 Jalan SS 9/1, 47300 PJ, Selangor. Tel/Fax : 603-7877 9712 (P0S 3) (GST No.: 000610435072) TAX INVOICE RECEIPT NO. [00519738] 05/01/17 10:55 339300051 x 2 90.00 S [AKS]APPALAM 3KG @.45.00 Quantity Out NET TOTAL 90.00 CASH : 100.80 VCHANGE : 10.00 GST Summary Amount(RM) Tax(RM) S = 6% 84.90 5.10 Z = 0% 0.00 0.00 ..THANK YOU AND DO VISIT US AGAIN...... Cashier TM.SAMY 1 Machine [003]",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

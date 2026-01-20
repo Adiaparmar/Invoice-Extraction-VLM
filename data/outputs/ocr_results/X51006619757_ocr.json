@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619757.jpg",
+  "image_name": "X51006619757.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 40,
+    "extracted_fields": {
+      "date": "13-01-16",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (519537-X)",
+      "address": "4 JALAN KAPAR, MUKIN KAPAR 42100 KLANG, SELANGOR 1605-THN SRI BINTANG GST IO. NO : 000181747712 INVOICE NO : 17545/102/T0040 11:29AN 558853 13-01-16 9500 MASSINO WHEAT GERN 400 RM2.25 s 1988 PANTENE HAIR FALL CONT RM10.95 s 739 PANTENE TTL DAMAGE CARE RM10.95 s 1817 AJI-SHIO BLACK PEPPER RNS. 75 s 2747 COLGATE BERUS GIGI ZIG RM7.20 s 2267 COLGATE GREAT REGULAR RN7.50 s 532 YEO'S SOYA BEAN PEK 4*6 RM13.50 s 533 YEO'S TEH BUNGA PEK 4*6 RM13.50 s Total Sales (Inclusive GST) RM 71.60 CREDIT RH 71.60 CHANGE RM .00 GST Summary Amount(RM) Tax(RM) s = 6/ 67.55 4.05 Thank You. Please come again Keep the invoice for applicable returns"
+    },
+    "full_text_length": 682
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (519537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13-01-16",
+        "ocr_value": "13-01-16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "71.60",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1605-TMN SRI BINTANG",
+        "ocr_value": "4 JALAN KAPAR, MUKIN KAPAR 42100 KLANG, SELANGOR 1605-THN SRI BINTANG GST IO. NO : 000181747712 INVOICE NO : 17545/102/T0040 11:29AN 558853 13-01-16 9500 MASSINO WHEAT GERN 400 RM2.25 s 1988 PANTENE HAIR FALL CONT RM10.95 s 739 PANTENE TTL DAMAGE CARE RM10.95 s 1817 AJI-SHIO BLACK PEPPER RNS. 75 s 2747 COLGATE BERUS GIGI ZIG RM7.20 s 2267 COLGATE GREAT REGULAR RN7.50 s 532 YEO'S SOYA BEAN PEK 4*6 RM13.50 s 533 YEO'S TEH BUNGA PEK 4*6 RM13.50 s Total Sales (Inclusive GST) RM 71.60 CREDIT RH 71.60 CHANGE RM .00 GST Summary Amount(RM) Tax(RM) s = 6/ 67.55 4.05 Thank You. Please come again Keep the invoice for applicable returns",
+        "gt_similarity": 70,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 54.0
+    }
+  },
+  "errors": []
+}

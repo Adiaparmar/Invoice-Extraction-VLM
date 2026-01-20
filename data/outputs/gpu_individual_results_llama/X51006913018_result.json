@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51006913018.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "AEON CO. (M) BHD",
+      "date": "11/05/2018",
+      "address": "3RD FLR, AEON Taman Maluri SC, Jln Jejaka, Taman Maluri, Cheras, 55100 Kuala Lumpur",
+      "total": 25.95,
+      "tax": 25.95,
+      "category": "retail",
+      "items": [
+        {
+          "name": "PHILIPS I/COOKE",
+          "quantity": 1,
+          "unit_price": 369.0,
+          "total": 369.0
+        },
+        {
+          "name": "Member disc",
+          "quantity": 1,
+          "unit_price": -80.0,
+          "total": -80.0
+        },
+        {
+          "name": "Aeon card DISC",
+          "quantity": 1,
+          "unit_price": -9.45,
+          "total": -9.45
+        },
+        {
+          "name": "CASH",
+          "quantity": 1,
+          "unit_price": 470.0,
+          "total": 470.0
+        },
+        {
+          "name": "Item Count 2",
+          "quantity": 1,
+          "unit_price": 11.45,
+          "total": 11.45
+        },
+        {
+          "name": "GST Summary",
+          "quantity": 1,
+          "unit_price": 432.6,
+          "total": 432.6
+        },
+        {
+          "name": "SR @ 6%",
+          "quantity": 1,
+          "unit_price": 25.95,
+          "total": 25.95
+        },
+        {
+          "name": "Total",
+          "quantity": 1,
+          "unit_price": 25.95,
+          "total": 25.95
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"AEON CO. (M) BHD\", \"date\": \"11/05/2018\", \"address\": \"3RD FLR, AEON Taman Maluri SC, Jln Jejaka, Taman Maluri, Cheras, 55100 Kuala Lumpur\", \"total\": 25.95, \"tax\": 25.95, \"category\": \"retail\", \"items\": [ { \"name\": \"PHILIPS I/COOKE\", \"quantity\": 1, \"unit_price\": 369.00, \"total\": 369.00 }, { \"name\": \"Member disc\", \"quantity\": 1, \"unit_price\": -80.00, \"total\": -80.00 }, { \"name\": \"Aeon card DISC\", \"quantity\": 1, \"unit_price\": -9.45, \"total\": -9.45 }, { \"name\": \"CASH\", \"quantity\": 1, \"unit_price\": 470.00, \"total\": 470.00 }, { \"name\": \"Item Count 2\", \"quantity\": 1, \"unit_price\": 11.45, \"total\": 11.45 }, { \"name\": \"GST Summary\", \"quantity\": 1, \"unit_price\": 432.60, \"total\": 432.60 }, { \"name\": \"SR @ 6%\", \"quantity\": 1, \"unit_price\": 25.95, \"total\": 25.95 }, { \"name\": \"Total\", \"quantity\": 1, \"unit_price\": 25.95, \"total\": 25.95 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PHILIPS I/COOKE",
+        "quantity": 1.0,
+        "unit_price": 369.0,
+        "total": 369.0,
+        "valid": true,
+        "calculated_total": 369.0
+      },
+      {
+        "name": "Member disc",
+        "quantity": 1.0,
+        "unit_price": -80.0,
+        "total": -80.0,
+        "valid": true,
+        "calculated_total": -80.0
+      },
+      {
+        "name": "Aeon card DISC",
+        "quantity": 1.0,
+        "unit_price": -9.45,
+        "total": -9.45,
+        "valid": true,
+        "calculated_total": -9.45
+      },
+      {
+        "name": "CASH",
+        "quantity": 1.0,
+        "unit_price": 470.0,
+        "total": 470.0,
+        "valid": true,
+        "calculated_total": 470.0
+      },
+      {
+        "name": "Item Count 2",
+        "quantity": 1.0,
+        "unit_price": 11.45,
+        "total": 11.45,
+        "valid": true,
+        "calculated_total": 11.45
+      },
+      {
+        "name": "GST Summary",
+        "quantity": 1.0,
+        "unit_price": 432.6,
+        "total": 432.6,
+        "valid": true,
+        "calculated_total": 432.6
+      },
+      {
+        "name": "SR @ 6%",
+        "quantity": 1.0,
+        "unit_price": 25.95,
+        "total": 25.95,
+        "valid": true,
+        "calculated_total": 25.95
+      },
+      {
+        "name": "Total",
+        "quantity": 1.0,
+        "unit_price": 25.95,
+        "total": 25.95,
+        "valid": true,
+        "calculated_total": 25.95
+      }
+    ],
+    "calculated_total": 1245.5,
+    "invoice_total": 25.95,
+    "totals_match": false,
+    "item_count": 8,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1219.55,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "AEON CO. (M) BHD",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "11/05/2018",
+        "ground_truth": "11/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 25.95,
+        "ground_truth": "458.55",
+        "ocr_value": null,
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 25.95,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "3RD FLR, AEON Taman Maluri SC, Jln Jejaka, Taman Maluri, Cheras, 55100 Kuala Lumpur",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 72.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "AEON CO. (M) BHD",
+    "date": "11/05/2018",
+    "address": "3RD FLR, AEON Taman Maluri SC, Jln Jejaka, Taman Maluri, Cheras, 55100 Kuala Lumpur",
+    "total": 25.95,
+    "tax": 25.95,
+    "category": "retail",
+    "items": [
+      {
+        "name": "PHILIPS I/COOKE",
+        "quantity": 1.0,
+        "unit_price": 369.0,
+        "total": 369.0,
+        "valid": true,
+        "calculated_total": 369.0
+      },
+      {
+        "name": "Member disc",
+        "quantity": 1.0,
+        "unit_price": -80.0,
+        "total": -80.0,
+        "valid": true,
+        "calculated_total": -80.0
+      },
+      {
+        "name": "Aeon card DISC",
+        "quantity": 1.0,
+        "unit_price": -9.45,
+        "total": -9.45,
+        "valid": true,
+        "calculated_total": -9.45
+      },
+      {
+        "name": "CASH",
+        "quantity": 1.0,
+        "unit_price": 470.0,
+        "total": 470.0,
+        "valid": true,
+        "calculated_total": 470.0
+      },
+      {
+        "name": "Item Count 2",
+        "quantity": 1.0,
+        "unit_price": 11.45,
+        "total": 11.45,
+        "valid": true,
+        "calculated_total": 11.45
+      },
+      {
+        "name": "GST Summary",
+        "quantity": 1.0,
+        "unit_price": 432.6,
+        "total": 432.6,
+        "valid": true,
+        "calculated_total": 432.6
+      },
+      {
+        "name": "SR @ 6%",
+        "quantity": 1.0,
+        "unit_price": 25.95,
+        "total": 25.95,
+        "valid": true,
+        "calculated_total": 25.95
+      },
+      {
+        "name": "Total",
+        "quantity": 1.0,
+        "unit_price": 25.95,
+        "total": 25.95,
+        "valid": true,
+        "calculated_total": 25.95
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": false,
+    "calculated_total": 1245.5
+  }
+}

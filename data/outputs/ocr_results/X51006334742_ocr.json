@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006334742.jpg",
+  "image_name": "X51006334742.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 61,
+    "extracted_fields": {
+      "date": "01-01-2017",
+      "total": "167.55",
+      "tax": "158.08",
+      "company": "The Cut Steakhouse &Burgers",
+      "address": "1-4 Star Avenue Mall Ja lan Zuhal U5/179 Seksyen U5 Pusat Komersial Arena Bintang 40150 Shah Alam, Selanyor Tel : 03-78316111 (GST Reg. No : 000974557184) Tax Invoice 30 Inv No.: 507684 Pax(s): 4 Date : 01-01-2017 21:14:17 tashier: Sham Cescription Qty U.price lotal TAX Beet Steak Escalope 2 37.50 75.00 SR X Chicken Dome - X 27.50 27.50 SR Tender loin 1 X 43.50 43.50 SR WARM WATER 4 X 1.50 6.00 SR .' lotal QTY: 8 Total {Excluding GST 158.08 GSI payable (6x): 9.48 Total(Inclusive 167.56 Rounding Adj: -0.01 TOTAL: 167.55 JDED 4\" 6.08"
+    },
+    "full_text_length": 570
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "THE CUT STEAKHOUSE &BURGERS",
+        "ocr_value": "The Cut Steakhouse &Burgers",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01-01-2017",
+        "ocr_value": "01-01-2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "167.55",
+        "ocr_value": "167.55",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "158.08",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT L1-4 STAR AVENUE MALL JALAN ZUHAL U5/179 SEKSYEN U5 PUSAT KOMERSIAL ARENA BINTANG 40150 SHAH ALAM, SELANGOR",
+        "ocr_value": "1-4 Star Avenue Mall Ja lan Zuhal U5/179 Seksyen U5 Pusat Komersial Arena Bintang 40150 Shah Alam, Selanyor Tel : 03-78316111 (GST Reg. No : 000974557184) Tax Invoice 30 Inv No.: 507684 Pax(s): 4 Date : 01-01-2017 21:14:17 tashier: Sham Cescription Qty U.price lotal TAX Beet Steak Escalope 2 37.50 75.00 SR X Chicken Dome - X 27.50 27.50 SR Tender loin 1 X 43.50 43.50 SR WARM WATER 4 X 1.50 6.00 SR .' lotal QTY: 8 Total {Excluding GST 158.08 GSI payable (6x): 9.48 Total(Inclusive 167.56 Rounding Adj: -0.01 TOTAL: 167.55 JDED 4\" 6.08",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 79.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005568895.jpg",
+  "image_name": "X51005568895.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 67,
+    "extracted_fields": {
+      "date": "13/09/2017",
+      "total": null,
+      "tax": null,
+      "company": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+      "address": "1070687-M) 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL TEL: 03-91334364 FAX: 03-91310522 www.vivopac.com GST REG: 000565805056 TAX INVOICE Doc #: CS11567459 Date : 13/09/2017 01:13:09 PM Promoter : Terminal : T01 Cashier: UJI DESCRIPTION PRICE Disc AMOUNT TAX QTY RM RM CODE Stretch Film (100mmx120m) 1.00 ROLL * 4.5000 4.50 SR PP - 16x26 0.04mm 1.00 PKT * 15.0000 15.00 SR pp - 14x20 0.04mm 2.00 PKT * 15.0000 30.00 SR Item Count: 3 Item Qty: 4.00 Sub Total (Exclusive GST) : 49.50 GST 6% : 2.97 Rounding Adj. : -0.02 Rounded Total (RM): 52.45 Cash 53.00 Cash Change 0.55 GST Summary Amount(RM) Tax(RM) SR @ 6 % 49.50 2.97 Terms & Conditions Goods sold are not refundable with cash. For exchange of goods sold the following apply: 1. The original receipt must be presented 2. Exchange is done within 7 days from date of receipt 2. In good condition and in it's original pakcing"
+    },
+    "full_text_length": 899
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "VIVOPAC MARKETING SDN BHD",
+        "ocr_value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/09/2017",
+        "ocr_value": "13/09/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "52.45",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ocr_value": "1070687-M) 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL TEL: 03-91334364 FAX: 03-91310522 www.vivopac.com GST REG: 000565805056 TAX INVOICE Doc #: CS11567459 Date : 13/09/2017 01:13:09 PM Promoter : Terminal : T01 Cashier: UJI DESCRIPTION PRICE Disc AMOUNT TAX QTY RM RM CODE Stretch Film (100mmx120m) 1.00 ROLL * 4.5000 4.50 SR PP - 16x26 0.04mm 1.00 PKT * 15.0000 15.00 SR pp - 14x20 0.04mm 2.00 PKT * 15.0000 30.00 SR Item Count: 3 Item Qty: 4.00 Sub Total (Exclusive GST) : 49.50 GST 6% : 2.97 Rounding Adj. : -0.02 Rounded Total (RM): 52.45 Cash 53.00 Cash Change 0.55 GST Summary Amount(RM) Tax(RM) SR @ 6 % 49.50 2.97 Terms & Conditions Goods sold are not refundable with cash. For exchange of goods sold the following apply: 1. The original receipt must be presented 2. Exchange is done within 7 days from date of receipt 2. In good condition and in it's original pakcing",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

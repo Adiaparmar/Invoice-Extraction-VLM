@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51007103668.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "date": "22/04/18",
+      "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+      "total": "27.20",
+      "tax": "1.54",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "COTTON MOP",
+          "quantity": 1,
+          "unit_price": 8.9,
+          "total": 8.9
+        },
+        {
+          "name": "HARD BROOM 484P W/4FT",
+          "quantity": 1,
+          "unit_price": 5.9,
+          "total": 5.9
+        },
+        {
+          "name": "NYLON BATH BROOM 718 4'",
+          "quantity": 2,
+          "unit_price": 6.2,
+          "total": 12.4
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"MR. D.I.Y. (M) SDN BHD\",\n  \"date\": \"22/04/18\",\n  \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": \"27.20\",\n  \"tax\": \"1.54\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"COTTON MOP\", \"quantity\": 1, \"unit_price\": 8.90, \"total\": 8.90},\n    {\"name\": \"HARD BROOM 484P W/4FT\", \"quantity\": 1, \"unit_price\": 5.90, \"total\": 5.90},\n    {\"name\": \"NYLON BATH BROOM 718 4'\", \"quantity\": 2, \"unit_price\": 6.20, \"total\": 12.40}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "COTTON MOP",
+        "quantity": 1.0,
+        "unit_price": 8.9,
+        "total": 8.9,
+        "valid": true,
+        "calculated_total": 8.9
+      },
+      {
+        "name": "HARD BROOM 484P W/4FT",
+        "quantity": 1.0,
+        "unit_price": 5.9,
+        "total": 5.9,
+        "valid": true,
+        "calculated_total": 5.9
+      },
+      {
+        "name": "NYLON BATH BROOM 718 4'",
+        "quantity": 2.0,
+        "unit_price": 6.2,
+        "total": 12.4,
+        "valid": true,
+        "calculated_total": 12.4
+      }
+    ],
+    "calculated_total": 27.2,
+    "invoice_total": 27.2,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.552713678800501e-15,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MR. D.I.Y. (M) SDN BHD",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/04/18",
+        "ground_truth": "22-04-18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "27.20",
+        "ground_truth": "RM 27.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.54",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MR. D.I.Y. (M) SDN BHD",
+    "date": "22/04/18",
+    "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+    "total": "27.20",
+    "tax": "1.54",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "COTTON MOP",
+        "quantity": 1.0,
+        "unit_price": 8.9,
+        "total": 8.9,
+        "valid": true,
+        "calculated_total": 8.9
+      },
+      {
+        "name": "HARD BROOM 484P W/4FT",
+        "quantity": 1.0,
+        "unit_price": 5.9,
+        "total": 5.9,
+        "valid": true,
+        "calculated_total": 5.9
+      },
+      {
+        "name": "NYLON BATH BROOM 718 4'",
+        "quantity": 2.0,
+        "unit_price": 6.2,
+        "total": 12.4,
+        "valid": true,
+        "calculated_total": 12.4
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 27.2
+  }
+}

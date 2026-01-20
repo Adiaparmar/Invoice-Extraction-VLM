@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006856982.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+      "date": "16/08/17",
+      "address": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA",
+      "total": "108.21",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "OPTICARE 500X3",
+          "quantity": 5,
+          "unit_price": 13.78,
+          "total": 68.9
+        },
+        {
+          "name": "GDN PLASTIC BAG",
+          "quantity": 1,
+          "unit_price": 0.2,
+          "total": 0.2
+        },
+        {
+          "name": "HASK COND335 CHA",
+          "quantity": 1,
+          "unit_price": 39.01,
+          "total": 39.01
+        },
+        {
+          "name": "COUNTERPAIN 30G",
+          "quantity": 1,
+          "unit_price": 8.88,
+          "total": 8.88
+        },
+        {
+          "name": "SALONPAS 1*10S",
+          "quantity": 1,
+          "unit_price": 5.0,
+          "total": 5.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GUARDIAN HEALTH AND BEAUTY SDN BHD\",\n  \"date\": \"16/08/17\",\n  \"address\": \"LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA\",\n  \"total\": \"108.21\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"OPTICARE 500X3\", \"quantity\": 5, \"unit_price\": 13.78, \"total\": 68.90},\n    {\"name\": \"GDN PLASTIC BAG\", \"quantity\": 1, \"unit_price\": 0.20, \"total\": 0.20},\n    {\"name\": \"HASK COND335 CHA\", \"quantity\": 1, \"unit_price\": 39.01, \"total\": 39.01},\n    {\"name\": \"COUNTERPAIN 30G\", \"quantity\": 1, \"unit_price\": 8.88, \"total\": 8.88},\n    {\"name\": \"SALONPAS 1*10S\", \"quantity\": 1, \"unit_price\": 5.00, \"total\": 5.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 5.0,
+        "unit_price": 13.78,
+        "total": 68.9,
+        "valid": true,
+        "calculated_total": 68.9
+      },
+      {
+        "name": "GDN PLASTIC BAG",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "HASK COND335 CHA",
+        "quantity": 1.0,
+        "unit_price": 39.01,
+        "total": 39.01,
+        "valid": true,
+        "calculated_total": 39.01
+      },
+      {
+        "name": "COUNTERPAIN 30G",
+        "quantity": 1.0,
+        "unit_price": 8.88,
+        "total": 8.88,
+        "valid": true,
+        "calculated_total": 8.88
+      },
+      {
+        "name": "SALONPAS 1*10S",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      }
+    ],
+    "calculated_total": 121.99,
+    "invoice_total": 108.21,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 13.780000000000015,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+        "ground_truth": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "16/08/17",
+        "ground_truth": "16/08/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "108.21",
+        "ground_truth": "108.21",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA",
+        "ground_truth": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+    "date": "16/08/17",
+    "address": "LOT B-005-006, BASEMENT LEVEL 1 THE STARLING MALL JALAN SS21/60, DAMANSARA UTAMA",
+    "total": "108.21",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "OPTICARE 500X3",
+        "quantity": 5.0,
+        "unit_price": 13.78,
+        "total": 68.9,
+        "valid": true,
+        "calculated_total": 68.9
+      },
+      {
+        "name": "GDN PLASTIC BAG",
+        "quantity": 1.0,
+        "unit_price": 0.2,
+        "total": 0.2,
+        "valid": true,
+        "calculated_total": 0.2
+      },
+      {
+        "name": "HASK COND335 CHA",
+        "quantity": 1.0,
+        "unit_price": 39.01,
+        "total": 39.01,
+        "valid": true,
+        "calculated_total": 39.01
+      },
+      {
+        "name": "COUNTERPAIN 30G",
+        "quantity": 1.0,
+        "unit_price": 8.88,
+        "total": 8.88,
+        "valid": true,
+        "calculated_total": 8.88
+      },
+      {
+        "name": "SALONPAS 1*10S",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 121.99
+  }
+}

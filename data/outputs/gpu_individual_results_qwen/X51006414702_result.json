@@ -1,0 +1,303 @@
+{
+  "image_path": "data/test/img/X51006414702.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Triple Six Point Enterprise 666",
+      "date": "23/04/2018",
+      "address": "No 14&16 Jalan Permas 4/3 Bandar Baru Permas Jay",
+      "total": "157.90",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "Hey Song",
+          "quantity": 24,
+          "unit_price": 4.3,
+          "total": 96.0
+        },
+        {
+          "name": "Japan green Tea 580ml",
+          "quantity": 1,
+          "unit_price": 4.3,
+          "total": 4.3
+        },
+        {
+          "name": "Hwa Tai Luxury coklat cream",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "Hwa Tai Luxury peanuts cracker",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "Hwa Tai Luxury lemon cream",
+          "quantity": 2,
+          "unit_price": 3.9,
+          "total": 7.8
+        },
+        {
+          "name": "Bento Sweet Spicy",
+          "quantity": 1,
+          "unit_price": 12.9,
+          "total": 12.9
+        },
+        {
+          "name": "Tango Almonds 20Bars",
+          "quantity": 1,
+          "unit_price": 30.9,
+          "total": 30.9
+        },
+        {
+          "name": "Yeos Soya 1L",
+          "quantity": 1,
+          "unit_price": 2.5,
+          "total": 2.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Triple Six Point Enterprise 666\",\n  \"date\": \"23/04/2018\",\n  \"address\": \"No 14&16 Jalan Permas 4/3 Bandar Baru Permas Jay\",\n  \"total\": \"157.90\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"Hey Song\", \"quantity\": 24, \"unit_price\": 4.30, \"total\": 96.00},\n    {\"name\": \"Japan green Tea 580ml\", \"quantity\": 1, \"unit_price\": 4.30, \"total\": 4.30},\n    {\"name\": \"Hwa Tai Luxury coklat cream\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"Hwa Tai Luxury peanuts cracker\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"Hwa Tai Luxury lemon cream\", \"quantity\": 2, \"unit_price\": 3.90, \"total\": 7.80},\n    {\"name\": \"Bento Sweet Spicy\", \"quantity\": 1, \"unit_price\": 12.90, \"total\": 12.90},\n    {\"name\": \"Tango Almonds 20Bars\", \"quantity\": 1, \"unit_price\": 30.90, \"total\": 30.90},\n    {\"name\": \"Yeos Soya 1L\", \"quantity\": 1, \"unit_price\": 2.50, \"total\": 2.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Hey Song",
+        "quantity": 24.0,
+        "unit_price": 4.3,
+        "total": 96.0,
+        "valid": false,
+        "calculated_total": 103.2
+      },
+      {
+        "name": "Japan green Tea 580ml",
+        "quantity": 1.0,
+        "unit_price": 4.3,
+        "total": 4.3,
+        "valid": true,
+        "calculated_total": 4.3
+      },
+      {
+        "name": "Hwa Tai Luxury coklat cream",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Hwa Tai Luxury peanuts cracker",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Hwa Tai Luxury lemon cream",
+        "quantity": 2.0,
+        "unit_price": 3.9,
+        "total": 7.8,
+        "valid": true,
+        "calculated_total": 7.8
+      },
+      {
+        "name": "Bento Sweet Spicy",
+        "quantity": 1.0,
+        "unit_price": 12.9,
+        "total": 12.9,
+        "valid": true,
+        "calculated_total": 12.9
+      },
+      {
+        "name": "Tango Almonds 20Bars",
+        "quantity": 1.0,
+        "unit_price": 30.9,
+        "total": 30.9,
+        "valid": true,
+        "calculated_total": 30.9
+      },
+      {
+        "name": "Yeos Soya 1L",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      }
+    ],
+    "calculated_total": 162.2,
+    "invoice_total": 157.9,
+    "totals_match": false,
+    "item_count": 8,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 4.300000000000011,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Triple Six Point Enterprise 666",
+        "ground_truth": "TRIPLE SIX POINT ENTERPRISE 666",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "23/04/2018",
+        "ground_truth": "23-04-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "157.90",
+        "ground_truth": "157.90",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 14&16 Jalan Permas 4/3 Bandar Baru Permas Jay",
+        "ground_truth": "NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Triple Six Point Enterprise 666",
+    "date": "23/04/2018",
+    "address": "No 14&16 Jalan Permas 4/3 Bandar Baru Permas Jay",
+    "total": "157.90",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "Hey Song",
+        "quantity": 24.0,
+        "unit_price": 4.3,
+        "total": 96.0,
+        "valid": false,
+        "calculated_total": 103.2
+      },
+      {
+        "name": "Japan green Tea 580ml",
+        "quantity": 1.0,
+        "unit_price": 4.3,
+        "total": 4.3,
+        "valid": true,
+        "calculated_total": 4.3
+      },
+      {
+        "name": "Hwa Tai Luxury coklat cream",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Hwa Tai Luxury peanuts cracker",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "Hwa Tai Luxury lemon cream",
+        "quantity": 2.0,
+        "unit_price": 3.9,
+        "total": 7.8,
+        "valid": true,
+        "calculated_total": 7.8
+      },
+      {
+        "name": "Bento Sweet Spicy",
+        "quantity": 1.0,
+        "unit_price": 12.9,
+        "total": 12.9,
+        "valid": true,
+        "calculated_total": 12.9
+      },
+      {
+        "name": "Tango Almonds 20Bars",
+        "quantity": 1.0,
+        "unit_price": 30.9,
+        "total": 30.9,
+        "valid": true,
+        "calculated_total": 30.9
+      },
+      {
+        "name": "Yeos Soya 1L",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 8,
+    "totals_match": false,
+    "calculated_total": 162.2
+  }
+}

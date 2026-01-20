@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51009453729.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "LIAN HING STATIONERY SDN BHD",
+      "date": "27/03/2018",
+      "address": "NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",
+      "total": "79.50",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "Dursfile H399 (110 x 95mm)",
+          "quantity": 100,
+          "unit_price": 0.583,
+          "total": 58.3
+        },
+        {
+          "name": "Name Badge (H) @ 0.5500",
+          "quantity": 100,
+          "unit_price": 0.55,
+          "total": 55.0
+        },
+        {
+          "name": "809 Metal Name Badge Clip",
+          "quantity": 1,
+          "unit_price": 2.12,
+          "total": 21.2
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"LIAN HING STATIONERY SDN BHD\",\n  \"date\": \"27/03/2018\",\n  \"address\": \"NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN\",\n  \"total\": \"79.50\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"Dursfile H399 (110 x 95mm)\", \"quantity\": 100, \"unit_price\": 0.583, \"total\": 58.30},\n    {\"name\": \"Name Badge (H) @ 0.5500\", \"quantity\": 100, \"unit_price\": 0.55, \"total\": 55.00},\n    {\"name\": \"809 Metal Name Badge Clip\", \"quantity\": 1, \"unit_price\": 2.12, \"total\": 21.20}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Dursfile H399 (110 x 95mm)",
+        "quantity": 100.0,
+        "unit_price": 0.58,
+        "total": 58.3,
+        "valid": true,
+        "calculated_total": 58.3
+      },
+      {
+        "name": "Name Badge (H) @ 0.5500",
+        "quantity": 100.0,
+        "unit_price": 0.55,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "809 Metal Name Badge Clip",
+        "quantity": 1.0,
+        "unit_price": 2.12,
+        "total": 21.2,
+        "valid": false,
+        "calculated_total": 2.12
+      }
+    ],
+    "calculated_total": 134.5,
+    "invoice_total": 79.5,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 55.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "LIAN HING STATIONERY SDN BHD",
+        "ground_truth": "LIAN HING STATIONERY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "27/03/2018",
+        "ground_truth": "27/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "79.50",
+        "ground_truth": "79.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",
+        "ground_truth": "NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "LIAN HING STATIONERY SDN BHD",
+    "date": "27/03/2018",
+    "address": "NO.32 & 33, JALAN SR 1/9, SEKSYEN 9, TAMAN SERDANG RAYA, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN",
+    "total": "79.50",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "Dursfile H399 (110 x 95mm)",
+        "quantity": 100.0,
+        "unit_price": 0.58,
+        "total": 58.3,
+        "valid": true,
+        "calculated_total": 58.3
+      },
+      {
+        "name": "Name Badge (H) @ 0.5500",
+        "quantity": 100.0,
+        "unit_price": 0.55,
+        "total": 55.0,
+        "valid": true,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "809 Metal Name Badge Clip",
+        "quantity": 1.0,
+        "unit_price": 2.12,
+        "total": 21.2,
+        "valid": false,
+        "calculated_total": 2.12
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 134.5
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619503.jpg",
+  "image_name": "X51006619503.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 55,
+    "extracted_fields": {
+      "date": "21/12/16",
+      "total": null,
+      "tax": null,
+      "company": "Duplicated Receipt",
+      "address": "52100 KUALA LUMPUR Tol: 03-6273 2163 Bill No : POS/266870 Date : 21/12/16 9:29:44AM Canhior : admin Paymont : Cash Item Qty Price Amount BROWNCANDYAOOG @I.3 693449770 2 2.30 3UU ZRL JX RLUO HAN GUO (B) @1.42 STO31 2 1.3 3.00 S.R. Not Amt GT 6% 8.10 Cank Paid 8.00 Card Paid 0.00 . Change 0.00 . Round AdJ, : 0.00 GSTSummary Amount Tax SR@6% 2.83 0.17 ZRL @0% 5.00 0.00 THANKYOU"
+    },
+    "full_text_length": 514
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ocr_value": "Duplicated Receipt",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21/12/16",
+        "ocr_value": "21/12/16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.8,JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR.",
+        "ocr_value": "52100 KUALA LUMPUR Tol: 03-6273 2163 Bill No : POS/266870 Date : 21/12/16 9:29:44AM Canhior : admin Paymont : Cash Item Qty Price Amount BROWNCANDYAOOG @I.3 693449770 2 2.30 3UU ZRL JX RLUO HAN GUO (B) @1.42 STO31 2 1.3 3.00 S.R. Not Amt GT 6% 8.10 Cank Paid 8.00 Card Paid 0.00 . Change 0.00 . Round AdJ, : 0.00 GSTSummary Amount Tax SR@6% 2.83 0.17 ZRL @0% 5.00 0.00 THANKYOU",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 37.6
+    }
+  },
+  "errors": []
+}

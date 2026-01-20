@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719898.jpg",
+  "image_name": "X51005719898.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 33,
+    "extracted_fields": {
+      "date": "19-03-18",
+      "total": null,
+      "tax": null,
+      "company": "MR. D.I.Y.(KUCHAI) SDN BHD",
+      "address": "45*45CM PLAIN *S EZ09 - 5/60 9064525 1 X 11.90 11.90 Item(s) : 1 Qty(s) : 1 total incl. GST @6% RM 11.90 CASH RM 22.00 CHANGE RM 10.10 GST Summary Amt(RM) Tax(RM) GST S@6% 11.23 0.67 19-03-18 13:09 SH01 B026 T3 R000129969 OPERATOR THQT - AIDA NOR HAFIDZA EXCHANGE ARE ALLOWED WITHIN 7 DAYS WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 548
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D. I. Y. (KUCHAI) SDN BHD",
+        "ocr_value": "MR. D.I.Y.(KUCHAI) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19-03-18",
+        "ocr_value": "19-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "11.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "45*45CM PLAIN *S EZ09 - 5/60 9064525 1 X 11.90 11.90 Item(s) : 1 Qty(s) : 1 total incl. GST @6% RM 11.90 CASH RM 22.00 CHANGE RM 10.10 GST Summary Amt(RM) Tax(RM) GST S@6% 11.23 0.67 19-03-18 13:09 SH01 B026 T3 R000129969 OPERATOR THQT - AIDA NOR HAFIDZA EXCHANGE ARE ALLOWED WITHIN 7 DAYS WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 46.6
+    }
+  },
+  "errors": []
+}

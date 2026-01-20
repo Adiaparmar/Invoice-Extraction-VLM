@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51005568887.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "HON HWA HARDWARE TRADING",
+      "date": "26/04/2017",
+      "address": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR",
+      "total": "7.20",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "1.2 3/4\" ALUMINIUM ROD",
+          "quantity": 1,
+          "unit_price": 6.0,
+          "total": 7.2
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"HON HWA HARDWARE TRADING\",\n  \"date\": \"26/04/2017\",\n  \"address\": \"NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR\",\n  \"total\": \"7.20\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"1.2 3/4\\\" ALUMINIUM ROD\",\n      \"quantity\": 1,\n      \"unit_price\": 6.00,\n      \"total\": 7.20\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "1.2 3/4\" ALUMINIUM ROD",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 7.2,
+        "valid": false,
+        "calculated_total": 6.0
+      }
+    ],
+    "calculated_total": 7.2,
+    "invoice_total": 7.2,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "HON HWA HARDWARE TRADING",
+        "ground_truth": "HON HWA HARDWARE TRADING",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "26/04/2017",
+        "ground_truth": "26/04/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "7.20",
+        "ground_truth": "7.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR",
+        "ground_truth": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "HON HWA HARDWARE TRADING",
+    "date": "26/04/2017",
+    "address": "NO 37, JALAN MANIS 7, TAMAN SEGAR, 56100 CHERAS, KUALA LUMPUR",
+    "total": "7.20",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "1.2 3/4\" ALUMINIUM ROD",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 7.2,
+        "valid": false,
+        "calculated_total": 6.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 7.2
+  }
+}

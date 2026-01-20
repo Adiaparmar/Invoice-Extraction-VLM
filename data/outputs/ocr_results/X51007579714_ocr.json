@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007579714.jpg",
+  "image_name": "X51007579714.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 91,
+    "extracted_fields": {
+      "date": "03/06/2018",
+      "total": "61.72",
+      "tax": null,
+      "company": "NASI KANDAR PELITA",
+      "address": "000038535168 TAX INVOICE INVOICE # : 1-668631 TIME : 03/06/2018 04:22:16 AM CASHIER : ABDHULLA DINE IN : 55 QTY DESCRIPTION PRICE AMOUNT 3 TEH TARIK 1.50 4.51 S 1 MAGGI SUP 3.90 3.90 S P=** ROTI BAWANG 1.60 1.60 S 4 AYAM GORENG 4.10 16.40 S 1 NASI KANDAR 7.80 7.80 S 1 MAGGI GorENG tELUr... 5.10 5.10 S ~ Indonmie double 6.10 6.10 S 1 INDONMIE DOUBLE 6.10 6.10 S 1 MAGGI GORENC TELUR.. 5.10 5.10 S 3 TEh O LImaU aIs 1.70 5.11 S Sub Total RM 61.72 Round Adjustimt RM -0.02 Total RM 61.70 Payment CASH RM 62.00 Chana RM 0.30 GST 0% RM 0.00 GST ANALYSIS AMT (RM) TAX (RM) S = 0 % 61.70 0.00 Z= 0 % 0.00 0.00 03/06/2018 04:22:16 AM (+) SPL.REQUEST IEL/FAX:05-5415923 TERIMA KASIH SILA DATANG LAGI K"
+    },
+    "full_text_length": 839
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PELITA SAMUDRA PERTAMA (M) SDN BHD.",
+        "ocr_value": "NASI KANDAR PELITA",
+        "gt_similarity": 56,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03/06/2018",
+        "ocr_value": "03/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "61.70",
+        "ocr_value": "61.72",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2-1,JALAN KAMARUDDIN ISA 31400 IPOH,PERAK DARUL RIDZUAN",
+        "ocr_value": "000038535168 TAX INVOICE INVOICE # : 1-668631 TIME : 03/06/2018 04:22:16 AM CASHIER : ABDHULLA DINE IN : 55 QTY DESCRIPTION PRICE AMOUNT 3 TEH TARIK 1.50 4.51 S 1 MAGGI SUP 3.90 3.90 S P=** ROTI BAWANG 1.60 1.60 S 4 AYAM GORENG 4.10 16.40 S 1 NASI KANDAR 7.80 7.80 S 1 MAGGI GorENG tELUr... 5.10 5.10 S ~ Indonmie double 6.10 6.10 S 1 INDONMIE DOUBLE 6.10 6.10 S 1 MAGGI GORENC TELUR.. 5.10 5.10 S 3 TEh O LImaU aIs 1.70 5.11 S Sub Total RM 61.72 Round Adjustimt RM -0.02 Total RM 61.70 Payment CASH RM 62.00 Chana RM 0.30 GST 0% RM 0.00 GST ANALYSIS AMT (RM) TAX (RM) S = 0 % 61.70 0.00 Z= 0 % 0.00 0.00 03/06/2018 04:22:16 AM (+) SPL.REQUEST IEL/FAX:05-5415923 TERIMA KASIH SILA DATANG LAGI K",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 54.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51008030563.jpg",
+  "image_name": "X51008030563.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 42,
+    "extracted_fields": {
+      "date": "02-04-2018",
+      "total": "6.00",
+      "tax": null,
+      "company": "Restoran Wan SHeng",
+      "address": "001335787520 Tax Invoice INV No. : 1075214 Cashier: Thandar Date 02-04-2018 19:30:26 Description Qty U. price Total TAX Milo (B) 2 2.80 5.60 SR Take Away 2 x 0.20 0.40 SR Total OTY: 4 Total (Excluding GST): 5.66 GST payable (6%) : 0.34 Total (Inclusive of GST): 6.00 TOTAL: 6.00 CASH : 6.00 GST Summary Amount (RM) Tax (RM) SR (@ 6%) 5.66 0.34"
+    },
+    "full_text_length": 473
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": "Restoran Wan SHeng",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02-04-2018",
+        "ocr_value": "02-04-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "6.00",
+        "ocr_value": "6.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": "001335787520 Tax Invoice INV No. : 1075214 Cashier: Thandar Date 02-04-2018 19:30:26 Description Qty U. price Total TAX Milo (B) 2 2.80 5.60 SR Take Away 2 x 0.20 0.40 SR Total OTY: 4 Total (Excluding GST): 5.66 GST payable (6%) : 0.34 Total (Inclusive of GST): 6.00 TOTAL: 6.00 CASH : 6.00 GST Summary Amount (RM) Tax (RM) SR (@ 6%) 5.66 0.34",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

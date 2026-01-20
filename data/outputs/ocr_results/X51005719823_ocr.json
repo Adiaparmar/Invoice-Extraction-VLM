@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719823.jpg",
+  "image_name": "X51005719823.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 65,
+    "extracted_fields": {
+      "date": "29/01/2018",
+      "total": "44.94",
+      "tax": "1.26",
+      "company": "SIMPLIFIED TAX INVOICE",
+      "address": "1188096-W GSt NO: 001930047488 NO.47, JALAN 3/36 BUKIT'SRI BINTANG Kepong S210o, Kuala lumpur TEL: 03-6263'8480 FAX: 03-6263 8480 CASH RECEIPT #: CS00123688 DATE: 29/01/2018 Salesperson : C2 TIME: 12:09:00 CASHIER : C2 ITEM QTY U/P AMOUNT 930602 4 3.00 12.00 Z IBUPROFEN FILM COATED TAB 9556492002837 4 3.00 12.00 Z FEBRICOL - RX 10X1O'9 940152 6 3.49 20.94 S NOFlUX TABLet TOTAL QUANTITY 14 SUB-TOTAL 44.94 DISC 0.00 GST 1.26 ROUNDING 0.00 TOTAL 46-20 MASTER 46-20 CHANGE 0.00 Goods sold are not Returnable, THANK YOU. S=STANDARD RATED"
+    },
+    "full_text_length": 667
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AA PHARMACY",
+        "ocr_value": "SIMPLIFIED TAX INVOICE",
+        "gt_similarity": 27,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29/01/2018",
+        "ocr_value": "29/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "46.20",
+        "ocr_value": "44.94",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "1.26",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+        "ocr_value": "1188096-W GSt NO: 001930047488 NO.47, JALAN 3/36 BUKIT'SRI BINTANG Kepong S210o, Kuala lumpur TEL: 03-6263'8480 FAX: 03-6263 8480 CASH RECEIPT #: CS00123688 DATE: 29/01/2018 Salesperson : C2 TIME: 12:09:00 CASHIER : C2 ITEM QTY U/P AMOUNT 930602 4 3.00 12.00 Z IBUPROFEN FILM COATED TAB 9556492002837 4 3.00 12.00 Z FEBRICOL - RX 10X1O'9 940152 6 3.49 20.94 S NOFlUX TABLet TOTAL QUANTITY 14 SUB-TOTAL 44.94 DISC 0.00 GST 1.26 ROUNDING 0.00 TOTAL 46-20 MASTER 46-20 CHANGE 0.00 Goods sold are not Returnable, THANK YOU. S=STANDARD RATED",
+        "gt_similarity": 92,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 51.8
+    }
+  },
+  "errors": []
+}

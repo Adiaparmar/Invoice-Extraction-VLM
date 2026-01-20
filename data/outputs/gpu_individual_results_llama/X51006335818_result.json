@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51006335818.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Segi Cash & Carry Sdn. Bhd",
+      "date": "06/02/2017",
+      "address": "PT17920, SEKSYEN U9, 40150 SHAH ALAM, SELANGOR DARUL EHSAN.",
+      "total": 27.0,
+      "tax": 1.53,
+      "category": "retail",
+      "items": [
+        {
+          "name": "KJ ESSENCE MERAH CERAH 25G",
+          "quantity": 5,
+          "unit_price": 12.19,
+          "total": 61.95
+        },
+        {
+          "name": "STAR ORANGE FLAVOUR 25ML",
+          "quantity": 3,
+          "unit_price": 7.47,
+          "total": 22.41
+        },
+        {
+          "name": "KJ ESSENCE HIJAU EPAL 25G",
+          "quantity": 3,
+          "unit_price": 7.32,
+          "total": 21.96
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"Segi Cash & Carry Sdn. Bhd\",\n  \"date\": \"06/02/2017\",\n  \"address\": \"PT17920, SEKSYEN U9, 40150 SHAH ALAM, SELANGOR DARUL EHSAN.\",\n  \"total\": 27.00,\n  \"tax\": 1.53,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"KJ ESSENCE MERAH CERAH 25G\", \"quantity\": 5, \"unit_price\": 12.19, \"total\": 61.95},\n    {\"name\": \"STAR ORANGE FLAVOUR 25ML\", \"quantity\": 3, \"unit_price\": 7.47, \"total\": 22.41},\n    {\"name\": \"KJ ESSENCE HIJAU EPAL 25G\", \"quantity\": 3, \"unit_price\": 7.32, \"total\": 21.96}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "KJ ESSENCE MERAH CERAH 25G",
+        "quantity": 5.0,
+        "unit_price": 12.19,
+        "total": 61.95,
+        "valid": false,
+        "calculated_total": 60.95
+      },
+      {
+        "name": "STAR ORANGE FLAVOUR 25ML",
+        "quantity": 3.0,
+        "unit_price": 7.47,
+        "total": 22.41,
+        "valid": true,
+        "calculated_total": 22.41
+      },
+      {
+        "name": "KJ ESSENCE HIJAU EPAL 25G",
+        "quantity": 3.0,
+        "unit_price": 7.32,
+        "total": 21.96,
+        "valid": true,
+        "calculated_total": 21.96
+      }
+    ],
+    "calculated_total": 106.32,
+    "invoice_total": 27.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 79.32,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Segi Cash & Carry Sdn. Bhd",
+        "ground_truth": "SEGI CASH & CARRY SDN.BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/02/2017",
+        "ground_truth": "06 FEB 2017",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 27.0,
+        "ground_truth": "27.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.53,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "PT17920, SEKSYEN U9, 40150 SHAH ALAM, SELANGOR DARUL EHSAN.",
+        "ground_truth": "PT17920, SEKSYEN U9, 40150 SHAH ALAM, SELANGOR DARUL EHSAN.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 73.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Segi Cash & Carry Sdn. Bhd",
+    "date": "06/02/2017",
+    "address": "PT17920, SEKSYEN U9, 40150 SHAH ALAM, SELANGOR DARUL EHSAN.",
+    "total": 27.0,
+    "tax": 1.53,
+    "category": "retail",
+    "items": [
+      {
+        "name": "KJ ESSENCE MERAH CERAH 25G",
+        "quantity": 5.0,
+        "unit_price": 12.19,
+        "total": 61.95,
+        "valid": false,
+        "calculated_total": 60.95
+      },
+      {
+        "name": "STAR ORANGE FLAVOUR 25ML",
+        "quantity": 3.0,
+        "unit_price": 7.47,
+        "total": 22.41,
+        "valid": true,
+        "calculated_total": 22.41
+      },
+      {
+        "name": "KJ ESSENCE HIJAU EPAL 25G",
+        "quantity": 3.0,
+        "unit_price": 7.32,
+        "total": 21.96,
+        "valid": true,
+        "calculated_total": 21.96
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 106.32
+  }
+}

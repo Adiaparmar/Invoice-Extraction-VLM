@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51005433548.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Pasar Mini Jin Seng",
+      "date": "03/03/18",
+      "address": "379, Jalan Permas Satu, Bandar Baru Permas Jaya, 81750 Plentong, Johor.",
+      "total": 33.8,
+      "tax": 0.77,
+      "category": "retail",
+      "items": [
+        {
+          "name": "Vegetables",
+          "quantity": 1,
+          "unit_price": 16.0,
+          "total": 16.0
+        },
+        {
+          "name": "Telur / Telur Masin",
+          "quantity": 1,
+          "unit_price": 2.4,
+          "total": 2.4
+        },
+        {
+          "name": "Vegetables",
+          "quantity": 1,
+          "unit_price": 1.8,
+          "total": 1.8
+        },
+        {
+          "name": "Oil Stewed Pork 250g",
+          "quantity": 1,
+          "unit_price": 6.8,
+          "total": 6.8
+        },
+        {
+          "name": "Botan Ikan Sardin 425g",
+          "quantity": 1,
+          "unit_price": 6.8,
+          "total": 6.8
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Pasar Mini Jin Seng\", \"date\": \"03/03/18\", \"address\": \"379, Jalan Permas Satu, Bandar Baru Permas Jaya, 81750 Plentong, Johor.\", \"total\": 33.80, \"tax\": 0.77, \"category\": \"retail\", \"items\": [ { \"name\": \"Vegetables\", \"quantity\": 1, \"unit_price\": 16.00, \"total\": 16.00 }, { \"name\": \"Telur / Telur Masin\", \"quantity\": 1, \"unit_price\": 2.40, \"total\": 2.40 }, { \"name\": \"Vegetables\", \"quantity\": 1, \"unit_price\": 1.80, \"total\": 1.80 }, { \"name\": \"Oil Stewed Pork 250g\", \"quantity\": 1, \"unit_price\": 6.80, \"total\": 6.80 }, { \"name\": \"Botan Ikan Sardin 425g\", \"quantity\": 1, \"unit_price\": 6.80, \"total\": 6.80 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Vegetables",
+        "quantity": 1.0,
+        "unit_price": 16.0,
+        "total": 16.0,
+        "valid": true,
+        "calculated_total": 16.0
+      },
+      {
+        "name": "Telur / Telur Masin",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "Vegetables",
+        "quantity": 1.0,
+        "unit_price": 1.8,
+        "total": 1.8,
+        "valid": true,
+        "calculated_total": 1.8
+      },
+      {
+        "name": "Oil Stewed Pork 250g",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      },
+      {
+        "name": "Botan Ikan Sardin 425g",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      }
+    ],
+    "calculated_total": 33.8,
+    "invoice_total": 33.8,
+    "totals_match": true,
+    "item_count": 5,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Pasar Mini Jin Seng",
+        "ground_truth": "PASAR MINI JIN SENG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/03/18",
+        "ground_truth": "03/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 33.8,
+        "ground_truth": "33.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.77,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "379, Jalan Permas Satu, Bandar Baru Permas Jaya, 81750 Plentong, Johor.",
+        "ground_truth": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Pasar Mini Jin Seng",
+    "date": "03/03/18",
+    "address": "379, Jalan Permas Satu, Bandar Baru Permas Jaya, 81750 Plentong, Johor.",
+    "total": 33.8,
+    "tax": 0.77,
+    "category": "retail",
+    "items": [
+      {
+        "name": "Vegetables",
+        "quantity": 1.0,
+        "unit_price": 16.0,
+        "total": 16.0,
+        "valid": true,
+        "calculated_total": 16.0
+      },
+      {
+        "name": "Telur / Telur Masin",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "Vegetables",
+        "quantity": 1.0,
+        "unit_price": 1.8,
+        "total": 1.8,
+        "valid": true,
+        "calculated_total": 1.8
+      },
+      {
+        "name": "Oil Stewed Pork 250g",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      },
+      {
+        "name": "Botan Ikan Sardin 425g",
+        "quantity": 1.0,
+        "unit_price": 6.8,
+        "total": 6.8,
+        "valid": true,
+        "calculated_total": 6.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": true,
+    "calculated_total": 33.8
+  }
+}

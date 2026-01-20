@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846289.jpg",
+  "image_name": "X51007846289.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 87,
+    "extracted_fields": {
+      "date": "07/06/2018",
+      "total": "15.00",
+      "tax": null,
+      "company": ".*",
+      "address": "1= A • A060 . MOONLIGHT CAKE HOUSE SDN BHD 862725-U \"r. : (GST Reg No: 001559298048) A . No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya * 81750 Johor Bahru, Johor. Tel No.: 07-387 3322 www.moonlightcake.com Table : Counter Invoice No: SP-nu11-18/06/07-1017888 Date : 07/06/2018 18:17:39 Payment Type: Cash Member Number: 3000000100068587 * TAKE AWAY RM4.15 ST T-Dark Seed Grain Bread *# RM-0.20 Discount RM3.30 ST T-Green Tea Mochi *# — RM-0.16 Discount > RM3.70 ST T-Honey Walnut *# : RM-0.18 Discount RM4.60 ST T-Saha Bread *# Y RM-0.23 Discount Total (Incl GST"
+    },
+    "full_text_length": 824
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MOONLIGHT CAKE HOUSE SDN BHD",
+        "ocr_value": ".*",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "07/06/2018",
+        "ocr_value": "07/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM15.00",
+        "ocr_value": "15.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.1, JALAN PERMAS 10/5, BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU, JOHOR.",
+        "ocr_value": "1= A • A060 . MOONLIGHT CAKE HOUSE SDN BHD 862725-U \"r. : (GST Reg No: 001559298048) A . No.1, Jalan Permas 10/5, Bandar Baru Permas Jaya * 81750 Johor Bahru, Johor. Tel No.: 07-387 3322 www.moonlightcake.com Table : Counter Invoice No: SP-nu11-18/06/07-1017888 Date : 07/06/2018 18:17:39 Payment Type: Cash Member Number: 3000000100068587 * TAKE AWAY RM4.15 ST T-Dark Seed Grain Bread *# RM-0.20 Discount RM3.30 ST T-Green Tea Mochi *# — RM-0.16 Discount > RM3.70 ST T-Honey Walnut *# : RM-0.18 Discount RM4.60 ST T-Saha Bread *# Y RM-0.23 Discount Total (Incl GST",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 59.4
+    }
+  },
+  "errors": []
+}

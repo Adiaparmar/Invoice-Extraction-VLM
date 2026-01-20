@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005806719.jpg",
+  "image_name": "X51005806719.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 66,
+    "extracted_fields": {
+      "date": "13/01/201",
+      "total": "59.43",
+      "tax": "3.57",
+      "company": "POSTED",
+      "address": "03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID : 000816205824 TAX INVOICE Doc No : CS00039037 Date: 13/01/201, Cashier : USER Time: 2337.00 Salesperson 1 Ref (GST) (GST) Item Qty S/Price S/Price Amouni Tax KIT01 3 19.81 21.00 63.00 SR KITCHENWARE Total Qty. 3 63.00 Total Sales (Exciuding GST) : 59.43 Discount 0.00 Total GST : 3.57 Rounding: 0.00 Total Sales (Inclusive of GsT) : 63.00 CASH : 70.00 Change : 7.00 POSTED IARY % Amt (RM) Tax(F(M) 6 59.43 3.57 SDN BHD Total : 59.43 3.57 956-H ASAR BORONG D ARE NOT RETURNABLE, THANK YOU"
+    },
+    "full_text_length": 671
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SATU KAMPUNG ENTERPRISE SDN BHD",
+        "ocr_value": "POSTED",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/01/2018",
+        "ocr_value": "13/01/201",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "63.00",
+        "ocr_value": "59.43",
+        "gt_similarity": 20,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "3.57",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 42, PASAR BORONG SELANGOR JALAN PUTRA PERMAI, 43300 SERI KEMBANGAN. SELANGOR.",
+        "ocr_value": "03-8938 2188 SATUKAMPUNGESB@GMAIL.COM GST ID : 000816205824 TAX INVOICE Doc No : CS00039037 Date: 13/01/201, Cashier : USER Time: 2337.00 Salesperson 1 Ref (GST) (GST) Item Qty S/Price S/Price Amouni Tax KIT01 3 19.81 21.00 63.00 SR KITCHENWARE Total Qty. 3 63.00 Total Sales (Exciuding GST) : 59.43 Discount 0.00 Total GST : 3.57 Rounding: 0.00 Total Sales (Inclusive of GsT) : 63.00 CASH : 70.00 Change : 7.00 POSTED IARY % Amt (RM) Tax(F(M) 6 59.43 3.57 SDN BHD Total : 59.43 3.57 956-H ASAR BORONG D ARE NOT RETURNABLE, THANK YOU",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 4,
+      "avg_similarity": 38.6
+    }
+  },
+  "errors": []
+}

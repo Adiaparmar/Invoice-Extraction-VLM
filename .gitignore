@@ -34,9 +34,6 @@ wheels/
 *.swo
 
 # Data
-data/raw/
-data/processed/
-data/outputs/
 *.jpg
 *.png
 *.jpeg
@@ -63,4 +60,4 @@ reports/
 *.html
 *.csv
 
-/data
+/data/test

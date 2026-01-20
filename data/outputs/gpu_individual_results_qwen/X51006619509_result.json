@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51006619509.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GUDANG HASIL RESTAURANT SDN BHD",
+      "date": "02/12/2016",
+      "address": "NO.33, LRG HANG JEBAT, MELAKA",
+      "total": "15.80",
+      "tax": "14.91",
+      "category": "meals",
+      "items": [
+        {
+          "name": "PEANUT C. CRC200G",
+          "quantity": 1,
+          "unit_price": 7.9,
+          "total": 7.9
+        },
+        {
+          "name": "TARO C. CRAC 200G",
+          "quantity": 1,
+          "unit_price": 7.9,
+          "total": 7.9
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GUDANG HASIL RESTAURANT SDN BHD\",\n  \"date\": \"02/12/2016\",\n  \"address\": \"NO.33, LRG HANG JEBAT, MELAKA\",\n  \"total\": \"15.80\",\n  \"tax\": \"14.91\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"PEANUT C. CRC200G\", \"quantity\": 1, \"unit_price\": 7.90, \"total\": 7.90},\n    {\"name\": \"TARO C. CRAC 200G\", \"quantity\": 1, \"unit_price\": 7.90, \"total\": 7.90}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PEANUT C. CRC200G",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      },
+      {
+        "name": "TARO C. CRAC 200G",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      }
+    ],
+    "calculated_total": 15.8,
+    "invoice_total": 15.8,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GUDANG HASIL RESTAURANT SDN BHD",
+        "ground_truth": "GUDANG HASIL RESTAURANT SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/12/2016",
+        "ground_truth": "02-12-2016",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "15.80",
+        "ground_truth": "RM15.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "14.91",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.33, LRG HANG JEBAT, MELAKA",
+        "ground_truth": "NO. 33, LRG HANG JEBAT, MELAKA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GUDANG HASIL RESTAURANT SDN BHD",
+    "date": "02/12/2016",
+    "address": "NO.33, LRG HANG JEBAT, MELAKA",
+    "total": "15.80",
+    "tax": "14.91",
+    "category": "meals",
+    "items": [
+      {
+        "name": "PEANUT C. CRC200G",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      },
+      {
+        "name": "TARO C. CRAC 200G",
+        "quantity": 1.0,
+        "unit_price": 7.9,
+        "total": 7.9,
+        "valid": true,
+        "calculated_total": 7.9
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 15.8
+  }
+}

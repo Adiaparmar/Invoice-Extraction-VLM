@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619704.jpg",
+  "image_name": "X51006619704.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 49,
+    "extracted_fields": {
+      "date": "21-51-61",
+      "total": "1.86",
+      "tax": null,
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "address": "000306020352) (SELAYANG MALL) -TAX INVOICE-- CNY DrCOR 14-5RH 7X7.5CM *S J632 - 10/2000 8711378 4 X 0.60 2.40 COLANDER 12609H*VS *S MB52/3 - 6/96 6934091490591 1 X 3.90 3.90 MOUSE PAD L-11 *S NG31/2 - 25/400 8991370 1 X 3.90 3.90 CUSHION 42*42CM *S JA21-51-61 - 5/60 9064526 2 X 11.30 0 22.60 Item(s) # 4 Qty(s) : 8 TOTAL INCL. GST@6X RM 32.80 CASH RM 53.00 CHANGE RM 20.20 GST @6% included in total RM 1.86 11-01-16 13:02 SH01 ZJ08 T3 R000271921 OPERATOR SLC - NOR RUZITA EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 693
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11-01-16",
+        "ocr_value": "21-51-61",
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 32.80",
+        "ocr_value": "1.86",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (SELAYANG MALL) -TAX INVOICE-- CNY DrCOR 14-5RH 7X7.5CM *S J632 - 10/2000 8711378 4 X 0.60 2.40 COLANDER 12609H*VS *S MB52/3 - 6/96 6934091490591 1 X 3.90 3.90 MOUSE PAD L-11 *S NG31/2 - 25/400 8991370 1 X 3.90 3.90 CUSHION 42*42CM *S JA21-51-61 - 5/60 9064526 2 X 11.30 0 22.60 Item(s) # 4 Qty(s) : 8 TOTAL INCL. GST@6X RM 32.80 CASH RM 53.00 CHANGE RM 20.20 GST @6% included in total RM 1.86 11-01-16 13:02 SH01 ZJ08 T3 R000271921 OPERATOR SLC - NOR RUZITA EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 50.6
+    }
+  },
+  "errors": []
+}

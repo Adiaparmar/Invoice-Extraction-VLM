@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846379.jpg",
+  "image_name": "X51007846379.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 110,
+    "extracted_fields": {
+      "date": "03/06/2018",
+      "total": "79.44",
+      "tax": "0.01",
+      "company": "AEON CO. (M) BHD (126926-H)",
+      "address": "7. AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR t GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2230 HRS FRI-SAT:1000 HRS - 2300 HRS . r VALUED CUSTOMER: 1250065685 3.20SR 1x 000002007038 - I/BERG LETTUCE 17.92SR 1x 000006246570 F 1 DRIED FIGS 10.30SR 1x 000000812627 US RED GLOBE 6.50SR 1x 000005550036 LE ORGANIC SOYB 1 8.505R 1x 000005550036 4 LE ORGANIC SOYB $\\frac{ }$ 0.60SR 1x 000000802185 HOLLAND POTATO 1x 000000342827 16.50SR CF TWIN PACK RA"
+    },
+    "full_text_length": 1175
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "AEON CO. (M) BHD (126926-H)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "03/06/2018",
+        "ocr_value": "03/06/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "79.45",
+        "ocr_value": "79.44",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.01",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "7. AEON CO. (M) BHD (126926-H) 3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR t GST ID : 002017394688 SHOPPING HOURS SUN-THU: 1000 HRS - 2230 HRS FRI-SAT:1000 HRS - 2300 HRS . r VALUED CUSTOMER: 1250065685 3.20SR 1x 000002007038 - I/BERG LETTUCE 17.92SR 1x 000006246570 F 1 DRIED FIGS 10.30SR 1x 000000812627 US RED GLOBE 6.50SR 1x 000005550036 LE ORGANIC SOYB 1 8.505R 1x 000005550036 4 LE ORGANIC SOYB $\\frac{ }$ 0.60SR 1x 000000802185 HOLLAND POTATO 1x 000000342827 16.50SR CF TWIN PACK RA",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 76.0
+    }
+  },
+  "errors": []
+}

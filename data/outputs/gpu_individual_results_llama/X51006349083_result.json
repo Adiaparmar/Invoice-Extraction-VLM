@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006349083.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "CHA FOR TEA",
+      "date": "19/04/2018",
+      "address": "1-1, CENTRAL PARK, JALAN PJU5/13, DATAPAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+      "total": 46.25,
+      "tax": 2.62,
+      "category": "meals",
+      "items": [
+        {
+          "name": "MUSHROOM BR",
+          "quantity": 1,
+          "unit_price": 12.9,
+          "total": 12.9
+        },
+        {
+          "name": "SIZZLING PO",
+          "quantity": 1,
+          "unit_price": 13.9,
+          "total": 13.9
+        },
+        {
+          "name": "BLACK SUGAR",
+          "quantity": 1,
+          "unit_price": 11.9,
+          "total": 11.9
+        },
+        {
+          "name": "BROWN SUGAR",
+          "quantity": 1,
+          "unit_price": 4.95,
+          "total": 4.95
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"CHA FOR TEA\",\n  \"date\": \"19/04/2018\",\n  \"address\": \"1-1, CENTRAL PARK, JALAN PJU5/13, DATAPAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR\",\n  \"total\": 46.25,\n  \"tax\": 2.62,\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"MUSHROOM BR\", \"quantity\": 1, \"unit_price\": 12.90, \"total\": 12.90},\n    {\"name\": \"SIZZLING PO\", \"quantity\": 1, \"unit_price\": 13.90, \"total\": 13.90},\n    {\"name\": \"BLACK SUGAR\", \"quantity\": 1, \"unit_price\": 11.90, \"total\": 11.90},\n    {\"name\": \"BROWN SUGAR\", \"quantity\": 1, \"unit_price\": 4.95, \"total\": 4.95}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "MUSHROOM BR",
+        "quantity": 1.0,
+        "unit_price": 12.9,
+        "total": 12.9,
+        "valid": true,
+        "calculated_total": 12.9
+      },
+      {
+        "name": "SIZZLING PO",
+        "quantity": 1.0,
+        "unit_price": 13.9,
+        "total": 13.9,
+        "valid": true,
+        "calculated_total": 13.9
+      },
+      {
+        "name": "BLACK SUGAR",
+        "quantity": 1.0,
+        "unit_price": 11.9,
+        "total": 11.9,
+        "valid": true,
+        "calculated_total": 11.9
+      },
+      {
+        "name": "BROWN SUGAR",
+        "quantity": 1.0,
+        "unit_price": 4.95,
+        "total": 4.95,
+        "valid": true,
+        "calculated_total": 4.95
+      }
+    ],
+    "calculated_total": 43.65,
+    "invoice_total": 46.25,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 2.5999999999999943,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "CHA FOR TEA",
+        "ground_truth": "CHA FOR TEA",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/04/2018",
+        "ground_truth": "19/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 46.25,
+        "ground_truth": "RM46.25",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 2.62,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "1-1, CENTRAL PARK, JALAN PJU5/13, DATAPAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+        "ground_truth": "1-1, CENTRAL PARK , JALAN PJU5/13, DATARAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "CHA FOR TEA",
+    "date": "19/04/2018",
+    "address": "1-1, CENTRAL PARK, JALAN PJU5/13, DATAPAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+    "total": 46.25,
+    "tax": 2.62,
+    "category": "meals",
+    "items": [
+      {
+        "name": "MUSHROOM BR",
+        "quantity": 1.0,
+        "unit_price": 12.9,
+        "total": 12.9,
+        "valid": true,
+        "calculated_total": 12.9
+      },
+      {
+        "name": "SIZZLING PO",
+        "quantity": 1.0,
+        "unit_price": 13.9,
+        "total": 13.9,
+        "valid": true,
+        "calculated_total": 13.9
+      },
+      {
+        "name": "BLACK SUGAR",
+        "quantity": 1.0,
+        "unit_price": 11.9,
+        "total": 11.9,
+        "valid": true,
+        "calculated_total": 11.9
+      },
+      {
+        "name": "BROWN SUGAR",
+        "quantity": 1.0,
+        "unit_price": 4.95,
+        "total": 4.95,
+        "valid": true,
+        "calculated_total": 4.95
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 43.65
+  }
+}

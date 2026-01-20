@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51005268408.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "99 SPEED MART S/B",
+      "date": "20-11-17",
+      "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2",
+      "total": "169.80",
+      "tax": "9.61",
+      "category": "retail",
+      "items": [
+        {
+          "name": "PEDIASURE COMPLETE S3S",
+          "quantity": 1,
+          "unit_price": 117.9,
+          "total": 117.9
+        },
+        {
+          "name": "069 MILK 2KG",
+          "quantity": 1,
+          "unit_price": 34.9,
+          "total": 34.9
+        },
+        {
+          "name": "2709 ZING HEING OAT & WHEAT",
+          "quantity": 1,
+          "unit_price": 4.1,
+          "total": 4.1
+        },
+        {
+          "name": "2893 DISNEY O5112 WIDE NECK",
+          "quantity": 1,
+          "unit_price": 5.89,
+          "total": 5.89
+        },
+        {
+          "name": "4385 JOHNSONS PK5.5 2IN1 BO",
+          "quantity": 1,
+          "unit_price": 6.99,
+          "total": 6.99
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"99 SPEED MART S/B\",\n  \"date\": \"20-11-17\",\n  \"address\": \"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2\",\n  \"total\": \"169.80\",\n  \"tax\": \"9.61\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"PEDIASURE COMPLETE S3S\", \"quantity\": 1, \"unit_price\": 117.90, \"total\": 117.90},\n    {\"name\": \"069 MILK 2KG\", \"quantity\": 1, \"unit_price\": 34.90, \"total\": 34.90},\n    {\"name\": \"2709 ZING HEING OAT & WHEAT\", \"quantity\": 1, \"unit_price\": 4.10, \"total\": 4.10},\n    {\"name\": \"2893 DISNEY O5112 WIDE NECK\", \"quantity\": 1, \"unit_price\": 5.89, \"total\": 5.89},\n    {\"name\": \"4385 JOHNSONS PK5.5 2IN1 BO\", \"quantity\": 1, \"unit_price\": 6.99, \"total\": 6.99}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PEDIASURE COMPLETE S3S",
+        "quantity": 1.0,
+        "unit_price": 117.9,
+        "total": 117.9,
+        "valid": true,
+        "calculated_total": 117.9
+      },
+      {
+        "name": "069 MILK 2KG",
+        "quantity": 1.0,
+        "unit_price": 34.9,
+        "total": 34.9,
+        "valid": true,
+        "calculated_total": 34.9
+      },
+      {
+        "name": "2709 ZING HEING OAT & WHEAT",
+        "quantity": 1.0,
+        "unit_price": 4.1,
+        "total": 4.1,
+        "valid": true,
+        "calculated_total": 4.1
+      },
+      {
+        "name": "2893 DISNEY O5112 WIDE NECK",
+        "quantity": 1.0,
+        "unit_price": 5.89,
+        "total": 5.89,
+        "valid": true,
+        "calculated_total": 5.89
+      },
+      {
+        "name": "4385 JOHNSONS PK5.5 2IN1 BO",
+        "quantity": 1.0,
+        "unit_price": 6.99,
+        "total": 6.99,
+        "valid": true,
+        "calculated_total": 6.99
+      }
+    ],
+    "calculated_total": 169.78,
+    "invoice_total": 169.8,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.020000000000010232,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "99 SPEED MART S/B",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20-11-17",
+        "ground_truth": "20-11-17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "169.80",
+        "ground_truth": "169.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "9.61",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "99 SPEED MART S/B",
+    "date": "20-11-17",
+    "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2",
+    "total": "169.80",
+    "tax": "9.61",
+    "category": "retail",
+    "items": [
+      {
+        "name": "PEDIASURE COMPLETE S3S",
+        "quantity": 1.0,
+        "unit_price": 117.9,
+        "total": 117.9,
+        "valid": true,
+        "calculated_total": 117.9
+      },
+      {
+        "name": "069 MILK 2KG",
+        "quantity": 1.0,
+        "unit_price": 34.9,
+        "total": 34.9,
+        "valid": true,
+        "calculated_total": 34.9
+      },
+      {
+        "name": "2709 ZING HEING OAT & WHEAT",
+        "quantity": 1.0,
+        "unit_price": 4.1,
+        "total": 4.1,
+        "valid": true,
+        "calculated_total": 4.1
+      },
+      {
+        "name": "2893 DISNEY O5112 WIDE NECK",
+        "quantity": 1.0,
+        "unit_price": 5.89,
+        "total": 5.89,
+        "valid": true,
+        "calculated_total": 5.89
+      },
+      {
+        "name": "4385 JOHNSONS PK5.5 2IN1 BO",
+        "quantity": 1.0,
+        "unit_price": 6.99,
+        "total": 6.99,
+        "valid": true,
+        "calculated_total": 6.99
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 169.78
+  }
+}

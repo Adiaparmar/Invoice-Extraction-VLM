@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005763999.jpg",
+  "image_name": "X51005763999.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 64,
+    "extracted_fields": {
+      "date": null,
+      "total": null,
+      "tax": "673.99",
+      "company": "Segi Cash & Carry Sdn. Bhd/(317041-W)",
+      "address": "1KG) 2 x 4.51 9.02 9 IKAN BILIS C TIMBANG 1.36 x 55.00 74.80 Z AJINOMOTO 20XIKG 1 x 210.00 210.00 S SEGI/LEMBU EMAS OIL 17KG+- 1 x 69.90 69.90 Z ARC TEPUNG UBI 1OX1KG 1 x 28.00 28.00 Z No of items: 11 Subtotal Incl. GST:RM 673.99 Rounding:RM 0.01 Total Incl. GST:RM 674.00 VISA XXXXXXXXXXXX7118: 674.00 Change:RM 0.00 Savings:RM 1.60 Missed Foint Today: 659 ************** GST Summ*ry ************* GST Code Amount(RM) Tax(RM) S @6.0% 234.63 14.09 Z @0.0X 425.27 0.00 xxx***x*x****x***xx*x*x*x*x***xxx*x Ref No: 00600666580062513 Goods Sold Are Not Returnable. TQ 1"
+    },
+    "full_text_length": 909
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SEGI CASH & CARRY SDN. BHD.",
+        "ocr_value": "Segi Cash & Carry Sdn. Bhd/(317041-W)",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "06 JAN 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "674.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "673.99",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "PT17920 SEK U9, SHAH ALAM",
+        "ocr_value": "1KG) 2 x 4.51 9.02 9 IKAN BILIS C TIMBANG 1.36 x 55.00 74.80 Z AJINOMOTO 20XIKG 1 x 210.00 210.00 S SEGI/LEMBU EMAS OIL 17KG+- 1 x 69.90 69.90 Z ARC TEPUNG UBI 1OX1KG 1 x 28.00 28.00 Z No of items: 11 Subtotal Incl. GST:RM 673.99 Rounding:RM 0.01 Total Incl. GST:RM 674.00 VISA XXXXXXXXXXXX7118: 674.00 Change:RM 0.00 Savings:RM 1.60 Missed Foint Today: 659 ************** GST Summ*ry ************* GST Code Amount(RM) Tax(RM) S @6.0% 234.63 14.09 Z @0.0X 425.27 0.00 xxx***x*x****x***xx*x*x*x*x***xxx*x Ref No: 00600666580062513 Goods Sold Are Not Returnable. TQ 1",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 26.4
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005724624.jpg",
+  "image_name": "X51005724624.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 76,
+    "extracted_fields": {
+      "date": "16/03/2018",
+      "total": "128.00",
+      "tax": "7.68",
+      "company": "KEDAI PAPAN YEW CHUAN",
+      "address": "0005583085-K) LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR. TEL : 03-87686092 FAX : 03-87686092 GST ID : 000781500416 TAX INVOICE Bill To . SUCI ALAM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGKIL SELANGOR 017-6057770 Doc No. : CS00010855 Date: 16/03/2018 Cashier : USER Time: 08:45:00 Salesperson Ref.: (GST) (GST) Item Qty S/Price S/Price Amount Tax 100140 4 24.00 25.44 101.76 SR BESIY 12 (CQ) 100135 4 8.00 8.48 33.92 SR BESI R 5.5 (CQ) Total Qty 8 135.68 Total Sales (Excluding GST): 128.00 Discount : 0.00 Total GST : 7.68 Rounding: 0.00 Total Sales (Inclusive of GST): 135.68 CASH : 150.00 Change : 14.32 GST SUMMARY Tax Code %r$ Amt(RM) Tax(RM) SR 6 128.00 7.68 Total : 128.00 7.68 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 768
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI PAPAN YEW CHUAN",
+        "ocr_value": "KEDAI PAPAN YEW CHUAN",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "16/03/2018",
+        "ocr_value": "16/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "135.68",
+        "ocr_value": "128.00",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "7.68",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+        "ocr_value": "0005583085-K) LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR. TEL : 03-87686092 FAX : 03-87686092 GST ID : 000781500416 TAX INVOICE Bill To . SUCI ALAM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGKIL SELANGOR 017-6057770 Doc No. : CS00010855 Date: 16/03/2018 Cashier : USER Time: 08:45:00 Salesperson Ref.: (GST) (GST) Item Qty S/Price S/Price Amount Tax 100140 4 24.00 25.44 101.76 SR BESIY 12 (CQ) 100135 4 8.00 8.48 33.92 SR BESI R 5.5 (CQ) Total Qty 8 135.68 Total Sales (Excluding GST): 128.00 Discount : 0.00 Total GST : 7.68 Rounding: 0.00 Total Sales (Inclusive of GST): 135.68 CASH : 150.00 Change : 14.32 GST SUMMARY Tax Code %r$ Amt(RM) Tax(RM) SR 6 128.00 7.68 Total : 128.00 7.68 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 66.6
+    }
+  },
+  "errors": []
+}

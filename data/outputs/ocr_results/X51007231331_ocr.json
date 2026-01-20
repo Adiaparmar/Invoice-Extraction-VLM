@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007231331.jpg",
+  "image_name": "X51007231331.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 83,
+    "extracted_fields": {
+      "date": null,
+      "total": "7.80",
+      "tax": null,
+      "company": "AO5048",
+      "address": "18051102160270 Total Item Qty SR I00100000056-Fried N00dle (S) $2.00 $2.00 1 SR 100100000004- Egg $1.10 $1.10 : SR I00100000015- Vegetable 7 $1.10 $1.10 1 3 SR I00100000001- Chicken $2.70 $2.70 1 SR I00100000065-Add Meats $0.90 $0.90 1 3 Total Amount: $7.80 GST @6%: $0.44 Nett Total: $7.80 Amount Payment Mode * 4 $7.80 CASH Change $0.00 Amount($) Tax($) GST Summary 7 36 SR = GST @6% 0.44 GST REG #00065: '95584 BAR WANG RICE@PE: MAS JAYA (Price Inclusive Of GST) Thank You & Come Again! $ Like and Follow Us on Facebook! Facebook.com/BarWangRice $ • - . ** $ •• in i i { : 1 : + , a *"
+    },
+    "full_text_length": 771
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "ocr_value": "AO5048",
+        "gt_similarity": 17,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11 MAY 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "$7.80",
+        "ocr_value": "7.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+        "ocr_value": "18051102160270 Total Item Qty SR I00100000056-Fried N00dle (S) $2.00 $2.00 1 SR 100100000004- Egg $1.10 $1.10 : SR I00100000015- Vegetable 7 $1.10 $1.10 1 3 SR I00100000001- Chicken $2.70 $2.70 1 SR I00100000065-Add Meats $0.90 $0.90 1 3 Total Amount: $7.80 GST @6%: $0.44 Nett Total: $7.80 Amount Payment Mode * 4 $7.80 CASH Change $0.00 Amount($) Tax($) GST Summary 7 36 SR = GST @6% 0.44 GST REG #00065: '95584 BAR WANG RICE@PE: MAS JAYA (Price Inclusive Of GST) Thank You & Come Again! $ Like and Follow Us on Facebook! Facebook.com/BarWangRice $ • - . ** $ •• in i i { : 1 : + , a *",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 30.6
+    }
+  },
+  "errors": []
+}

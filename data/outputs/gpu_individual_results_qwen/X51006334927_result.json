@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006334927.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "CALTEX",
+      "date": "17/11/16",
+      "address": "BIRU PETROLEUM\nCO.NO:001684044-P\nKELANA JAYA. 47301 PETALING\nSELANGOR DARUL EHSAN.",
+      "total": "6.40",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Sweetie Ban Kacang Merah",
+          "quantity": 1,
+          "unit_price": 3.2,
+          "total": 3.2
+        },
+        {
+          "name": "Sweetie Potato Bun",
+          "quantity": 1,
+          "unit_price": 3.2,
+          "total": 3.2
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"CALTEX\",\n  \"date\": \"17/11/16\",\n  \"address\": \"BIRU PETROLEUM\\nCO.NO:001684044-P\\nKELANA JAYA. 47301 PETALING\\nSELANGOR DARUL EHSAN.\",\n  \"total\": \"6.40\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Sweetie Ban Kacang Merah\", \"quantity\": 1, \"unit_price\": 3.20, \"total\": 3.20},\n    {\"name\": \"Sweetie Potato Bun\", \"quantity\": 1, \"unit_price\": 3.20, \"total\": 3.20}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Sweetie Ban Kacang Merah",
+        "quantity": 1.0,
+        "unit_price": 3.2,
+        "total": 3.2,
+        "valid": true,
+        "calculated_total": 3.2
+      },
+      {
+        "name": "Sweetie Potato Bun",
+        "quantity": 1.0,
+        "unit_price": 3.2,
+        "total": 3.2,
+        "valid": true,
+        "calculated_total": 3.2
+      }
+    ],
+    "calculated_total": 6.4,
+    "invoice_total": 6.4,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "CALTEX",
+        "ground_truth": "BIRU PETROLEUM",
+        "ocr_value": null,
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "17/11/16",
+        "ground_truth": "11/11/16",
+        "ocr_value": null,
+        "gt_similarity": 88,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "6.40",
+        "ground_truth": "6.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "BIRU PETROLEUM\nCO.NO:001684044-P\nKELANA JAYA. 47301 PETALING\nSELANGOR DARUL EHSAN.",
+        "ground_truth": "KELANA JAYA. 47301 PETALING SELANGOR DARUL EHSAN.",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 63.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "CALTEX",
+    "date": "17/11/16",
+    "address": "BIRU PETROLEUM\nCO.NO:001684044-P\nKELANA JAYA. 47301 PETALING\nSELANGOR DARUL EHSAN.",
+    "total": "6.40",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Sweetie Ban Kacang Merah",
+        "quantity": 1.0,
+        "unit_price": 3.2,
+        "total": 3.2,
+        "valid": true,
+        "calculated_total": 3.2
+      },
+      {
+        "name": "Sweetie Potato Bun",
+        "quantity": 1.0,
+        "unit_price": 3.2,
+        "total": 3.2,
+        "valid": true,
+        "calculated_total": 3.2
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 6.4
+  }
+}

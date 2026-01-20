@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005337867.jpg",
+  "image_name": "X51005337867.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 57,
+    "extracted_fields": {
+      "date": null,
+      "total": "25.94",
+      "tax": null,
+      "company": "OLDTOWN WHITE COFFEE",
+      "address": "716269-X) Sri Rampai Tel: 03-4148 1876 Guest Check **THIS IS NOT A RECEIPT** GST ID:000801587200 4 COUNTER3 2009 LIZA Check:37617 Cover:1 22 Mar 18 12:44:00 PM Table:5 / 1 Dine In - ST30 13.87 S BR10 Stm Ginger R S TF2 (H) Teh Tarik ] S HS4 12.07 S SN5 Curry Mee S 1 TF7 (C) Lemon T S Subtotal: 25.94 10% Srv Chg: 2.59 GST @6% 1.71 Total: 30.24 Rounding: 0.01 Amount Due 30.25 INCLUSIVE 0.00 * -3004 STORED 22 Mar 18 02:1.50 PM--- THANK YOU PLEASE COME AGAIN GST @6% included in total GSTSummary Amount(RM) GST(RM) S=GST @6%: 28.53 1.71 Z=GST @0%: 0.00 0.00 XW"
+    },
+    "full_text_length": 608
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "OLD TOWN KOPITAM SND BHD",
+        "ocr_value": "OLDTOWN WHITE COFFEE",
+        "gt_similarity": 55,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "22 MAR 18",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "30.25",
+        "ocr_value": "25.94",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "SRI RAMPAI",
+        "ocr_value": "716269-X) Sri Rampai Tel: 03-4148 1876 Guest Check **THIS IS NOT A RECEIPT** GST ID:000801587200 4 COUNTER3 2009 LIZA Check:37617 Cover:1 22 Mar 18 12:44:00 PM Table:5 / 1 Dine In - ST30 13.87 S BR10 Stm Ginger R S TF2 (H) Teh Tarik ] S HS4 12.07 S SN5 Curry Mee S 1 TF7 (C) Lemon T S Subtotal: 25.94 10% Srv Chg: 2.59 GST @6% 1.71 Total: 30.24 Rounding: 0.01 Amount Due 30.25 INCLUSIVE 0.00 * -3004 STORED 22 Mar 18 02:1.50 PM--- THANK YOU PLEASE COME AGAIN GST @6% included in total GSTSummary Amount(RM) GST(RM) S=GST @6%: 28.53 1.71 Z=GST @0%: 0.00 0.00 XW",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 1,
+      "avg_similarity": 43.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51007231346.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "De Jelita Stesen Minyak",
+      "date": "02/05/2018",
+      "address": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+      "total": 60.0,
+      "tax": 0.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "27.27 litre Pump # 07",
+          "quantity": 1,
+          "unit_price": 60.0,
+          "total": 60.0
+        },
+        {
+          "name": "FuelSave 95",
+          "quantity": 1,
+          "unit_price": 2.2,
+          "total": 2.2
+        },
+        {
+          "name": "Relief GST",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"De Jelita Stesen Minyak\", \"date\": \"02/05/2018\", \"address\": \"Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru\", \"total\": 60.00, \"tax\": 0.00, \"category\": \"retail\", \"items\": [ { \"name\": \"27.27 litre Pump # 07\", \"quantity\": 1, \"unit_price\": 60.00, \"total\": 60.00 }, { \"name\": \"FuelSave 95\", \"quantity\": 1, \"unit_price\": 2.20, \"total\": 2.20 }, { \"name\": \"Relief GST\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "27.27 litre Pump # 07",
+        "quantity": 1.0,
+        "unit_price": 60.0,
+        "total": 60.0,
+        "valid": true,
+        "calculated_total": 60.0
+      },
+      {
+        "name": "FuelSave 95",
+        "quantity": 1.0,
+        "unit_price": 2.2,
+        "total": 2.2,
+        "valid": true,
+        "calculated_total": 2.2
+      },
+      {
+        "name": "Relief GST",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 62.2,
+    "invoice_total": 60.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 2.200000000000003,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "De Jelita Stesen Minyak",
+        "ground_truth": "DE JELITA STESEN MINYAK",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "02/05/2018",
+        "ground_truth": "02/05/18",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 60.0,
+        "ground_truth": "60.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+        "ground_truth": "JLN PERMAS 9/5, BDR PERMAS JAYA 81750, JOHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "De Jelita Stesen Minyak",
+    "date": "02/05/2018",
+    "address": "Jln Permas 9/5, Bdr Permas Jaya 81750, Johor Bahru",
+    "total": 60.0,
+    "tax": 0.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "27.27 litre Pump # 07",
+        "quantity": 1.0,
+        "unit_price": 60.0,
+        "total": 60.0,
+        "valid": true,
+        "calculated_total": 60.0
+      },
+      {
+        "name": "FuelSave 95",
+        "quantity": 1.0,
+        "unit_price": 2.2,
+        "total": 2.2,
+        "valid": true,
+        "calculated_total": 2.2
+      },
+      {
+        "name": "Relief GST",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 62.2
+  }
+}

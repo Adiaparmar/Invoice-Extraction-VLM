@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51006414717.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "AEON CO. (M) BHD",
+      "date": "12/04/2018",
+      "address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+      "total": "24.10",
+      "tax": "0.52",
+      "category": "retail",
+      "items": [
+        {
+          "name": "QL CLASSIC EGGS",
+          "quantity": 1,
+          "unit_price": 4.6,
+          "total": 4.6
+        },
+        {
+          "name": "WHITE GARLIC",
+          "quantity": 1,
+          "unit_price": 0.88,
+          "total": 0.88
+        },
+        {
+          "name": "OLD GINGER",
+          "quantity": 1,
+          "unit_price": 0.48,
+          "total": 0.48
+        },
+        {
+          "name": "CHIC DRUMSTICK",
+          "quantity": 1,
+          "unit_price": 5.5,
+          "total": 5.5
+        },
+        {
+          "name": "CHIC DRUMSTICK",
+          "quantity": 1,
+          "unit_price": 3.55,
+          "total": 3.55
+        },
+        {
+          "name": "DEER SESAME OI",
+          "quantity": 1,
+          "unit_price": 9.1,
+          "total": 9.1
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"AEON CO. (M) BHD\",\n  \"date\": \"12/04/2018\",\n  \"address\": \"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR\",\n  \"total\": \"24.10\",\n  \"tax\": \"0.52\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"QL CLASSIC EGGS\", \"quantity\": 1, \"unit_price\": 4.60, \"total\": 4.60},\n    {\"name\": \"WHITE GARLIC\", \"quantity\": 1, \"unit_price\": 0.88, \"total\": 0.88},\n    {\"name\": \"OLD GINGER\", \"quantity\": 1, \"unit_price\": 0.48, \"total\": 0.48},\n    {\"name\": \"CHIC DRUMSTICK\", \"quantity\": 1, \"unit_price\": 5.50, \"total\": 5.50},\n    {\"name\": \"CHIC DRUMSTICK\", \"quantity\": 1, \"unit_price\": 3.55, \"total\": 3.55},\n    {\"name\": \"DEER SESAME OI\", \"quantity\": 1, \"unit_price\": 9.10, \"total\": 9.10}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "QL CLASSIC EGGS",
+        "quantity": 1.0,
+        "unit_price": 4.6,
+        "total": 4.6,
+        "valid": true,
+        "calculated_total": 4.6
+      },
+      {
+        "name": "WHITE GARLIC",
+        "quantity": 1.0,
+        "unit_price": 0.88,
+        "total": 0.88,
+        "valid": true,
+        "calculated_total": 0.88
+      },
+      {
+        "name": "OLD GINGER",
+        "quantity": 1.0,
+        "unit_price": 0.48,
+        "total": 0.48,
+        "valid": true,
+        "calculated_total": 0.48
+      },
+      {
+        "name": "CHIC DRUMSTICK",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "CHIC DRUMSTICK",
+        "quantity": 1.0,
+        "unit_price": 3.55,
+        "total": 3.55,
+        "valid": true,
+        "calculated_total": 3.55
+      },
+      {
+        "name": "DEER SESAME OI",
+        "quantity": 1.0,
+        "unit_price": 9.1,
+        "total": 9.1,
+        "valid": true,
+        "calculated_total": 9.1
+      }
+    ],
+    "calculated_total": 24.11,
+    "invoice_total": 24.1,
+    "totals_match": true,
+    "item_count": 6,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.00999999999999801,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "AEON CO. (M) BHD",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "12/04/2018",
+        "ground_truth": "12/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "24.10",
+        "ground_truth": "24.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.52",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "AEON CO. (M) BHD",
+    "date": "12/04/2018",
+    "address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+    "total": "24.10",
+    "tax": "0.52",
+    "category": "retail",
+    "items": [
+      {
+        "name": "QL CLASSIC EGGS",
+        "quantity": 1.0,
+        "unit_price": 4.6,
+        "total": 4.6,
+        "valid": true,
+        "calculated_total": 4.6
+      },
+      {
+        "name": "WHITE GARLIC",
+        "quantity": 1.0,
+        "unit_price": 0.88,
+        "total": 0.88,
+        "valid": true,
+        "calculated_total": 0.88
+      },
+      {
+        "name": "OLD GINGER",
+        "quantity": 1.0,
+        "unit_price": 0.48,
+        "total": 0.48,
+        "valid": true,
+        "calculated_total": 0.48
+      },
+      {
+        "name": "CHIC DRUMSTICK",
+        "quantity": 1.0,
+        "unit_price": 5.5,
+        "total": 5.5,
+        "valid": true,
+        "calculated_total": 5.5
+      },
+      {
+        "name": "CHIC DRUMSTICK",
+        "quantity": 1.0,
+        "unit_price": 3.55,
+        "total": 3.55,
+        "valid": true,
+        "calculated_total": 3.55
+      },
+      {
+        "name": "DEER SESAME OI",
+        "quantity": 1.0,
+        "unit_price": 9.1,
+        "total": 9.1,
+        "valid": true,
+        "calculated_total": 9.1
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": true,
+    "calculated_total": 24.11
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006438346.jpg",
+  "image_name": "X51006438346.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 44,
+    "extracted_fields": {
+      "date": "05/04/18",
+      "total": "95.48",
+      "tax": null,
+      "company": "HIGH FIVE ENTERPRISE",
+      "address": "2 HIGH FIVE ENTERPRISE Company No : 1351865-X Jalan Bidara, Taman Bidara, Selayang 68100, Batu Caves"
+    },
+    "full_text_length": 547
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "HIGH FIVE ENTERPRISE",
+        "ocr_value": "HIGH FIVE ENTERPRISE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05/04/18",
+        "ocr_value": "05/04/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "95.48",
+        "ocr_value": "95.48",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "JALAN BIDARA, TAMAN BIDARA, SELAYANG 68100, BATU CAVES, SELANGOR",
+        "ocr_value": "2 HIGH FIVE ENTERPRISE Company No : 1351865-X Jalan Bidara, Taman Bidara, Selayang 68100, Batu Caves",
+        "gt_similarity": 92,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.4
+    }
+  },
+  "errors": []
+}

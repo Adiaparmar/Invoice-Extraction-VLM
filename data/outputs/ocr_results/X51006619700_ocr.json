@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619700.jpg",
+  "image_name": "X51006619700.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 31,
+    "extracted_fields": {
+      "date": "10-01-16",
+      "total": "0.46",
+      "tax": null,
+      "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+      "address": "000473792512) (KEPONG) -TAX INVOICE- ANTI SLIP MAT 820N 30*50CMXVS *5 MH22/3 - 6/120 9067301 3 X 2.70 8.10 Item(s) : 1 Qty(s) : 3 TOTAL INCL. GST@6X RM 8.10 CASH RM 10.10 CHANGE RM 2.00 GST @6% included in total RM 0.46 10-01-16 14:46 SH02 B003 T2 R000310319 OPERATOR TRAINEE EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 503
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (KUCHAI) SDN BHD",
+        "ocr_value": "MR. D.I.Y. (KUCHAI) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10-01-16",
+        "ocr_value": "10-01-16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 8.10",
+        "ocr_value": "0.46",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000473792512) (KEPONG) -TAX INVOICE- ANTI SLIP MAT 820N 30*50CMXVS *5 MH22/3 - 6/120 9067301 3 X 2.70 8.10 Item(s) : 1 Qty(s) : 3 TOTAL INCL. GST@6X RM 8.10 CASH RM 10.10 CHANGE RM 2.00 GST @6% included in total RM 0.46 10-01-16 14:46 SH02 B003 T2 R000310319 OPERATOR TRAINEE EXCHANGE ARE ALLOWED WITHIN 3 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 54.0
+    }
+  },
+  "errors": []
+}

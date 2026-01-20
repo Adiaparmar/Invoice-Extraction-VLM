@@ -1,0 +1,369 @@
+{
+  "image_path": "data/test/img/X51005806692.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+      "date": "18/02/2018",
+      "address": "60 & 62. JALAN CIKU, 86000, KLUANG",
+      "total": "367.30",
+      "tax": "20.79",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "200SHEET COMPACT SERVIETTES (NTE)",
+          "quantity": 1,
+          "unit_price": 3.3,
+          "total": 3.3
+        },
+        {
+          "name": "1.5\" RUBBER BAND",
+          "quantity": 1,
+          "unit_price": 3.6,
+          "total": 3.6
+        },
+        {
+          "name": "PP 3X5 04",
+          "quantity": 1,
+          "unit_price": 2.5,
+          "total": 2.5
+        },
+        {
+          "name": "18MMX90Y OPP TAPE",
+          "quantity": 1,
+          "unit_price": 1.6,
+          "total": 1.6
+        },
+        {
+          "name": "911 TAPE DISPENSER",
+          "quantity": 1,
+          "unit_price": 8.6,
+          "total": 8.6
+        },
+        {
+          "name": "PSI-890 PENSONIC DRY IRON WITH SPRAY",
+          "quantity": 1,
+          "unit_price": 49.9,
+          "total": 49.9
+        },
+        {
+          "name": "AP-17 APRON PLAIN CLOTH",
+          "quantity": 20,
+          "unit_price": 10.9,
+          "total": 218.0
+        },
+        {
+          "name": "TALI UKURAN",
+          "quantity": 1,
+          "unit_price": 1.0,
+          "total": 1.0
+        },
+        {
+          "name": "CC-100 100PC CITE CANDLE",
+          "quantity": 1,
+          "unit_price": 22.9,
+          "total": 22.9
+        },
+        {
+          "name": "F1502 SCISSOR 08C (CH) (TLC)",
+          "quantity": 6,
+          "unit_price": 6.0,
+          "total": 36.0
+        },
+        {
+          "name": "2KG HC KITCHEN SCALE",
+          "quantity": 1,
+          "unit_price": 19.9,
+          "total": 19.9
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GREAT ZONE HOUSEHOLD CENTRE SDN BHD\",\n  \"date\": \"18/02/2018\",\n  \"address\": \"60 & 62. JALAN CIKU, 86000, KLUANG\",\n  \"total\": \"367.30\",\n  \"tax\": \"20.79\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"200SHEET COMPACT SERVIETTES (NTE)\", \"quantity\": 1, \"unit_price\": 3.30, \"total\": 3.30},\n    {\"name\": \"1.5\\\" RUBBER BAND\", \"quantity\": 1, \"unit_price\": 3.60, \"total\": 3.60},\n    {\"name\": \"PP 3X5 04\", \"quantity\": 1, \"unit_price\": 2.50, \"total\": 2.50},\n    {\"name\": \"18MMX90Y OPP TAPE\", \"quantity\": 1, \"unit_price\": 1.60, \"total\": 1.60},\n    {\"name\": \"911 TAPE DISPENSER\", \"quantity\": 1, \"unit_price\": 8.60, \"total\": 8.60},\n    {\"name\": \"PSI-890 PENSONIC DRY IRON WITH SPRAY\", \"quantity\": 1, \"unit_price\": 49.90, \"total\": 49.90},\n    {\"name\": \"AP-17 APRON PLAIN CLOTH\", \"quantity\": 20, \"unit_price\": 10.90, \"total\": 218.00},\n    {\"name\": \"TALI UKURAN\", \"quantity\": 1, \"unit_price\": 1.00, \"total\": 1.00},\n    {\"name\": \"CC-100 100PC CITE CANDLE\", \"quantity\": 1, \"unit_price\": 22.90, \"total\": 22.90},\n    {\"name\": \"F1502 SCISSOR 08C (CH) (TLC)\", \"quantity\": 6, \"unit_price\": 6.00, \"total\": 36.00},\n    {\"name\": \"2KG HC KITCHEN SCALE\", \"quantity\": 1, \"unit_price\": 19.90, \"total\": 19.90}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "200SHEET COMPACT SERVIETTES (NTE)",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "1.5\" RUBBER BAND",
+        "quantity": 1.0,
+        "unit_price": 3.6,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      },
+      {
+        "name": "PP 3X5 04",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "18MMX90Y OPP TAPE",
+        "quantity": 1.0,
+        "unit_price": 1.6,
+        "total": 1.6,
+        "valid": true,
+        "calculated_total": 1.6
+      },
+      {
+        "name": "911 TAPE DISPENSER",
+        "quantity": 1.0,
+        "unit_price": 8.6,
+        "total": 8.6,
+        "valid": true,
+        "calculated_total": 8.6
+      },
+      {
+        "name": "PSI-890 PENSONIC DRY IRON WITH SPRAY",
+        "quantity": 1.0,
+        "unit_price": 49.9,
+        "total": 49.9,
+        "valid": true,
+        "calculated_total": 49.9
+      },
+      {
+        "name": "AP-17 APRON PLAIN CLOTH",
+        "quantity": 20.0,
+        "unit_price": 10.9,
+        "total": 218.0,
+        "valid": true,
+        "calculated_total": 218.0
+      },
+      {
+        "name": "TALI UKURAN",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "CC-100 100PC CITE CANDLE",
+        "quantity": 1.0,
+        "unit_price": 22.9,
+        "total": 22.9,
+        "valid": true,
+        "calculated_total": 22.9
+      },
+      {
+        "name": "F1502 SCISSOR 08C (CH) (TLC)",
+        "quantity": 6.0,
+        "unit_price": 6.0,
+        "total": 36.0,
+        "valid": true,
+        "calculated_total": 36.0
+      },
+      {
+        "name": "2KG HC KITCHEN SCALE",
+        "quantity": 1.0,
+        "unit_price": 19.9,
+        "total": 19.9,
+        "valid": true,
+        "calculated_total": 19.9
+      }
+    ],
+    "calculated_total": 367.3,
+    "invoice_total": 367.3,
+    "totals_match": true,
+    "item_count": 11,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 5.684341886080802e-14,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+        "ground_truth": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "18/02/2018",
+        "ground_truth": "18/02/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "367.30",
+        "ground_truth": "367.30",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "20.79",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "60 & 62. JALAN CIKU, 86000, KLUANG",
+        "ground_truth": "60 & 62. JALAN CIKU, 86000,KLUANG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+    "date": "18/02/2018",
+    "address": "60 & 62. JALAN CIKU, 86000, KLUANG",
+    "total": "367.30",
+    "tax": "20.79",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "200SHEET COMPACT SERVIETTES (NTE)",
+        "quantity": 1.0,
+        "unit_price": 3.3,
+        "total": 3.3,
+        "valid": true,
+        "calculated_total": 3.3
+      },
+      {
+        "name": "1.5\" RUBBER BAND",
+        "quantity": 1.0,
+        "unit_price": 3.6,
+        "total": 3.6,
+        "valid": true,
+        "calculated_total": 3.6
+      },
+      {
+        "name": "PP 3X5 04",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "18MMX90Y OPP TAPE",
+        "quantity": 1.0,
+        "unit_price": 1.6,
+        "total": 1.6,
+        "valid": true,
+        "calculated_total": 1.6
+      },
+      {
+        "name": "911 TAPE DISPENSER",
+        "quantity": 1.0,
+        "unit_price": 8.6,
+        "total": 8.6,
+        "valid": true,
+        "calculated_total": 8.6
+      },
+      {
+        "name": "PSI-890 PENSONIC DRY IRON WITH SPRAY",
+        "quantity": 1.0,
+        "unit_price": 49.9,
+        "total": 49.9,
+        "valid": true,
+        "calculated_total": 49.9
+      },
+      {
+        "name": "AP-17 APRON PLAIN CLOTH",
+        "quantity": 20.0,
+        "unit_price": 10.9,
+        "total": 218.0,
+        "valid": true,
+        "calculated_total": 218.0
+      },
+      {
+        "name": "TALI UKURAN",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "CC-100 100PC CITE CANDLE",
+        "quantity": 1.0,
+        "unit_price": 22.9,
+        "total": 22.9,
+        "valid": true,
+        "calculated_total": 22.9
+      },
+      {
+        "name": "F1502 SCISSOR 08C (CH) (TLC)",
+        "quantity": 6.0,
+        "unit_price": 6.0,
+        "total": 36.0,
+        "valid": true,
+        "calculated_total": 36.0
+      },
+      {
+        "name": "2KG HC KITCHEN SCALE",
+        "quantity": 1.0,
+        "unit_price": 19.9,
+        "total": 19.9,
+        "valid": true,
+        "calculated_total": 19.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 11,
+    "totals_match": true,
+    "calculated_total": 367.3
+  }
+}

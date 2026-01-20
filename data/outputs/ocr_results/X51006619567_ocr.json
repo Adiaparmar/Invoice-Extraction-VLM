@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619567.jpg",
+  "image_name": "X51006619567.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 52,
+    "extracted_fields": {
+      "date": "02/02/16",
+      "total": null,
+      "tax": null,
+      "company": "KEDAI UBAT & RUNCTT HONG",
+      "address": "717853-P) (GST ID No : 002006163456) NO.8, JALAN LANGKUNING, KEPONGBARU, 52100 KUALA LUMPUR Tel: 03-62732163 Bill No : POS/132621 Date : 02/02/16 10:23:36 AM Caxhior : admin Paymont : Cank Itom Qty Price Amount FOMECSLUCKY BLESSINGE @1O1.89 933637967 3 108.00 340.00 SR. FOMEC\"E GIFT OF HAPPINESS @64.15 933637967 2 68.00 136.00 SR. Net Amt GaT 6% 676.00 : Cash Paid 676.00 Card Paid 0.00 Change 0.00 s Round rd)"
+    },
+    "full_text_length": 530
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ocr_value": "KEDAI UBAT & RUNCTT HONG",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/02/16",
+        "ocr_value": "02/02/16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "676.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.8,JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+        "ocr_value": "717853-P) (GST ID No : 002006163456) NO.8, JALAN LANGKUNING, KEPONGBARU, 52100 KUALA LUMPUR Tel: 03-62732163 Bill No : POS/132621 Date : 02/02/16 10:23:36 AM Caxhior : admin Paymont : Cank Itom Qty Price Amount FOMECSLUCKY BLESSINGE @1O1.89 933637967 3 108.00 340.00 SR. FOMEC\"E GIFT OF HAPPINESS @64.15 933637967 2 68.00 136.00 SR. Net Amt GaT 6% 676.00 : Cash Paid 676.00 Card Paid 0.00 Change 0.00 s Round rd)",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 58.4
+    }
+  },
+  "errors": []
+}

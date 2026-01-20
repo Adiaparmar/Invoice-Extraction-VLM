@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006392167.jpg",
+  "image_name": "X51006392167.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 53,
+    "extracted_fields": {
+      "date": "19/06/17",
+      "total": "23.80",
+      "tax": null,
+      "company": "Aneka (ntertrade Marketing Sdn Bnd (5244d3-X)",
+      "address": "2 Aneka (ntertrade Marketing Sdn Bnd (5244d3-X) Wellmart @ SA2 GST Reg N0 001532760064 150B, Jalan TuDi,Kg Baru Subang 40150 Shah Alam, Selangor Daru! Ehsan"
+    },
+    "full_text_length": 683
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ANEKA INTERTRADE MARKETING SDN BHD",
+        "ocr_value": "Aneka (ntertrade Marketing Sdn Bnd (5244d3-X)",
+        "gt_similarity": 94,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19/06/17",
+        "ocr_value": "19/06/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "23.80",
+        "ocr_value": "23.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "150B, JALAN TUDM,KG BARU SUBANG 40150 SHAH ALAM, SELANGOR DARUL EHSAN, MALAYSIA.",
+        "ocr_value": "2 Aneka (ntertrade Marketing Sdn Bnd (5244d3-X) Wellmart @ SA2 GST Reg N0 001532760064 150B, Jalan TuDi,Kg Baru Subang 40150 Shah Alam, Selangor Daru! Ehsan",
+        "gt_similarity": 90,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 76.8
+    }
+  },
+  "errors": []
+}

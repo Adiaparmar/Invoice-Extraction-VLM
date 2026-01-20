@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005568894.jpg",
+  "image_name": "X51005568894.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 80,
+    "extracted_fields": {
+      "date": "17/01/2017",
+      "total": null,
+      "tax": null,
+      "company": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+      "address": "1070687-M) 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL TEL: 03-91334364 FAX: 03-91310522 www.vivopac.com GST REG: 000565805056 TAX INVOICE Doc #: CS21532619 Date : 17/01/2017 01:31:27 PM Promoter : Terminal : T02 Cashier : AI DESCRIPTION PRICE Disc AMOUNT TAX QTY RM RM CODE PP - 14x20 0.04mm 1.00 PKT * 14.6000 14.60 SR pp - 16x26 0.04mm 1.00 PKT * 14.6000 14.60 SR 24 x 28 (75HT) Red 1.00 PKT * 6.0000 6.00 SR 26x 33 (85HT) Red 1.00 PKT * 8.0000 8.00 SR 1 OPP Tapes 1.00 PCS 2* 0.8000 0.80 SR Item Count: 5 Item Qty: 5.00 Sub Total (Exclusive GST) : 44.00 GST 6% : 2.64 Rounding Adj. : 0.01 Rounded Total (RM): 46.65 Cash 51.65 Cash Change 5.00 GST Summary Amount(RM) Tax(RM) SR @ 6 % 44.00 2.64 Terms & Conditions Goods sold are not refundable with cash. For exchange of goods sold the following apply: 1. The original receipt must be presented 2. Exchange is done within 7 days from date of receipt 2. In good condition and in it's original pakcing"
+    },
+    "full_text_length": 973
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "VIVOPAC MARKETING SDN BHD",
+        "ocr_value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "17/01/2017",
+        "ocr_value": "17/01/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "46.65",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+        "ocr_value": "1070687-M) 14 JALAN MANIS 4 TAMAN SEGAR 56100 KL TEL: 03-91334364 FAX: 03-91310522 www.vivopac.com GST REG: 000565805056 TAX INVOICE Doc #: CS21532619 Date : 17/01/2017 01:31:27 PM Promoter : Terminal : T02 Cashier : AI DESCRIPTION PRICE Disc AMOUNT TAX QTY RM RM CODE PP - 14x20 0.04mm 1.00 PKT * 14.6000 14.60 SR pp - 16x26 0.04mm 1.00 PKT * 14.6000 14.60 SR 24 x 28 (75HT) Red 1.00 PKT * 6.0000 6.00 SR 26x 33 (85HT) Red 1.00 PKT * 8.0000 8.00 SR 1 OPP Tapes 1.00 PCS 2* 0.8000 0.80 SR Item Count: 5 Item Qty: 5.00 Sub Total (Exclusive GST) : 44.00 GST 6% : 2.64 Rounding Adj. : 0.01 Rounded Total (RM): 46.65 Cash 51.65 Cash Change 5.00 GST Summary Amount(RM) Tax(RM) SR @ 6 % 44.00 2.64 Terms & Conditions Goods sold are not refundable with cash. For exchange of goods sold the following apply: 1. The original receipt must be presented 2. Exchange is done within 7 days from date of receipt 2. In good condition and in it's original pakcing",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007231372.jpg",
+  "image_name": "X51007231372.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 81,
+    "extracted_fields": {
+      "date": "18-05-01",
+      "total": null,
+      "tax": null,
+      "company": "Global Food Empire Sdn Bhd",
+      "address": "81100 Johor Bahru. - Tel: 07-361 5965 GST NO : 001750249472 Current Tax Invoice Invo1ce.No: P0S015026 Date: 2018-05-01 19:34:09 Transaction by: Izzah Table: 5 Pax: 3 Amt (RM) Code No Description 6.80 SR 1 602 Green Apple Juice (S) 1 106 Ham & Cheese Grilled 16.80 SR Chicken *F. Macaroni Bolognese 2* *G. Coleslaw 9.80 SR 205 Mee Mamak 2.80 SR *Ice Lemon Tea (S) 36.20 Subtotal (3) ~ 2.17 GST (6%) -0.02 Rounding 38.35 Total Tax GST Summary Amount 2.17 SR @ GST 6% 36.20 Thank You For Dining With Us \\ Powered by SoftwareLab S/B. Call Lee HB 0127044193 for mode detail. Powered by Genius POS www.geniuspos.com.my $ 2 - * - 4 • * 44 : i - : 5 F E D"
+    },
+    "full_text_length": 768
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GLOBAL FOOD EMPIRE SDN BHD",
+        "ocr_value": "Global Food Empire Sdn Bhd",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "2018-05-01",
+        "ocr_value": "18-05-01",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "38.35",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 27, JALAN AUSTIN HEIGHT 8/4, TAMAN MOUNT AUSTIN, 81100 JOHOR BAHRU.",
+        "ocr_value": "81100 Johor Bahru. - Tel: 07-361 5965 GST NO : 001750249472 Current Tax Invoice Invo1ce.No: P0S015026 Date: 2018-05-01 19:34:09 Transaction by: Izzah Table: 5 Pax: 3 Amt (RM) Code No Description 6.80 SR 1 602 Green Apple Juice (S) 1 106 Ham & Cheese Grilled 16.80 SR Chicken *F. Macaroni Bolognese 2* *G. Coleslaw 9.80 SR 205 Mee Mamak 2.80 SR *Ice Lemon Tea (S) 36.20 Subtotal (3) ~ 2.17 GST (6%) -0.02 Rounding 38.35 Total Tax GST Summary Amount 2.17 SR @ GST 6% 36.20 Thank You For Dining With Us \\ Powered by SoftwareLab S/B. Call Lee HB 0127044193 for mode detail. Powered by Genius POS www.geniuspos.com.my $ 2 - * - 4 • * 44 : i - : 5 F E D",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.8
+    }
+  },
+  "errors": []
+}

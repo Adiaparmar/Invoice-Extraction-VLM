@@ -1,0 +1,325 @@
+{
+  "image_path": "data/test/img/X51005763999.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Segi Cash & Carry Sdn. Bhd.",
+      "date": "06/01/2018",
+      "address": "Pt17920 Sek U9, Shah Alam",
+      "total": "674.00",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "MIGHTY MARK DISHWASH 11L",
+          "quantity": 2,
+          "unit_price": 9.9,
+          "total": 19.8
+        },
+        {
+          "name": "CROWN'S POWER PWD DETERGENT 5KG",
+          "quantity": 1,
+          "unit_price": 11.5,
+          "total": 9.9
+        },
+        {
+          "name": "UDANG XL",
+          "quantity": 3,
+          "unit_price": 39.9,
+          "total": 126.88
+        },
+        {
+          "name": "UDANG XL",
+          "quantity": 3,
+          "unit_price": 39.9,
+          "total": 125.69
+        },
+        {
+          "name": "WIN CENDOL (GROSS 1.5KG, NET 1KG)",
+          "quantity": 2,
+          "unit_price": 4.51,
+          "total": 9.02
+        },
+        {
+          "name": "IKAN BILIS C TIMBANG",
+          "quantity": 1,
+          "unit_price": 55.0,
+          "total": 74.8
+        },
+        {
+          "name": "AJINOMOTO 20X1KG",
+          "quantity": 1,
+          "unit_price": 210.0,
+          "total": 210.0
+        },
+        {
+          "name": "SEGI/LEMBU EMAS OIL 17KG+",
+          "quantity": 1,
+          "unit_price": 69.9,
+          "total": 69.9
+        },
+        {
+          "name": "ABC TEPUNG UBI 10x1KG",
+          "quantity": 1,
+          "unit_price": 28.0,
+          "total": 28.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Segi Cash & Carry Sdn. Bhd.\",\n  \"date\": \"06/01/2018\",\n  \"address\": \"Pt17920 Sek U9, Shah Alam\",\n  \"total\": \"674.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"MIGHTY MARK DISHWASH 11L\", \"quantity\": 2, \"unit_price\": 9.90, \"total\": 19.80},\n    {\"name\": \"CROWN'S POWER PWD DETERGENT 5KG\", \"quantity\": 1, \"unit_price\": 11.50, \"total\": 9.90},\n    {\"name\": \"UDANG XL\", \"quantity\": 3, \"unit_price\": 39.90, \"total\": 126.88},\n    {\"name\": \"UDANG XL\", \"quantity\": 3, \"unit_price\": 39.90, \"total\": 125.69},\n    {\"name\": \"WIN CENDOL (GROSS 1.5KG, NET 1KG)\", \"quantity\": 2, \"unit_price\": 4.51, \"total\": 9.02},\n    {\"name\": \"IKAN BILIS C TIMBANG\", \"quantity\": 1, \"unit_price\": 55.00, \"total\": 74.80},\n    {\"name\": \"AJINOMOTO 20X1KG\", \"quantity\": 1, \"unit_price\": 210.00, \"total\": 210.00},\n    {\"name\": \"SEGI/LEMBU EMAS OIL 17KG+\", \"quantity\": 1, \"unit_price\": 69.90, \"total\": 69.90},\n    {\"name\": \"ABC TEPUNG UBI 10x1KG\", \"quantity\": 1, \"unit_price\": 28.00, \"total\": 28.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "MIGHTY MARK DISHWASH 11L",
+        "quantity": 2.0,
+        "unit_price": 9.9,
+        "total": 19.8,
+        "valid": true,
+        "calculated_total": 19.8
+      },
+      {
+        "name": "CROWN'S POWER PWD DETERGENT 5KG",
+        "quantity": 1.0,
+        "unit_price": 11.5,
+        "total": 9.9,
+        "valid": false,
+        "calculated_total": 11.5
+      },
+      {
+        "name": "UDANG XL",
+        "quantity": 3.0,
+        "unit_price": 39.9,
+        "total": 126.88,
+        "valid": false,
+        "calculated_total": 119.7
+      },
+      {
+        "name": "UDANG XL",
+        "quantity": 3.0,
+        "unit_price": 39.9,
+        "total": 125.69,
+        "valid": false,
+        "calculated_total": 119.7
+      },
+      {
+        "name": "WIN CENDOL (GROSS 1.5KG, NET 1KG)",
+        "quantity": 2.0,
+        "unit_price": 4.51,
+        "total": 9.02,
+        "valid": true,
+        "calculated_total": 9.02
+      },
+      {
+        "name": "IKAN BILIS C TIMBANG",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 74.8,
+        "valid": false,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "AJINOMOTO 20X1KG",
+        "quantity": 1.0,
+        "unit_price": 210.0,
+        "total": 210.0,
+        "valid": true,
+        "calculated_total": 210.0
+      },
+      {
+        "name": "SEGI/LEMBU EMAS OIL 17KG+",
+        "quantity": 1.0,
+        "unit_price": 69.9,
+        "total": 69.9,
+        "valid": true,
+        "calculated_total": 69.9
+      },
+      {
+        "name": "ABC TEPUNG UBI 10x1KG",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      }
+    ],
+    "calculated_total": 673.99,
+    "invoice_total": 674.0,
+    "totals_match": false,
+    "item_count": 9,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.010000000000104592,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Segi Cash & Carry Sdn. Bhd.",
+        "ground_truth": "SEGI CASH & CARRY SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/01/2018",
+        "ground_truth": "06 JAN 2018",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "674.00",
+        "ground_truth": "674.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Pt17920 Sek U9, Shah Alam",
+        "ground_truth": "PT17920 SEK U9, SHAH ALAM",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 73.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Segi Cash & Carry Sdn. Bhd.",
+    "date": "06/01/2018",
+    "address": "Pt17920 Sek U9, Shah Alam",
+    "total": "674.00",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "MIGHTY MARK DISHWASH 11L",
+        "quantity": 2.0,
+        "unit_price": 9.9,
+        "total": 19.8,
+        "valid": true,
+        "calculated_total": 19.8
+      },
+      {
+        "name": "CROWN'S POWER PWD DETERGENT 5KG",
+        "quantity": 1.0,
+        "unit_price": 11.5,
+        "total": 9.9,
+        "valid": false,
+        "calculated_total": 11.5
+      },
+      {
+        "name": "UDANG XL",
+        "quantity": 3.0,
+        "unit_price": 39.9,
+        "total": 126.88,
+        "valid": false,
+        "calculated_total": 119.7
+      },
+      {
+        "name": "UDANG XL",
+        "quantity": 3.0,
+        "unit_price": 39.9,
+        "total": 125.69,
+        "valid": false,
+        "calculated_total": 119.7
+      },
+      {
+        "name": "WIN CENDOL (GROSS 1.5KG, NET 1KG)",
+        "quantity": 2.0,
+        "unit_price": 4.51,
+        "total": 9.02,
+        "valid": true,
+        "calculated_total": 9.02
+      },
+      {
+        "name": "IKAN BILIS C TIMBANG",
+        "quantity": 1.0,
+        "unit_price": 55.0,
+        "total": 74.8,
+        "valid": false,
+        "calculated_total": 55.0
+      },
+      {
+        "name": "AJINOMOTO 20X1KG",
+        "quantity": 1.0,
+        "unit_price": 210.0,
+        "total": 210.0,
+        "valid": true,
+        "calculated_total": 210.0
+      },
+      {
+        "name": "SEGI/LEMBU EMAS OIL 17KG+",
+        "quantity": 1.0,
+        "unit_price": 69.9,
+        "total": 69.9,
+        "valid": true,
+        "calculated_total": 69.9
+      },
+      {
+        "name": "ABC TEPUNG UBI 10x1KG",
+        "quantity": 1.0,
+        "unit_price": 28.0,
+        "total": 28.0,
+        "valid": true,
+        "calculated_total": 28.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 9,
+    "totals_match": false,
+    "calculated_total": 673.99
+  }
+}

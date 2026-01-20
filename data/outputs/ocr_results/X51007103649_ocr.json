@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007103649.jpg",
+  "image_name": "X51007103649.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 39,
+    "extracted_fields": {
+      "date": "51/3-63",
+      "total": null,
+      "tax": null,
+      "company": "MR. D.I.Y: (M) SDN BHD",
+      "address": "000306020352) (IOI PUCHONG) -TAX INVOICE- *S QUEEN BEDSHEET SET 190*152+25*VS JH51/3-63 - 10 1 X 43.00 43.00 9034110 -8.00 PERIOD OFFER -19% *** 35.00 Nett *S CYLINDER LOCK AGASS-587AB LG12 - 24 1 X 13.90 13.90 9073910 Qty(s) : 2 Item(s) : 2 RM 48.90 Total Incl. GST@6% RM 100.00 CASH RM 51.10 CHANGE RM 2.77 GST @6% included in total T1 R000118476 21-04-18 20:29 SH01 ZJ86 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND."
+    },
+    "full_text_length": 622
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": "MR. D.I.Y: (M) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21-04-18",
+        "ocr_value": "51/3-63",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 48.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "000306020352) (IOI PUCHONG) -TAX INVOICE- *S QUEEN BEDSHEET SET 190*152+25*VS JH51/3-63 - 10 1 X 43.00 43.00 9034110 -8.00 PERIOD OFFER -19% *** 35.00 Nett *S CYLINDER LOCK AGASS-587AB LG12 - 24 1 X 13.90 13.90 9073910 Qty(s) : 2 Item(s) : 2 RM 48.90 Total Incl. GST@6% RM 100.00 CASH RM 51.10 CHANGE RM 2.77 GST @6% included in total T1 R000118476 21-04-18 20:29 SH01 ZJ86 OPERATOR TRAINEE CASHIER EXCHANGE ARE ALLOWED WITHIN 7 DAY WITH RECEIPT. STRICTLY NO CASH REFUND.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 35.2
+    }
+  },
+  "errors": []
+}

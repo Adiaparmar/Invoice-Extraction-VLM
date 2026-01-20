@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005715455.jpg",
+  "image_name": "X51005715455.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 28,
+    "extracted_fields": {
+      "date": "26-03-18",
+      "total": null,
+      "tax": null,
+      "company": "3-1708032",
+      "address": "3-1708032 99 5PEED MAPT S/B (519537-X) LOT P.T. 2811. JALAN ANCSA, TAMAN BERVELEY 41150 KLANG, SELANGOR 1330 -JLN KENANGA GST IO. NO : 000181747712 INV0ICE NO : 18348/102/T0058 10r200M 567234 26-03-18 2146 TLC GLASS CLEANER (PIN RM10,60 s 02 X PM 5.30 Total Sales (Inclusive G5t) RM 10.60 CASH RH 20.00 CHANGE RH 9.40 GST Summary Amount(Rk) Tax(RM) 5 = 6/ 10"
+    },
+    "full_text_length": 434
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "3-1708032",
+        "gt_similarity": 8,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "26-03-18",
+        "ocr_value": "26-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM 10.60",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1330 JLN KENANGA",
+        "ocr_value": "3-1708032 99 5PEED MAPT S/B (519537-X) LOT P.T. 2811. JALAN ANCSA, TAMAN BERVELEY 41150 KLANG, SELANGOR 1330 -JLN KENANGA GST IO. NO : 000181747712 INV0ICE NO : 18348/102/T0058 10r200M 567234 26-03-18 2146 TLC GLASS CLEANER (PIN RM10,60 s 02 X PM 5.30 Total Sales (Inclusive G5t) RM 10.60 CASH RH 20.00 CHANGE RH 9.40 GST Summary Amount(Rk) Tax(RM) 5 = 6/ 10",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 40.6
+    }
+  },
+  "errors": []
+}

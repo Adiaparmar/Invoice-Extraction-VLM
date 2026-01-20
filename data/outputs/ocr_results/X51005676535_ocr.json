@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005676535.jpg",
+  "image_name": "X51005676535.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 65,
+    "extracted_fields": {
+      "date": "30/12/2017",
+      "total": "84.00",
+      "tax": "5.04",
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "address": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012487 Date: 30/12/2017 Cashier : USER Time: 14:52:00 Salesperson Ref. : Item Qty S/Price Amount Tax 2430 2 1802 36.04 SR CEMENT (50KG) 1699 10 5.30 53.00 SR PASIR KASAR (BAG) Total Qty 12 89.04 Totai Sales (Excluding GST): 84.00 Discount: 0.00 Total GST : 5.04 Rounding 0.00 Total Sales (Inclusive of GsT) : 89.04 CASH : 89.04 Change : 0.00 GST SUMMARY Tax Code % Amt(RM) Tax(RM) SR 6 84.00 5.04 Total : 84.00 5.04 GOODS SOLD ARE NOT RETURNABLE, THANK YOU"
+    },
+    "full_text_length": 637
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "30/12/2017",
+        "ocr_value": "30/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "89.04",
+        "ocr_value": "84.00",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "5.04",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ocr_value": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012487 Date: 30/12/2017 Cashier : USER Time: 14:52:00 Salesperson Ref. : Item Qty S/Price Amount Tax 2430 2 1802 36.04 SR CEMENT (50KG) 1699 10 5.30 53.00 SR PASIR KASAR (BAG) Total Qty 12 89.04 Totai Sales (Excluding GST): 84.00 Discount: 0.00 Total GST : 5.04 Rounding 0.00 Total Sales (Inclusive of GsT) : 89.04 CASH : 89.04 Change : 0.00 GST SUMMARY Tax Code % Amt(RM) Tax(RM) SR 6 84.00 5.04 Total : 84.00 5.04 GOODS SOLD ARE NOT RETURNABLE, THANK YOU",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 60.0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007579725.jpg",
+  "image_name": "X51007579725.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 43,
+    "extracted_fields": {
+      "date": "27/06/18",
+      "total": "55.90",
+      "tax": null,
+      "company": "THONG RECIPE",
+      "address": "47301 PETALING JAYA SELANGOR TEL 03-7886 4877 GST NO: 001076076544 TAX INVOICE OrderNo#001-1112563 27/06/18 Cashier : WINNIE 1 SET C RM49.90 49.90 SR 3 HERBAL TEA / BARLI MADU 6.00 SR Item Count 4 SUBTOTAL: 55.90 SRVP 5% 2.80 TOTAL: 58.70 Payment Details CASH 100.00 CASH CHANGE 41.30 27/06/18 14:30 #001-1112563# WINNIE GST Summary Amount(RM) Tax(RM) SR (@0%) 55.90 0.00 JX Thank you Please come again"
+    },
+    "full_text_length": 464
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "THONG RECIPE",
+        "ocr_value": "THONG RECIPE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "27/06/18",
+        "ocr_value": "27/06/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "58.70",
+        "ocr_value": "55.90",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "16G BLOCK B ,ZENITH CORPORATE PARK JALAN SS7/26, 47301 PETALING JAYA SELANGOR",
+        "ocr_value": "47301 PETALING JAYA SELANGOR TEL 03-7886 4877 GST NO: 001076076544 TAX INVOICE OrderNo#001-1112563 27/06/18 Cashier : WINNIE 1 SET C RM49.90 49.90 SR 3 HERBAL TEA / BARLI MADU 6.00 SR Item Count 4 SUBTOTAL: 55.90 SRVP 5% 2.80 TOTAL: 58.70 Payment Details CASH 100.00 CASH CHANGE 41.30 27/06/18 14:30 #001-1112563# WINNIE GST Summary Amount(RM) Tax(RM) SR (@0%) 55.90 0.00 JX Thank you Please come again",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 59.2
+    }
+  },
+  "errors": []
+}

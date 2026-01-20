@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51005442322.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Tony Roma's Aeon Tebrau City",
+      "date": "03 Mar 18 05:16:55 PM",
+      "address": "Lot G112, Aeon Mall Tebrau City, No 1 Jalan Desa Tebrau, 81100 Johor Bahru",
+      "total": "269.40",
+      "tax": "15.25",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Tony Roma's Aeon Tebrau City\n*   **Date:** 03 Mar 18 05:16:55 PM\n*   **Address:** Lot G112, Aeon Mall Tebrau City, No 1 Jalan Desa Tebrau, 81100 Johor Bahru\n*   **Total:** 269.40\n*   **Tax:** 15.25\n*   **Category:** meals\n*   **Items:**\n\n    *   **NY Strip Medium Well Ranch Beans Slaw**\n        *   **Quantity:** 1\n        *   **Unit Price:** 67.67\n        *   **Total:** 67.67\n    *   **NY Strip Medium FR Roasted Vege Baked Potato Loaded**\n        *   **Quantity:** 1\n        *   **Unit Price:** 67.67\n        *   **Total:** 67.67\n    *   **Ice Latte**\n        *   **Quantity:** 1\n        *   **Unit Price:** 9.35\n        *   **Total:** 9.35\n    *   **7UP**\n        *   **Quantity:** 1\n        *   **Unit Price:** 9.35\n        *   **Total:** 9.35\n    *   **Pepsi**\n        *   **Quantity:** 1\n        *   **Unit Price:** 9.35\n        *   **Total:** 9.35",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 269.4,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Tony Roma's Aeon Tebrau City",
+        "ground_truth": "GRAND COMPANIONS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 42,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03 Mar 18 05:16:55 PM",
+        "ground_truth": "03 MAR 19",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "269.40",
+        "ground_truth": "269.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "15.25",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot G112, Aeon Mall Tebrau City, No 1 Jalan Desa Tebrau, 81100 Johor Bahru",
+        "ground_truth": "LOT G112, AEON MALL TEBRAU CITY NO 1 JALAN DESA TEBRAU 81100 JOHOR BAHRU",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 66.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Tony Roma's Aeon Tebrau City",
+    "date": "03 Mar 18 05:16:55 PM",
+    "address": "Lot G112, Aeon Mall Tebrau City, No 1 Jalan Desa Tebrau, 81100 Johor Bahru",
+    "total": "269.40",
+    "tax": "15.25",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

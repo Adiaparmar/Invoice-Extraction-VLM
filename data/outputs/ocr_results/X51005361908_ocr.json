@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005361908.jpg",
+  "image_name": "X51005361908.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 58,
+    "extracted_fields": {
+      "date": "15/03/2018",
+      "total": "127.20",
+      "tax": "7.20",
+      "company": "TED HENG STATIDNERY & BOOKS",
+      "address": "456OO BATANG BERJUNIA SELANGOR DARUL EHSAN FEL : 03-3271 9872 FAX03-32719481 GST No. : 000689913856 SIMPLIFIED TAX INVOICE CASH Receipt No. CS1803/28617 Date : 15/03/2018 ITEM QTY U/P DISC% AMOUNT (RM) 4974052801334 48 2.70 7.41 120.00 * -ARTLINE 70 Total Qty. : 48 120.00 SUB-TOTAL (EX) 120.00 TOTAL TAX 7.20 ROUNDING 0.00 TOTAL 127.20 CASH 127.20 CHANGE 0.00 GST SUMMARY TAX CODE % AMOUNT TAX (RM) (RM) SR 6.00 120.00 7.20 TOTAL: 120.00 7.20 Note. (\") Indicated The Item Sold Has Been Related To GST (Goods & Services Tax) GOODS SOLD ARE NOT RETURNABLE THANK YOU."
+    },
+    "full_text_length": 628
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "TEO HENG STATIONERY & BOOKS",
+        "ocr_value": "TED HENG STATIDNERY & BOOKS",
+        "gt_similarity": 93,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "15/03/2018",
+        "ocr_value": "15/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "127.20",
+        "ocr_value": "127.20",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "7.20",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+        "ocr_value": "456OO BATANG BERJUNIA SELANGOR DARUL EHSAN FEL : 03-3271 9872 FAX03-32719481 GST No. : 000689913856 SIMPLIFIED TAX INVOICE CASH Receipt No. CS1803/28617 Date : 15/03/2018 ITEM QTY U/P DISC% AMOUNT (RM) 4974052801334 48 2.70 7.41 120.00 * -ARTLINE 70 Total Qty. : 48 120.00 SUB-TOTAL (EX) 120.00 TOTAL TAX 7.20 ROUNDING 0.00 TOTAL 127.20 CASH 127.20 CHANGE 0.00 GST SUMMARY TAX CODE % AMOUNT TAX (RM) (RM) SR 6.00 120.00 7.20 TOTAL: 120.00 7.20 Note. (\") Indicated The Item Sold Has Been Related To GST (Goods & Services Tax) GOODS SOLD ARE NOT RETURNABLE THANK YOU.",
+        "gt_similarity": 48,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 68.2
+    }
+  },
+  "errors": []
+}

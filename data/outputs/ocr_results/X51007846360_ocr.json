@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846360.jpg",
+  "image_name": "X51007846360.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 77,
+    "extracted_fields": {
+      "date": "09/06/18",
+      "total": null,
+      "tax": "6.20",
+      "company": "A06061",
+      "address": "81100 Johor Bahru GST No. : 000115154944 - TAX INVOICE Slip: 0000000102000120921 2 Date: 09/06/18 Time: 6:10 Trans: 602120917 Staff: 98052 Description Amount TX 599914018 1/2 Spri 14.00 SR-0 3 598314504 Soft Bun 1.80 SR-0 2 pc @ 0.90 599912000 Mushroom 3.90 SR-0 2* 598314524 Add-On C 4.20 SR-0 7 599913501 Chicken 4.20 SR-0 999900369 15 Meatb 14.10 SR-0 598314505 Minidish 0.40 SR-0 999900372 Soft Drink 3.60 SR-0 2 glass @ 1.80 Total RM Including GST 0% 46.20 Rounding Adj. 0.00 Total Rounded 46.20 Cash - SafePay -100.00 Change 53.80 GST SR-O 0% 46.20 0.00 Amt. Excl. GST 6.20 No. of Items 10 e Cthr th p Thank you. Please come again. '* .1 * O 4: : - :"
+    },
+    "full_text_length": 762
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "IKANO HANDEL SDN BHD",
+        "ocr_value": "A06061",
+        "gt_similarity": 17,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/06/18",
+        "ocr_value": "09/06/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "46.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "6.20",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 33, JALAN HARMONIUM TAMAN DESA TEBRAU 81100 JOHOR BAHRU",
+        "ocr_value": "81100 Johor Bahru GST No. : 000115154944 - TAX INVOICE Slip: 0000000102000120921 2 Date: 09/06/18 Time: 6:10 Trans: 602120917 Staff: 98052 Description Amount TX 599914018 1/2 Spri 14.00 SR-0 3 598314504 Soft Bun 1.80 SR-0 2 pc @ 0.90 599912000 Mushroom 3.90 SR-0 2* 598314524 Add-On C 4.20 SR-0 7 599913501 Chicken 4.20 SR-0 999900369 15 Meatb 14.10 SR-0 598314505 Minidish 0.40 SR-0 999900372 Soft Drink 3.60 SR-0 2 glass @ 1.80 Total RM Including GST 0% 46.20 Rounding Adj. 0.00 Total Rounded 46.20 Cash - SafePay -100.00 Change 53.80 GST SR-O 0% 46.20 0.00 Amt. Excl. GST 6.20 No. of Items 10 e Cthr th p Thank you. Please come again. '* .1 * O 4: : - :",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 30.6
+    }
+  },
+  "errors": []
+}

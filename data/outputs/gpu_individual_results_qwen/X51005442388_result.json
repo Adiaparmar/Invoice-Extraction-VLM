@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51005442388.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "CONTENTO",
+      "date": "20/03/18",
+      "address": "15, JALAN PERMAS 10/7, PERMAS 81750 MASAI JOHOR",
+      "total": "21.60",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Bubble M T",
+          "quantity": 2,
+          "unit_price": 5.9,
+          "total": 11.8
+        },
+        {
+          "name": "Yam N T",
+          "quantity": 1,
+          "unit_price": 4.9,
+          "total": 4.9
+        },
+        {
+          "name": "ADD ON",
+          "quantity": 1,
+          "unit_price": 1.0,
+          "total": 1.0
+        },
+        {
+          "name": "W. Cho",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"CONTENTO\",\n  \"date\": \"20/03/18\",\n  \"address\": \"15, JALAN PERMAS 10/7, PERMAS 81750 MASAI JOHOR\",\n  \"total\": \"21.60\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Bubble M T\", \"quantity\": 2, \"unit_price\": 5.90, \"total\": 11.80},\n    {\"name\": \"Yam N T\", \"quantity\": 1, \"unit_price\": 4.90, \"total\": 4.90},\n    {\"name\": \"ADD ON\", \"quantity\": 1, \"unit_price\": 1.00, \"total\": 1.00},\n    {\"name\": \"W. Cho\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Bubble M T",
+        "quantity": 2.0,
+        "unit_price": 5.9,
+        "total": 11.8,
+        "valid": true,
+        "calculated_total": 11.8
+      },
+      {
+        "name": "Yam N T",
+        "quantity": 1.0,
+        "unit_price": 4.9,
+        "total": 4.9,
+        "valid": true,
+        "calculated_total": 4.9
+      },
+      {
+        "name": "ADD ON",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "W. Cho",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      }
+    ],
+    "calculated_total": 21.6,
+    "invoice_total": 21.6,
+    "totals_match": true,
+    "item_count": 4,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "CONTENTO",
+        "ground_truth": "CONTENTO",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20/03/18",
+        "ground_truth": "20/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "21.60",
+        "ground_truth": "21.60",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "15, JALAN PERMAS 10/7, PERMAS 81750 MASAI JOHOR",
+        "ground_truth": "15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "CONTENTO",
+    "date": "20/03/18",
+    "address": "15, JALAN PERMAS 10/7, PERMAS 81750 MASAI JOHOR",
+    "total": "21.60",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Bubble M T",
+        "quantity": 2.0,
+        "unit_price": 5.9,
+        "total": 11.8,
+        "valid": true,
+        "calculated_total": 11.8
+      },
+      {
+        "name": "Yam N T",
+        "quantity": 1.0,
+        "unit_price": 4.9,
+        "total": 4.9,
+        "valid": true,
+        "calculated_total": 4.9
+      },
+      {
+        "name": "ADD ON",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "W. Cho",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": true,
+    "calculated_total": 21.6
+  }
+}

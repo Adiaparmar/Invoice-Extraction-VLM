@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005675103.jpg",
+  "image_name": "X51005675103.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 74,
+    "extracted_fields": {
+      "date": "04/01/2018",
+      "total": "94.50",
+      "tax": "5.67",
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "address": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012544 Date: 04/01/2018 Cashier : USER Time: 15:46:00 Salesperson Ref. : Item Qty S/Price Amount Tax 1840 1 40.28 40.28 SR K10' 1 X 8 1664 2 26.50 53.00 SR 1LT BIG TREE HIGH GLOSS PAINT 1909 1 6.89 6.89 SR 7\" ROLLER REFILL Totai Qty 4 100.17 Total Sales (Excluding GST): 94.50 Discount 0.00 Total GST : 5.67 Rounding 0.00 Total Sales (Inclusive of GsT) : 100.17 CASH : 100.17 Change : 0.00 GST SUMMARY Tax Code % Amt (RM) Tax(RM) SR 6 94.50 5.67 Total : 94.50 5.67 5.67 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 688
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/01/2018",
+        "ocr_value": "04/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "100.17",
+        "ocr_value": "94.50",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "5.67",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012544 Date: 04/01/2018 Cashier : USER Time: 15:46:00 Salesperson Ref. : Item Qty S/Price Amount Tax 1840 1 40.28 40.28 SR K10' 1 X 8 1664 2 26.50 53.00 SR 1LT BIG TREE HIGH GLOSS PAINT 1909 1 6.89 6.89 SR 7\" ROLLER REFILL Totai Qty 4 100.17 Total Sales (Excluding GST): 94.50 Discount 0.00 Total GST : 5.67 Rounding 0.00 Total Sales (Inclusive of GsT) : 100.17 CASH : 100.17 Change : 0.00 GST SUMMARY Tax Code % Amt (RM) Tax(RM) SR 6 94.50 5.67 Total : 94.50 5.67 5.67 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 55.0
+    }
+  },
+  "errors": []
+}

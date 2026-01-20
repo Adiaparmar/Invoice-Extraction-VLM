@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006349081.jpg",
+  "image_name": "X51006349081.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 49,
+    "extracted_fields": {
+      "date": "26/04/2018",
+      "total": null,
+      "tax": null,
+      "company": "(481500-M)",
+      "address": "481500-M) C W KHOO HARDWARE SDN BHD NO.50 , JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG, Tel : 03-89410243 Fax : 03-89410243 GST Reg No. : 000549584896 Tax Invoice Invoice No. : CR 1804/1627 Date : 26/04/2018 12:16:15 PM Cashier No. : tee Counter No. : c2 Printed Date : 26/04/2018 12:14:49 PM Item Name Qty Unit Price Amount 50MM X 3PCS 'TAKKA' K.A PADLOCK @ SET 1 80.00 80.00 SR 1 Item(s) Total (MYR) : 80.00 GST @ 6% : 4.80 Net Total (MYR) : 84.80 Rounding Adj. : 0.00 Net Total Rounded (MYR) : 84.80 Cash : 84.80 Change 0.00 GST Summary Item Amount (MYR) 3ST (MYR) SR @ 6% 1 80.00 4.80 Thank You. Please Come Again !"
+    },
+    "full_text_length": 631
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "C W KHOO HARDWARE SDN BHD",
+        "ocr_value": "(481500-M)",
+        "gt_similarity": 6,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "26/04/2018",
+        "ocr_value": "26/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "84.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.50 ,JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG,",
+        "ocr_value": "481500-M) C W KHOO HARDWARE SDN BHD NO.50 , JALAN PBS 14/11 , KAWASAN PERINDUSTRIAN BUKIT SERDANG, Tel : 03-89410243 Fax : 03-89410243 GST Reg No. : 000549584896 Tax Invoice Invoice No. : CR 1804/1627 Date : 26/04/2018 12:16:15 PM Cashier No. : tee Counter No. : c2 Printed Date : 26/04/2018 12:14:49 PM Item Name Qty Unit Price Amount 50MM X 3PCS 'TAKKA' K.A PADLOCK @ SET 1 80.00 80.00 SR 1 Item(s) Total (MYR) : 80.00 GST @ 6% : 4.80 Net Total (MYR) : 84.80 Rounding Adj. : 0.00 Net Total Rounded (MYR) : 84.80 Cash : 84.80 Change 0.00 GST Summary Item Amount (MYR) 3ST (MYR) SR @ 6% 1 80.00 4.80 Thank You. Please Come Again !",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 40.8
+    }
+  },
+  "errors": []
+}

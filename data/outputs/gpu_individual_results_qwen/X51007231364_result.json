@@ -1,0 +1,239 @@
+{
+  "image_path": "data/test/img/X51007231364.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "Gerbang Alaf Restaurants Sdn Bhd",
+      "date": "26/05/2018",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": "32.25",
+      "tax": "1.83",
+      "category": "meals",
+      "items": [
+        {
+          "name": "M SpicyDeluxe",
+          "quantity": 1,
+          "unit_price": 12.95,
+          "total": 12.95
+        },
+        {
+          "name": "Milo",
+          "quantity": 1,
+          "unit_price": 2.0,
+          "total": 2.0
+        },
+        {
+          "name": "M Fries",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        },
+        {
+          "name": "McChicDeluxe",
+          "quantity": 1,
+          "unit_price": 9.8,
+          "total": 9.8
+        },
+        {
+          "name": "CheeseBurger",
+          "quantity": 2,
+          "unit_price": 4.9,
+          "total": 9.8
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"Gerbang Alaf Restaurants Sdn Bhd\",\n  \"date\": \"26/05/2018\",\n  \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor\",\n  \"total\": \"32.25\",\n  \"tax\": \"1.83\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"M SpicyDeluxe\", \"quantity\": 1, \"unit_price\": 12.95, \"total\": 12.95},\n    {\"name\": \"Milo\", \"quantity\": 1, \"unit_price\": 2.00, \"total\": 2.00},\n    {\"name\": \"M Fries\", \"quantity\": 1, \"unit_price\": 7.50, \"total\": 7.50},\n    {\"name\": \"McChicDeluxe\", \"quantity\": 1, \"unit_price\": 9.80, \"total\": 9.80},\n    {\"name\": \"CheeseBurger\", \"quantity\": 2, \"unit_price\": 4.90, \"total\": 9.80}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "M SpicyDeluxe",
+        "quantity": 1.0,
+        "unit_price": 12.95,
+        "total": 12.95,
+        "valid": true,
+        "calculated_total": 12.95
+      },
+      {
+        "name": "Milo",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "M Fries",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "McChicDeluxe",
+        "quantity": 1.0,
+        "unit_price": 9.8,
+        "total": 9.8,
+        "valid": true,
+        "calculated_total": 9.8
+      },
+      {
+        "name": "CheeseBurger",
+        "quantity": 2.0,
+        "unit_price": 4.9,
+        "total": 9.8,
+        "valid": true,
+        "calculated_total": 9.8
+      }
+    ],
+    "calculated_total": 42.05,
+    "invoice_total": 32.25,
+    "totals_match": false,
+    "item_count": 5,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 9.799999999999997,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "26/05/2018",
+        "ground_truth": "26/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "32.25",
+        "ground_truth": "32.25",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.83",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gerbang Alaf Restaurants Sdn Bhd",
+    "date": "26/05/2018",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": "32.25",
+    "tax": "1.83",
+    "category": "meals",
+    "items": [
+      {
+        "name": "M SpicyDeluxe",
+        "quantity": 1.0,
+        "unit_price": 12.95,
+        "total": 12.95,
+        "valid": true,
+        "calculated_total": 12.95
+      },
+      {
+        "name": "Milo",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "M Fries",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "McChicDeluxe",
+        "quantity": 1.0,
+        "unit_price": 9.8,
+        "total": 9.8,
+        "valid": true,
+        "calculated_total": 9.8
+      },
+      {
+        "name": "CheeseBurger",
+        "quantity": 2.0,
+        "unit_price": 4.9,
+        "total": 9.8,
+        "valid": true,
+        "calculated_total": 9.8
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 5,
+    "totals_match": false,
+    "calculated_total": 42.05
+  }
+}

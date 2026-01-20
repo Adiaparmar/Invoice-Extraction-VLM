@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51005444040.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Bens Independent Grocer",
+      "date": "09/03/2018",
+      "address": "Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur",
+      "total": 133.7,
+      "tax": 0.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "Evian Mineral Water 6x1.25L",
+          "quantity": 1,
+          "unit_price": 107.0,
+          "total": 107.0
+        },
+        {
+          "name": "Fresh Cut Honey Jackfruit Peeled 400g",
+          "quantity": 1,
+          "unit_price": 26.7,
+          "total": 26.7
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Bens Independent Grocer\", \"date\": \"09/03/2018\", \"address\": \"Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur\", \"total\": 133.70, \"tax\": 0.00, \"category\": \"retail\", \"items\": [ { \"name\": \"Evian Mineral Water 6x1.25L\", \"quantity\": 1, \"unit_price\": 107.00, \"total\": 107.00 }, { \"name\": \"Fresh Cut Honey Jackfruit Peeled 400g\", \"quantity\": 1, \"unit_price\": 26.70, \"total\": 26.70 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Evian Mineral Water 6x1.25L",
+        "quantity": 1.0,
+        "unit_price": 107.0,
+        "total": 107.0,
+        "valid": true,
+        "calculated_total": 107.0
+      },
+      {
+        "name": "Fresh Cut Honey Jackfruit Peeled 400g",
+        "quantity": 1.0,
+        "unit_price": 26.7,
+        "total": 26.7,
+        "valid": true,
+        "calculated_total": 26.7
+      }
+    ],
+    "calculated_total": 133.7,
+    "invoice_total": 133.7,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Bens Independent Grocer",
+        "ground_truth": "BENS INDEPENDENT GROCER SDN. BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/03/2018",
+        "ground_truth": "09/03/18",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 133.7,
+        "ground_truth": "133.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur",
+        "ground_truth": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Bens Independent Grocer",
+    "date": "09/03/2018",
+    "address": "Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur",
+    "total": 133.7,
+    "tax": 0.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "Evian Mineral Water 6x1.25L",
+        "quantity": 1.0,
+        "unit_price": 107.0,
+        "total": 107.0,
+        "valid": true,
+        "calculated_total": 107.0
+      },
+      {
+        "name": "Fresh Cut Honey Jackfruit Peeled 400g",
+        "quantity": 1.0,
+        "unit_price": 26.7,
+        "total": 26.7,
+        "valid": true,
+        "calculated_total": 26.7
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 133.7
+  }
+}

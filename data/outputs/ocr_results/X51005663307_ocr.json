@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005663307.jpg",
+  "image_name": "X51005663307.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 81,
+    "extracted_fields": {
+      "date": "09/02/2018",
+      "total": null,
+      "tax": null,
+      "company": "Tax Invoice",
+      "address": "31802013 Tax Invoice LA STATIONERY SDN BHD (640899-P) NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR. Tel No. : 03 - 4023 0088 GST Reg. : 001542721536 Invoice No. : T01-006194 Date : 09/02/2018 09:21:19 AM Terminal : TO1 Cashier: VICKIE DESC U. PRICE Disc AMOUNT TAX QTY RM RM CODE GELPEN REFILL PILOT G2 0.5 BLACK 5 PCS * 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 BLUE 5 PCS >< 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 RED 2 PCS ** 2.86 0.00 5.72 SR GLUE - CLEAR GLUE 1000ML 1 BTL * 7.42 0.00 7.42 SR LIQUID PAPER - PAPERMATE NP10 7ml. 2 PCS ** 3.71 0.00 7.42 SR PERMANENT MARKER SHARPIE FINE BLACK 3O051 1 PCS * 2.33 0.00 2.33 SR BALLPEN PILOT FRIXION O.5 BLACK 1 PCS * 5.30 0.00 5.30 SR Sub Total(Inclusive GST): 56.80 Rounding Adjustment : 0.01 Rounded Total (RM): 56.80 Cash 100.00 Cash Change 43.20 GST Summary Amount(RM) Tax(RM) SR @ 6 % 53.58 3.21"
+    },
+    "full_text_length": 873
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "LA STATIONERY SDN BHD",
+        "ocr_value": "Tax Invoice",
+        "gt_similarity": 45,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/02/2018",
+        "ocr_value": "09/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "56.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+        "ocr_value": "31802013 Tax Invoice LA STATIONERY SDN BHD (640899-P) NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR. Tel No. : 03 - 4023 0088 GST Reg. : 001542721536 Invoice No. : T01-006194 Date : 09/02/2018 09:21:19 AM Terminal : TO1 Cashier: VICKIE DESC U. PRICE Disc AMOUNT TAX QTY RM RM CODE GELPEN REFILL PILOT G2 0.5 BLACK 5 PCS * 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 BLUE 5 PCS >< 2.86 0.00 14.30 SR GELPEN REFILL PILOT G2 0.5 RED 2 PCS ** 2.86 0.00 5.72 SR GLUE - CLEAR GLUE 1000ML 1 BTL * 7.42 0.00 7.42 SR LIQUID PAPER - PAPERMATE NP10 7ml. 2 PCS ** 3.71 0.00 7.42 SR PERMANENT MARKER SHARPIE FINE BLACK 3O051 1 PCS * 2.33 0.00 2.33 SR BALLPEN PILOT FRIXION O.5 BLACK 1 PCS * 5.30 0.00 5.30 SR Sub Total(Inclusive GST): 56.80 Rounding Adjustment : 0.01 Rounded Total (RM): 56.80 Cash 100.00 Cash Change 43.20 GST Summary Amount(RM) Tax(RM) SR @ 6 % 53.58 3.21",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 49.0
+    }
+  },
+  "errors": []
+}

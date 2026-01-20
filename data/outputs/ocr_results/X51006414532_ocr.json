@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006414532.jpg",
+  "image_name": "X51006414532.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 96,
+    "extracted_fields": {
+      "date": "6/4/2018",
+      "total": "8.41",
+      "tax": null,
+      "company": "A04036",
+      "address": "88 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor. TEL: 07-2213800 GST REG NO. 001699237888 SIMPLIFIED TAX INVOICE Cashier:RASHER Invoice :246274 A6 Table D S \". Date : 6/4/2018 21:44:42 Pax: O U/P(RM) DISC(%) Amt (RM) QTY ITEM 4 S Special TG Tower 01 0+0 75.47 75.47 BGB88 1 S Iced Gafe Latte 0+0 8.58 8.58 BNA22 1 RM 84.05 4 Sub Total: RM 8.41 S Service Charge: RM 92.46 Total Sales(Excl. GST) RM 5.54 GST 6% on RM 92.46 RM 98.00 Total Sales(Incl. GST 6%) RM 0.00 Rounding Adjustment : . RM 98.00 TOTAL RM 100.00 CASH RM 2.00 3 CHANGE > 2 Main Item Count RM 0.00 Total Discount Tax(RM) Amount (RM) GST Summary 5.54 92. 46 6% S 0.00 0.00 0% Z 1 2 7 -"
+    },
+    "full_text_length": 798
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "FREEDOM OPTIMUM SDN BHD",
+        "ocr_value": "A04036",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "6/4/2018",
+        "ocr_value": "6/4/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "98.00",
+        "ocr_value": "8.41",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "C1 SEAFRONT, BER JAYA WATERFRONT COMPLEX, 88 JALAN IBRAHIM SULTAN, STULANG LAUT 80300, JOHOR BAHRU, JOHOR.",
+        "ocr_value": "88 Jalan Ibrahim Sultan, Stulang Laut 80300, Johor Bahru, Johor. TEL: 07-2213800 GST REG NO. 001699237888 SIMPLIFIED TAX INVOICE Cashier:RASHER Invoice :246274 A6 Table D S \". Date : 6/4/2018 21:44:42 Pax: O U/P(RM) DISC(%) Amt (RM) QTY ITEM 4 S Special TG Tower 01 0+0 75.47 75.47 BGB88 1 S Iced Gafe Latte 0+0 8.58 8.58 BNA22 1 RM 84.05 4 Sub Total: RM 8.41 S Service Charge: RM 92.46 Total Sales(Excl. GST) RM 5.54 GST 6% on RM 92.46 RM 98.00 Total Sales(Incl. GST 6%) RM 0.00 Rounding Adjustment : . RM 98.00 TOTAL RM 100.00 CASH RM 2.00 3 CHANGE > 2 Main Item Count RM 0.00 Total Discount Tax(RM) Amount (RM) GST Summary 5.54 92. 46 6% S 0.00 0.00 0% Z 1 2 7 -",
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 42.0
+    }
+  },
+  "errors": []
+}

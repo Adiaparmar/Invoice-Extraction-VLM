@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005663323.jpg",
+  "image_name": "X51005663323.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "04/12/2017",
+      "total": "48.00",
+      "tax": "48.00",
+      "company": "31812.012",
+      "address": "31812.012 KOH .SENG HARDWARE 1502665-P NO. 939, BATU LIMA, JALAN IPOH. 51200 Kuala LuMpur. TEL: 03-62504769 FAX: 03-62504769 GST NO: 001117650944 TAX INVOICE CASH RECEIPT #: CS00042153 DATE: 04/12/2017 Cashier : USer ITEM QTY U/P AMOUNT 3751 2 424.00 848.00 S SR:EXTENSION LADDER 12' X 12 TOTAL QUANTITY 2 DISC 0.00 GST 48.00 ROUNDING 0.00 TOTAL 848-00 CASH 848.00 CHANGE 0.00 5 GSt Sunmary CODE AMOUNT % TAX/AMT SR 800.00 6 48.00 TAX TOTAL: 48.00 48.00 Goods Sold are not Returnable, THANK YOU."
+    },
+    "full_text_length": 496
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KOH SENG HARDWARE",
+        "ocr_value": "31812.012",
+        "gt_similarity": 8,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/12/2017",
+        "ocr_value": "04/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "848.00",
+        "ocr_value": "48.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "48.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+        "ocr_value": "31812.012 KOH .SENG HARDWARE 1502665-P NO. 939, BATU LIMA, JALAN IPOH. 51200 Kuala LuMpur. TEL: 03-62504769 FAX: 03-62504769 GST NO: 001117650944 TAX INVOICE CASH RECEIPT #: CS00042153 DATE: 04/12/2017 Cashier : USer ITEM QTY U/P AMOUNT 3751 2 424.00 848.00 S SR:EXTENSION LADDER 12' X 12 TOTAL QUANTITY 2 DISC 0.00 GST 48.00 ROUNDING 0.00 TOTAL 848-00 CASH 848.00 CHANGE 0.00 5 GSt Sunmary CODE AMOUNT % TAX/AMT SR 800.00 6 48.00 TAX TOTAL: 48.00 48.00 Goods Sold are not Returnable, THANK YOU.",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 61.2
+    }
+  },
+  "errors": []
+}

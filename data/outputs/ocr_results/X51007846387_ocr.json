@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846387.jpg",
+  "image_name": "X51007846387.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 75,
+    "extracted_fields": {
+      "date": "21/6/2018",
+      "total": null,
+      "tax": null,
+      "company": "BOOK TALK (MUTIARA RINI) SDN BHD",
+      "address": "9555047308127 DC812 XTRA DOCUMENT CASE A4 * 2UNIT * 4.650000 0.00 9.30 SR S Total Inclusive GST 0% : 9.30 . Rounding Adjustment : 0.00 Rounded Total(RM): 9.30 Cash 10.30 CHANGE 1.00 GST Summary Amount(RM) Tax(RM) SR @ 0% 9.30 0.00 . GOODS SOLD ARE NOT RETURNABLE OR EXCHANGEABLE .TE SOTE RR. U! THANKYOU PLEASE COME AGAIN ! 3 > * 4 t \" \" 4 4 tops #"
+    },
+    "full_text_length": 637
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BOOK TALK (MUTIARA RINI) SDN BHD",
+        "ocr_value": "BOOK TALK (MUTIARA RINI) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21/6/2018",
+        "ocr_value": "21/6/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "9.30",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 53 & 55, JALAN UTAMA 34, MUTIARA RINI, SKUDAI, JOHOR.",
+        "ocr_value": "9555047308127 DC812 XTRA DOCUMENT CASE A4 * 2UNIT * 4.650000 0.00 9.30 SR S Total Inclusive GST 0% : 9.30 . Rounding Adjustment : 0.00 Rounded Total(RM): 9.30 Cash 10.30 CHANGE 1.00 GST Summary Amount(RM) Tax(RM) SR @ 0% 9.30 0.00 . GOODS SOLD ARE NOT RETURNABLE OR EXCHANGEABLE .TE SOTE RR. U! THANKYOU PLEASE COME AGAIN ! 3 > * 4 t \" \" 4 4 tops #",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.0
+    }
+  },
+  "errors": []
+}

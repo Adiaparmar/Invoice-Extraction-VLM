@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006912959.jpg",
+  "image_name": "X51006912959.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 74,
+    "extracted_fields": {
+      "date": "09/05/2018",
+      "total": "10.90",
+      "tax": null,
+      "company": "**Royalteax*",
+      "address": "000344043520 Wi-Fi: 01134229888 ..•. TAX INVOICE Invoice No : STU001/59572 \\ Date : 09/05/2018 #1 12:22 PM Cashier : Yu Jie Ref No : 50TA PRN ON : 09/05/2018 12:23 PM QTY ITEM RM *** Retail/Takeaway *** Royal Milk Tea 10.90 SR Black Tea Y Cold yo Pearl i Y Less Ice 7 P 50% Sugar SubTotal 10.90 Y Net Total 10.90 Cash 11.00 CHANGE 0.10 *** 09/05/2018 12:23 PM *** 7 + Tax Summary Amount Tax SR:Inclusive of GSt @6% 10.28 0.62 ′ THANK YOU, PLEASE COME AGAIN Goods Sold Are Non Refundable 5 4 * .. *• 4 * . : l y"
+    },
+    "full_text_length": 634
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ROYALTEA",
+        "ocr_value": "**Royalteax*",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/05/2018",
+        "ocr_value": "09/05/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "10.90",
+        "ocr_value": "10.90",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 23, JALAN SUTERA TANJUNG 8/3, TAMAN SUTERA UTAMA 81300 SKUDAI JOHOR,MALAYSIA.",
+        "ocr_value": "000344043520 Wi-Fi: 01134229888 ..•. TAX INVOICE Invoice No : STU001/59572 \\ Date : 09/05/2018 #1 12:22 PM Cashier : Yu Jie Ref No : 50TA PRN ON : 09/05/2018 12:23 PM QTY ITEM RM *** Retail/Takeaway *** Royal Milk Tea 10.90 SR Black Tea Y Cold yo Pearl i Y Less Ice 7 P 50% Sugar SubTotal 10.90 Y Net Total 10.90 Cash 11.00 CHANGE 0.10 *** 09/05/2018 12:23 PM *** 7 + Tax Summary Amount Tax SR:Inclusive of GSt @6% 10.28 0.62 ′ THANK YOU, PLEASE COME AGAIN Goods Sold Are Non Refundable 5 4 * .. *• 4 * . : l y",
+        "gt_similarity": 38,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.6
+    }
+  },
+  "errors": []
+}

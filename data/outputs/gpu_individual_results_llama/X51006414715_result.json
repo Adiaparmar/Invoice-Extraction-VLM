@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51006414715.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SECRET RECIPE RESTAURANT",
+      "date": "22/04/2018",
+      "address": "Lot 616, Permas Jaya Jusco",
+      "total": 41.81,
+      "tax": 0.2,
+      "category": "meals",
+      "items": [
+        {
+          "name": "M/ROOM CHIC (RICE)",
+          "quantity": 1,
+          "unit_price": 16.98,
+          "total": 16.98
+        },
+        {
+          "name": "SP/TI MBALL CHK",
+          "quantity": 1,
+          "unit_price": 18.87,
+          "total": 18.87
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"SECRET RECIPE RESTAURANT\", \"date\": \"22/04/2018\", \"address\": \"Lot 616, Permas Jaya Jusco\", \"total\": 41.81, \"tax\": 0.20, \"category\": \"meals\", \"items\": [ { \"name\": \"M/ROOM CHIC (RICE)\", \"quantity\": 1, \"unit_price\": 16.98, \"total\": 16.98 }, { \"name\": \"SP/TI MBALL CHK\", \"quantity\": 1, \"unit_price\": 18.87, \"total\": 18.87 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "M/ROOM CHIC (RICE)",
+        "quantity": 1.0,
+        "unit_price": 16.98,
+        "total": 16.98,
+        "valid": true,
+        "calculated_total": 16.98
+      },
+      {
+        "name": "SP/TI MBALL CHK",
+        "quantity": 1.0,
+        "unit_price": 18.87,
+        "total": 18.87,
+        "valid": true,
+        "calculated_total": 18.87
+      }
+    ],
+    "calculated_total": 35.85,
+    "invoice_total": 41.81,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 5.960000000000001,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SECRET RECIPE RESTAURANT",
+        "ground_truth": "SECRET RECIPE RESTAURANT",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/04/2018",
+        "ground_truth": "4/22/2018",
+        "ocr_value": null,
+        "gt_similarity": 74,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 41.81,
+        "ground_truth": "RM41.81",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.2,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 616, Permas Jaya Jusco",
+        "ground_truth": "LOT G16, PERMAS JAYA JUSCO",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 74.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SECRET RECIPE RESTAURANT",
+    "date": "22/04/2018",
+    "address": "Lot 616, Permas Jaya Jusco",
+    "total": 41.81,
+    "tax": 0.2,
+    "category": "meals",
+    "items": [
+      {
+        "name": "M/ROOM CHIC (RICE)",
+        "quantity": 1.0,
+        "unit_price": 16.98,
+        "total": 16.98,
+        "valid": true,
+        "calculated_total": 16.98
+      },
+      {
+        "name": "SP/TI MBALL CHK",
+        "quantity": 1.0,
+        "unit_price": 18.87,
+        "total": 18.87,
+        "valid": true,
+        "calculated_total": 18.87
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 35.85
+  }
+}

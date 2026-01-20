@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005663309.jpg",
+  "image_name": "X51005663309.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 48,
+    "extracted_fields": {
+      "date": "1/02/2018",
+      "total": "0.30",
+      "tax": "0.30",
+      "company": "KOH SENG HARDWARE",
+      "address": "31803013 KOH SENG HARDWARE 1502665-P NO. 939, BATU LIMA, JALAN IPOH S12O0 KUALA LUKPUR. TEL: 03-62504769 FAX: 03-62504769 GST NO: 001117650944 TAX INVOICE CASH RECEIPT #: CS00044964 DATE: O1/02/2018 CASHIER : USER ITEM QTY U/P AMOUNT 3674 10 0.53 5.30 S SRISUGA BAG TOTAL QUANTITY 10 DISC 0.00 GST 0.30 ROUNDING 0.00 TOTAL 5-30 CASH 20.50 CHANGE 15-20 GST SUMMARY CODE AMOUNT % TAX/AMT SR 5.00 6 0.30 TAX TOTAL: 0.30 GOOdS SOLD aRE NOT RETURnABlE, THANK YOU."
+    },
+    "full_text_length": 458
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KOH SENG HARDWARE",
+        "ocr_value": "KOH SENG HARDWARE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01/02/2018",
+        "ocr_value": "1/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "5.30",
+        "ocr_value": "0.30",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.30",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+        "ocr_value": "31803013 KOH SENG HARDWARE 1502665-P NO. 939, BATU LIMA, JALAN IPOH S12O0 KUALA LUKPUR. TEL: 03-62504769 FAX: 03-62504769 GST NO: 001117650944 TAX INVOICE CASH RECEIPT #: CS00044964 DATE: O1/02/2018 CASHIER : USER ITEM QTY U/P AMOUNT 3674 10 0.53 5.30 S SRISUGA BAG TOTAL QUANTITY 10 DISC 0.00 GST 0.30 ROUNDING 0.00 TOTAL 5-30 CASH 20.50 CHANGE 15-20 GST SUMMARY CODE AMOUNT % TAX/AMT SR 5.00 6 0.30 TAX TOTAL: 0.30 GOOdS SOLD aRE NOT RETURnABlE, THANK YOU.",
+        "gt_similarity": 92,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 73.4
+    }
+  },
+  "errors": []
+}

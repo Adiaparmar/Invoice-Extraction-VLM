@@ -1,0 +1,237 @@
+{
+  "image_path": "data/test/img/X51006619564.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "99 SPEED MART S/B",
+      "date": "06/12/2016",
+      "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG",
+      "total": "85.45",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "ANCHOR SERBUK CUCI 4KG",
+          "quantity": 4,
+          "unit_price": 8.9,
+          "total": 35.6
+        },
+        {
+          "name": "PANTENE TTL DAMAGE CARE",
+          "quantity": 1,
+          "unit_price": 9.65,
+          "total": 9.65
+        },
+        {
+          "name": "DOVE CREAM BAR SOAP 100",
+          "quantity": 4,
+          "unit_price": 2.65,
+          "total": 10.6
+        },
+        {
+          "name": "LEE KUM KEE SOS TIRAM C",
+          "quantity": 3,
+          "unit_price": 7.6,
+          "total": 22.8
+        },
+        {
+          "name": "MARIGOLD HL MILK 1L",
+          "quantity": 1,
+          "unit_price": 6.79,
+          "total": 6.79
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"99 SPEED MART S/B\",\n  \"date\": \"06/12/2016\",\n  \"address\": \"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG\",\n  \"total\": \"85.45\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"ANCHOR SERBUK CUCI 4KG\", \"quantity\": 4, \"unit_price\": 8.90, \"total\": 35.60},\n    {\"name\": \"PANTENE TTL DAMAGE CARE\", \"quantity\": 1, \"unit_price\": 9.65, \"total\": 9.65},\n    {\"name\": \"DOVE CREAM BAR SOAP 100\", \"quantity\": 4, \"unit_price\": 2.65, \"total\": 10.60},\n    {\"name\": \"LEE KUM KEE SOS TIRAM C\", \"quantity\": 3, \"unit_price\": 7.60, \"total\": 22.80},\n    {\"name\": \"MARIGOLD HL MILK 1L\", \"quantity\": 1, \"unit_price\": 6.79, \"total\": 6.79}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ANCHOR SERBUK CUCI 4KG",
+        "quantity": 4.0,
+        "unit_price": 8.9,
+        "total": 35.6,
+        "valid": true,
+        "calculated_total": 35.6
+      },
+      {
+        "name": "PANTENE TTL DAMAGE CARE",
+        "quantity": 1.0,
+        "unit_price": 9.65,
+        "total": 9.65,
+        "valid": true,
+        "calculated_total": 9.65
+      },
+      {
+        "name": "DOVE CREAM BAR SOAP 100",
+        "quantity": 4.0,
+        "unit_price": 2.65,
+        "total": 10.6,
+        "valid": true,
+        "calculated_total": 10.6
+      },
+      {
+        "name": "LEE KUM KEE SOS TIRAM C",
+        "quantity": 3.0,
+        "unit_price": 7.6,
+        "total": 22.8,
+        "valid": true,
+        "calculated_total": 22.8
+      },
+      {
+        "name": "MARIGOLD HL MILK 1L",
+        "quantity": 1.0,
+        "unit_price": 6.79,
+        "total": 6.79,
+        "valid": true,
+        "calculated_total": 6.79
+      }
+    ],
+    "calculated_total": 85.44,
+    "invoice_total": 85.45,
+    "totals_match": true,
+    "item_count": 5,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.009999999999990905,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "99 SPEED MART S/B",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "06/12/2016",
+        "ground_truth": "06-12-16",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "85.45",
+        "ground_truth": "85.45",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG",
+        "ground_truth": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "99 SPEED MART S/B",
+    "date": "06/12/2016",
+    "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1605-TMN SRI BINTANG",
+    "total": "85.45",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "ANCHOR SERBUK CUCI 4KG",
+        "quantity": 4.0,
+        "unit_price": 8.9,
+        "total": 35.6,
+        "valid": true,
+        "calculated_total": 35.6
+      },
+      {
+        "name": "PANTENE TTL DAMAGE CARE",
+        "quantity": 1.0,
+        "unit_price": 9.65,
+        "total": 9.65,
+        "valid": true,
+        "calculated_total": 9.65
+      },
+      {
+        "name": "DOVE CREAM BAR SOAP 100",
+        "quantity": 4.0,
+        "unit_price": 2.65,
+        "total": 10.6,
+        "valid": true,
+        "calculated_total": 10.6
+      },
+      {
+        "name": "LEE KUM KEE SOS TIRAM C",
+        "quantity": 3.0,
+        "unit_price": 7.6,
+        "total": 22.8,
+        "valid": true,
+        "calculated_total": 22.8
+      },
+      {
+        "name": "MARIGOLD HL MILK 1L",
+        "quantity": 1.0,
+        "unit_price": 6.79,
+        "total": 6.79,
+        "valid": true,
+        "calculated_total": 6.79
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 5,
+    "totals_match": true,
+    "calculated_total": 85.44
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719905.jpg",
+  "image_name": "X51005719905.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 78,
+    "extracted_fields": {
+      "date": "25/03/2018",
+      "total": "7.74",
+      "tax": "0.46",
+      "company": "SAINT HEART PASTRY",
+      "address": "68100 BATU CAVES, SELANGOR TEL : 03-61372830 GST ID : 001661329408 SIMPLIFIED TAX INVOICE CASH Receipt #: CS00254837 Table: 45 Staff: AISHAH Date: 25/03/2018 Cashier: AISHAH Time: 10:56:00 Price Amt Description Qty Tax (RM) (RM) JUMBO SAUSAGE CHEESE 1 3.10 3.10 SR JUMBO SAUSAGE CHEESE 1 3.10 3.10 SR GARLIC CHEESE 1 2.00 2.00 SR Total: 3 8.20 Total Sales (Excluding GST): 7.74 Discount: 0.00 Service Charge : 0.00 Total GST : 0.46 Rounding 0.00 −∞ Total Sales (Inclusive of GsT) 8.20 CASH 8.20 CHANGE 0.00 GST SUMMARY Tax Code % Amt (RM) Tax(RM) SR 6 7.74 0.46 Total : 7.74 0.46 GOODS SOLD ARE NOT RETURNABLE, THANK YOU. RE-PRINT"
+    },
+    "full_text_length": 696
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SAINT HEART PASTRY",
+        "ocr_value": "SAINT HEART PASTRY",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25/03/2018",
+        "ocr_value": "25/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.20",
+        "ocr_value": "7.74",
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.46",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "29,JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+        "ocr_value": "68100 BATU CAVES, SELANGOR TEL : 03-61372830 GST ID : 001661329408 SIMPLIFIED TAX INVOICE CASH Receipt #: CS00254837 Table: 45 Staff: AISHAH Date: 25/03/2018 Cashier: AISHAH Time: 10:56:00 Price Amt Description Qty Tax (RM) (RM) JUMBO SAUSAGE CHEESE 1 3.10 3.10 SR JUMBO SAUSAGE CHEESE 1 3.10 3.10 SR GARLIC CHEESE 1 2.00 2.00 SR Total: 3 8.20 Total Sales (Excluding GST): 7.74 Discount: 0.00 Service Charge : 0.00 Total GST : 0.46 Rounding 0.00 −∞ Total Sales (Inclusive of GsT) 8.20 CASH 8.20 CHANGE 0.00 GST SUMMARY Tax Code % Amt (RM) Tax(RM) SR 6 7.74 0.46 Total : 7.74 0.46 GOODS SOLD ARE NOT RETURNABLE, THANK YOU. RE-PRINT",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 52.2
+    }
+  },
+  "errors": []
+}

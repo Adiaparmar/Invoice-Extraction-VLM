@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51006620437.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "99 Speed Mart S/B",
+      "date": "20/09/2016",
+      "address": "99 Speed Mart S/B (519537-X) Lot P.T. 33198, Batu 4 Jalan Kapar, Mukim Kapar 42100 Klang, Selangor 1558-TMN Pusat Kepong GST ID. No: 000181747712",
+      "total": "13.40",
+      "tax": "0.80",
+      "category": "Retail",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** 99 Speed Mart S/B\n*   **Date:** 20/09/2016\n*   **Address:** 99 Speed Mart S/B (519537-X) Lot P.T. 33198, Batu 4 Jalan Kapar, Mukim Kapar 42100 Klang, Selangor 1558-TMN Pusat Kepong GST ID. No: 000181747712\n*   **Total:** 13.40\n*   **Tax:** 0.80\n*   **Category:** Retail\n*   **Items:**\n\n    *   **Tiger Beer Bottle 660ML:** 1, 14.20, 14.20",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 13.4,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "99 Speed Mart S/B",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20/09/2016",
+        "ground_truth": "20-09-16",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "13.40",
+        "ground_truth": "14.20",
+        "ocr_value": null,
+        "gt_similarity": 60,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.80",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "99 Speed Mart S/B (519537-X) Lot P.T. 33198, Batu 4 Jalan Kapar, Mukim Kapar 42100 Klang, Selangor 1558-TMN Pusat Kepong GST ID. No: 000181747712",
+        "ground_truth": "LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1558-TMN PUSAT KEPONG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "99 Speed Mart S/B",
+    "date": "20/09/2016",
+    "address": "99 Speed Mart S/B (519537-X) Lot P.T. 33198, Batu 4 Jalan Kapar, Mukim Kapar 42100 Klang, Selangor 1558-TMN Pusat Kepong GST ID. No: 000181747712",
+    "total": "13.40",
+    "tax": "0.80",
+    "category": "retail",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "total_processed": 10,
+  "successful": 0,
+  "failed": 10,
+  "success_rate": 0.0,
+  "results": [
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005433556_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005444041_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005568866_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005663309_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005705729_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005746206_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005746210_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005757308_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005764161_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    },
+    {
+      "image_path": "data\\edge_cases_remaining\\09_partial_crop\\X51005806719_partial_crop.jpg",
+      "success": false,
+      "vlm_result": {
+        "model": "qwen/qwen-2.5-vl-7b-instruct:free",
+        "data": {},
+        "error": "Invalid response format: 'choices'",
+        "success": false
+      },
+      "ocr_result": null,
+      "table_result": null,
+      "category_result": null,
+      "validation_result": null,
+      "errors": [
+        "VLM extraction failed: Invalid response format: 'choices'"
+      ]
+    }
+  ]
+}

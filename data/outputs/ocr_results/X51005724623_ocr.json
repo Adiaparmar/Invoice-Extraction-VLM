@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005724623.jpg",
+  "image_name": "X51005724623.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 74,
+    "extracted_fields": {
+      "date": null,
+      "total": "295.00",
+      "tax": "17.70",
+      "company": "PAN YEW CH JAN",
+      "address": "55885-K) LOT 276 JAL AN BANTING 300 DENC SELANGOR TEL :03-87686092 FAX 03-87686092 GST ID : 000781500416 TAX INVOICE BIlT SUCIA AM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGK\"SELANGOR 017 7 CS00010612 Date: 0803/2018 r USER Time: 14:58:00 person Re (GST) (GST) Item S/Price S/Price Amount Tax 101756 10 50 17.49 174.90 SR SIMEN 101870 2 65.00 68.90 137.80 SR PASIR HALUS (D) Total Qty: 12 312.70 Total Sales (Excluding GST): 295.00 Discount: 0.00 Total GST: 17.70 Rounding 0.00 Total Sales (Inclusive of GST) : 312.70 CASH : 350.00 Change : 37.30 ST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 295.00 17.70 Total : 295.00 17.70 GOODS SOLD ARE NOT RETURNABLE T ANK"
+    },
+    "full_text_length": 693
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDA PAPAN YEW CHJAN",
+        "ocr_value": "PAN YEW CH JAN",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "08/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "312.70",
+        "ocr_value": "295.00",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "17.70",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 276 JALAN BANTING 800 DEN SELANGOR.",
+        "ocr_value": "55885-K) LOT 276 JAL AN BANTING 300 DENC SELANGOR TEL :03-87686092 FAX 03-87686092 GST ID : 000781500416 TAX INVOICE BIlT SUCIA AM JAYA TRANSPORT NO 1 JALAN AMAN 2 TAMAN DESA 43800 DENGK\"SELANGOR 017 7 CS00010612 Date: 0803/2018 r USER Time: 14:58:00 person Re (GST) (GST) Item S/Price S/Price Amount Tax 101756 10 50 17.49 174.90 SR SIMEN 101870 2 65.00 68.90 137.80 SR PASIR HALUS (D) Total Qty: 12 312.70 Total Sales (Excluding GST): 295.00 Discount: 0.00 Total GST: 17.70 Rounding 0.00 Total Sales (Inclusive of GST) : 312.70 CASH : 350.00 Change : 37.30 ST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 295.00 17.70 Total : 295.00 17.70 GOODS SOLD ARE NOT RETURNABLE T ANK",
+        "gt_similarity": 92,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 47.6
+    }
+  },
+  "errors": []
+}

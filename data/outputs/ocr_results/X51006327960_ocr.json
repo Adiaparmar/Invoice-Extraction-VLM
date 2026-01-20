@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006327960.jpg",
+  "image_name": "X51006327960.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 40,
+    "extracted_fields": {
+      "date": "07/02/17",
+      "total": null,
+      "tax": null,
+      "company": "KING'S CONFECTIONERY S/B 27350O-U (GKJ)",
+      "address": "0: 03 - 7803 0974 (GST ID : 000294060032) Tax Invoice Inv No :GKJ30786544 Date:07/02/17 16:16 Cashier:FT10060 Ctr :01 Code Desc Qty RM D% Am 211011 Portugues i 9.90 0 9.90 S Qty 7.90 Rounding Adj 0.00 Due 9.90 Fay 56.00 Change 40.10 (Total Included 65T @ 6% : 0.56) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! THANK yOU PLEaSE COME AGAIn!! TASTY BAKING HEALTHY NATION!!! seVisit us online at www.kings.coa.my== 9.90"
+    },
+    "full_text_length": 556
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KING'S CONFECTIONERY S/B",
+        "ocr_value": "KING'S CONFECTIONERY S/B 27350O-U (GKJ)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "07/02/17",
+        "ocr_value": "07/02/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "9.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT NO. G23, GIANT KELANA JAYA LOT PT244, JLN PERBANDARAN SS6/4 PUSAT BANDAR KELANA JAYA, PETALING",
+        "ocr_value": "0: 03 - 7803 0974 (GST ID : 000294060032) Tax Invoice Inv No :GKJ30786544 Date:07/02/17 16:16 Cashier:FT10060 Ctr :01 Code Desc Qty RM D% Am 211011 Portugues i 9.90 0 9.90 S Qty 7.90 Rounding Adj 0.00 Due 9.90 Fay 56.00 Change 40.10 (Total Included 65T @ 6% : 0.56) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! THANK yOU PLEaSE COME AGAIn!! TASTY BAKING HEALTHY NATION!!! seVisit us online at www.kings.coa.my== 9.90",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.8
+    }
+  },
+  "errors": []
+}

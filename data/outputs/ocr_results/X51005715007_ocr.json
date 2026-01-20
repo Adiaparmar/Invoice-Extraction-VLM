@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005715007.jpg",
+  "image_name": "X51005715007.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 48,
+    "extracted_fields": {
+      "date": "25-03-18",
+      "total": "18.70",
+      "tax": null,
+      "company": "3-1708032",
+      "address": "90 55100 Kua1a Lumpur. Co. Reg No. (761834-D) GST Reg No. 001813975040 Tel: 03 - 92017701 Slip 0000MTW-P2000086706 Staff: 1710 Athirah Trans: 1502102697 Date: 25-03-18 18:34 Description Amount(RM) Item No.30000545 PLASTIC TRAY-GLOSS R pCS 8.90 SR Item No.: 30001916 KEYCHAIN - SCARF STA PCS 5.90 SR 4 Item No.: 30001918 KEYCHAIN - KNIT SCAR pCS 3.90 SR Total RM 18.70 CASH (MYR) 20.00 Change 1.30 GST% Amt(RM) GST(RM) Total(RM) SR 6 17.64 1.06 18.70 GOODS SOLD ARE NON-CASH REFUNDABLE. EXCHANGE OF GOODS WITHIN 14 DAYS ACCOMPANIED BY ORIGINAL RECEIPT."
+    },
+    "full_text_length": 667
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KAISON FURNISHING SDN BHD",
+        "ocr_value": "3-1708032",
+        "gt_similarity": 6,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25-03-18",
+        "ocr_value": "25-03-18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "18.70",
+        "ocr_value": "18.70",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT NO. L3-012, LEVEL 3, MYTOWN SHOPPING CENTRE, NO. 6, JALAN COCHRANE, SEKSYEN 90 55100 KUALA LUMPUR.",
+        "ocr_value": "90 55100 Kua1a Lumpur. Co. Reg No. (761834-D) GST Reg No. 001813975040 Tel: 03 - 92017701 Slip 0000MTW-P2000086706 Staff: 1710 Athirah Trans: 1502102697 Date: 25-03-18 18:34 Description Amount(RM) Item No.30000545 PLASTIC TRAY-GLOSS R pCS 8.90 SR Item No.: 30001916 KEYCHAIN - SCARF STA PCS 5.90 SR 4 Item No.: 30001918 KEYCHAIN - KNIT SCAR pCS 3.90 SR Total RM 18.70 CASH (MYR) 20.00 Change 1.30 GST% Amt(RM) GST(RM) Total(RM) SR 6 17.64 1.06 18.70 GOODS SOLD ARE NON-CASH REFUNDABLE. EXCHANGE OF GOODS WITHIN 14 DAYS ACCOMPANIED BY ORIGINAL RECEIPT.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 48.4
+    }
+  },
+  "errors": []
+}

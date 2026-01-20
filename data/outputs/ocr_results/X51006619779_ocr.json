@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619779.jpg",
+  "image_name": "X51006619779.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 28,
+    "extracted_fields": {
+      "date": "16-07-31",
+      "total": "7.50",
+      "tax": null,
+      "company": "Yam Fresh",
+      "address": "52100 Kua1a Lumpur Tel: (603) 6243 5520 GST ID=001817907200 Invoice: 001-9823 Dine In Date: 2016-07-31 13:49:10 Q02 Oyster Mee Sua 1 RM7.50 :1 Sub-Total RM7.50 6% GST RMO.45 RM7.95 Grand Total Cash RM10.05 Change RM2.10 Thank You. Please visit us at:- Facebook:-Yam Fresh 001-2016-07-31 13:49:29 LiJie 001-9823 [1]"
+    },
+    "full_text_length": 379
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "YAM FRESH",
+        "ocr_value": "Yam Fresh",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "2016-07-31",
+        "ocr_value": "16-07-31",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM7.95",
+        "ocr_value": "7.50",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.145G, JALAN RIMBUNAN RAYA 1, LAMAN RIMBUNAN KEPONG, 52100 KUALA LUMPUR",
+        "ocr_value": "52100 Kua1a Lumpur Tel: (603) 6243 5520 GST ID=001817907200 Invoice: 001-9823 Dine In Date: 2016-07-31 13:49:10 Q02 Oyster Mee Sua 1 RM7.50 :1 Sub-Total RM7.50 6% GST RMO.45 RM7.95 Grand Total Cash RM10.05 Change RM2.10 Thank You. Please visit us at:- Facebook:-Yam Fresh 001-2016-07-31 13:49:29 LiJie 001-9823 [1]",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 63.0
+    }
+  },
+  "errors": []
+}

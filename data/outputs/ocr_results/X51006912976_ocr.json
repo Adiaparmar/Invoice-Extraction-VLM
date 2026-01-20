@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006912976.jpg",
+  "image_name": "X51006912976.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 113,
+    "extracted_fields": {
+      "date": "19/05/2018",
+      "total": "71.10",
+      "tax": null,
+      "company": "THE TOASTF&B SDN BHD (965752-T)",
+      "address": "965752-T) LOT 21IO&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 8175O,JOHOR BAHRU JOHOR Tel: 07-3886880 GST ID NO: 002069884928 TAX INVOICE x. 19/05/2018 P98413056909 S/P: POS LOG: PMS Waik In . Table: Item Qty U.Price Disc Amount 224 CANTONESE 10,00 0.00 10.00 S 204 CHICKEN SOUP... 8.50 0.00 8.50 S 201C NASI LEMAK (OTAK) 8.80 0.00 8.80 S 7 431 HONEY LEMON (ICE) 4.40 0.00 4.40 S F 111 TUNA MAYO 3.70 0.00 3.70 S 7 \" HORLICKS (ICE) 409 4.00 0.00 4.00 S F 101 BUTTER KAYA 2.50 0.00 2.50 S 7 2 330 LEMON TEA-HOT 4.00 0.00 4.00 S 1 301 KOPI-HOT 2.80 0.00 2.80 S 7 , CHRYSANTHEMUM (ICE) 441 2.90 0.00 2.90 S 5 224 CANTONESE 10.00 0.00 10"
+    },
+    "full_text_length": 912
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "THE TOAST F&B SDN BHD",
+        "ocr_value": "THE TOASTF&B SDN BHD (965752-T)",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19/05/2018",
+        "ocr_value": "19/05/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "71.10",
+        "ocr_value": "71.10",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750,JOHOR BAHRU JOHOR",
+        "ocr_value": "965752-T) LOT 21IO&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 8175O,JOHOR BAHRU JOHOR Tel: 07-3886880 GST ID NO: 002069884928 TAX INVOICE x. 19/05/2018 P98413056909 S/P: POS LOG: PMS Waik In . Table: Item Qty U.Price Disc Amount 224 CANTONESE 10,00 0.00 10.00 S 204 CHICKEN SOUP... 8.50 0.00 8.50 S 201C NASI LEMAK (OTAK) 8.80 0.00 8.80 S 7 431 HONEY LEMON (ICE) 4.40 0.00 4.40 S F 111 TUNA MAYO 3.70 0.00 3.70 S 7 \" HORLICKS (ICE) 409 4.00 0.00 4.00 S F 101 BUTTER KAYA 2.50 0.00 2.50 S 7 2 330 LEMON TEA-HOT 4.00 0.00 4.00 S 1 301 KOPI-HOT 2.80 0.00 2.80 S 7 , CHRYSANTHEMUM (ICE) 441 2.90 0.00 2.90 S 5 224 CANTONESE 10.00 0.00 10",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.2
+    }
+  },
+  "errors": []
+}

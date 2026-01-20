@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006387950.jpg",
+  "image_name": "X51006387950.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 32,
+    "extracted_fields": {
+      "date": "30/04/2017",
+      "total": "1.00",
+      "tax": null,
+      "company": "AMANO MALAYSIA SON BHD (682288-V)",
+      "address": "682288-V) 12 JALAN PENGACARA U1/48 TEMASYA INDUSTRIAL PARK 40150 SHAH ALAM SEL ANGOR TEL: 03-55695002/5003 (GST ID: 001137704960) TAX INVOICE P/S #02 A INV-NO.0002300417000134 T/D #11 Ticket No. 029622 Entry Time 30/04/2017 (Sun) 21:45 Paid Time 30/04/2017 (Sn) 22:49 Parking Tiine 1:04 Type Rate A RM1.0 Parking Fee RMD.94 GST(Included) 6.0 % RMD.06 Total RM1.00 Paid RM1.00 Change AMO.00 Thank You Inclusive 6% GST"
+    },
+    "full_text_length": 440
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AMANO MALAYSIA SDN BHD",
+        "ocr_value": "AMANO MALAYSIA SON BHD (682288-V)",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "30/04/2017",
+        "ocr_value": "30/04/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM1.00",
+        "ocr_value": "1.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12 JALAN PENGACARA U1/48 TEMASYA INDUSTRIAL PARK 40150 SHAH ALAM SELANGOR",
+        "ocr_value": "682288-V) 12 JALAN PENGACARA U1/48 TEMASYA INDUSTRIAL PARK 40150 SHAH ALAM SEL ANGOR TEL: 03-55695002/5003 (GST ID: 001137704960) TAX INVOICE P/S #02 A INV-NO.0002300417000134 T/D #11 Ticket No. 029622 Entry Time 30/04/2017 (Sun) 21:45 Paid Time 30/04/2017 (Sn) 22:49 Parking Tiine 1:04 Type Rate A RM1.0 Parking Fee RMD.94 GST(Included) 6.0 % RMD.06 Total RM1.00 Paid RM1.00 Change AMO.00 Thank You Inclusive 6% GST",
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.8
+    }
+  },
+  "errors": []
+}

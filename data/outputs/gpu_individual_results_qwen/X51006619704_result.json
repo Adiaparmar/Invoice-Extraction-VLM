@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51006619704.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "MR. D.I.Y. (M) SDN BHD",
+      "date": "11/01/16",
+      "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+      "total": "32.80",
+      "tax": "1.86",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "CNY D#COR 14-5R# 7*7.5CM",
+          "quantity": 1,
+          "unit_price": 2.4,
+          "total": 2.4
+        },
+        {
+          "name": "COLANDER 12609#*VS",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "MOUSE PAD L-11",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "CUSHION 42*42CM",
+          "quantity": 1,
+          "unit_price": 3.9,
+          "total": 3.9
+        },
+        {
+          "name": "JA21-51-61 - 5/60",
+          "quantity": 1,
+          "unit_price": 11.3,
+          "total": 11.3
+        },
+        {
+          "name": "9064526",
+          "quantity": 2,
+          "unit_price": 11.3,
+          "total": 22.6
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"MR. D.I.Y. (M) SDN BHD\",\n  \"date\": \"11/01/16\",\n  \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": \"32.80\",\n  \"tax\": \"1.86\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"CNY D#COR 14-5R# 7*7.5CM\", \"quantity\": 1, \"unit_price\": 2.40, \"total\": 2.40},\n    {\"name\": \"COLANDER 12609#*VS\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"MOUSE PAD L-11\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"CUSHION 42*42CM\", \"quantity\": 1, \"unit_price\": 3.90, \"total\": 3.90},\n    {\"name\": \"JA21-51-61 - 5/60\", \"quantity\": 1, \"unit_price\": 11.30, \"total\": 11.30},\n    {\"name\": \"9064526\", \"quantity\": 2, \"unit_price\": 11.30, \"total\": 22.60}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CNY D#COR 14-5R# 7*7.5CM",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "COLANDER 12609#*VS",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "MOUSE PAD L-11",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "CUSHION 42*42CM",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "JA21-51-61 - 5/60",
+        "quantity": 1.0,
+        "unit_price": 11.3,
+        "total": 11.3,
+        "valid": true,
+        "calculated_total": 11.3
+      },
+      {
+        "name": "9064526",
+        "quantity": 2.0,
+        "unit_price": 11.3,
+        "total": 22.6,
+        "valid": true,
+        "calculated_total": 22.6
+      }
+    ],
+    "calculated_total": 48.0,
+    "invoice_total": 32.8,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 15.200000000000003,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MR. D.I.Y. (M) SDN BHD",
+        "ground_truth": "MR. D.I.Y. (M) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "11/01/16",
+        "ground_truth": "11-01-16",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "32.80",
+        "ground_truth": "RM 32.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.86",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MR. D.I.Y. (M) SDN BHD",
+    "date": "11/01/16",
+    "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+    "total": "32.80",
+    "tax": "1.86",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "CNY D#COR 14-5R# 7*7.5CM",
+        "quantity": 1.0,
+        "unit_price": 2.4,
+        "total": 2.4,
+        "valid": true,
+        "calculated_total": 2.4
+      },
+      {
+        "name": "COLANDER 12609#*VS",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "MOUSE PAD L-11",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "CUSHION 42*42CM",
+        "quantity": 1.0,
+        "unit_price": 3.9,
+        "total": 3.9,
+        "valid": true,
+        "calculated_total": 3.9
+      },
+      {
+        "name": "JA21-51-61 - 5/60",
+        "quantity": 1.0,
+        "unit_price": 11.3,
+        "total": 11.3,
+        "valid": true,
+        "calculated_total": 11.3
+      },
+      {
+        "name": "9064526",
+        "quantity": 2.0,
+        "unit_price": 11.3,
+        "total": 22.6,
+        "valid": true,
+        "calculated_total": 22.6
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 48.0
+  }
+}

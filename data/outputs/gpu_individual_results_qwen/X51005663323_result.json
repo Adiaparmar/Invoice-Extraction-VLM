@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51005663323.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "KOH SENG HARDWARE",
+      "date": "04/12/2017",
+      "address": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR",
+      "total": "848.00",
+      "tax": "48.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "EXTENSION LADDER 12' X 12'",
+          "quantity": 2,
+          "unit_price": 424.0,
+          "total": 848.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"KOH SENG HARDWARE\",\n  \"date\": \"04/12/2017\",\n  \"address\": \"NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR\",\n  \"total\": \"848.00\",\n  \"tax\": \"48.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"EXTENSION LADDER 12' X 12'\",\n      \"quantity\": 2,\n      \"unit_price\": 424.00,\n      \"total\": 848.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "EXTENSION LADDER 12' X 12'",
+        "quantity": 2.0,
+        "unit_price": 424.0,
+        "total": 848.0,
+        "valid": true,
+        "calculated_total": 848.0
+      }
+    ],
+    "calculated_total": 848.0,
+    "invoice_total": 848.0,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KOH SENG HARDWARE",
+        "ground_truth": "KOH SENG HARDWARE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "04/12/2017",
+        "ground_truth": "04/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "848.00",
+        "ground_truth": "848.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "48.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR",
+        "ground_truth": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KOH SENG HARDWARE",
+    "date": "04/12/2017",
+    "address": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR",
+    "total": "848.00",
+    "tax": "48.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "EXTENSION LADDER 12' X 12'",
+        "quantity": 2.0,
+        "unit_price": 424.0,
+        "total": 848.0,
+        "valid": true,
+        "calculated_total": 848.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 848.0
+  }
+}

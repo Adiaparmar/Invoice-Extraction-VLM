@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005447842.jpg",
+  "image_name": "X51005447842.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 42,
+    "extracted_fields": {
+      "date": "14/03/2018",
+      "total": null,
+      "tax": null,
+      "company": "PASARAYA BORONG PINTAR",
+      "address": "124525-H) NO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 14/03/2018 4:06:34PM TAX INVOICE TRN: CR0008955 COUNTER 3 CASHIER: 1 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code GB CR-CORN 1 WALK 0.90 0.90 0.90 ZRL *Total Qty: 1.00 0.90 Total Includes GST 0% 0.90 Customer's Payment Cash 5.00 Change 4.10 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 0.90 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD"
+    },
+    "full_text_length": 525
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PASARAYA BORONG PINTAR SDN BHD",
+        "ocr_value": "PASARAYA BORONG PINTAR",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "14/03/2018",
+        "ocr_value": "14/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "0.90",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ocr_value": "124525-H) NO 19-G& 19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845, GST No. : 14/03/2018 4:06:34PM TAX INVOICE TRN: CR0008955 COUNTER 3 CASHIER: 1 QTY UOM UNITAmt Exc. Amt Inc. GST Price Tax Tax Code GB CR-CORN 1 WALK 0.90 0.90 0.90 ZRL *Total Qty: 1.00 0.90 Total Includes GST 0% 0.90 Customer's Payment Cash 5.00 Change 4.10 GST Summary Amount (RM) Tax (RM) ZRL = 0 % 0.90 0.00 *Goods sold are not returnable Thank you for shopping at PASARAYA BORONG PINTAR SDN BHD",
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 59.6
+    }
+  },
+  "errors": []
+}

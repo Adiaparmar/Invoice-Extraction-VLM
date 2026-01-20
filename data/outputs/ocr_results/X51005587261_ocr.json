@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005587261.jpg",
+  "image_name": "X51005587261.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 43,
+    "extracted_fields": {
+      "date": "23/03/17",
+      "total": "30.00",
+      "tax": null,
+      "company": "CHOP YEW LIAN",
+      "address": "1164 Telephone : 03-51911239 GST No : 000840966144 >>>>>>> Pre-Author/sation <<<<< Pre auth code A01A1490249339 11.54 litre Pump # 01 V-Power 97 RM 30.00 A 2.600 RM 1 / litre Total RM 30.00 Cash RM 30.00 6.00% GST A RM 1.70 Total Gross A RM 30.00 Shell Loyalty Card 6018840117325593 Points will be awarded for any eligible purchases. Pay your fuel with pointsl Cashier: Jamaluddin This is not the final fiscal receipt Date Time Num POS CNo Shift 23/03/17 14:08 17542 01 8994 160 Diesel & Petrol Rong5 glven relief under Sectlon 56(3)(b) GST Act 2014 Thank You and Please Come Again"
+    },
+    "full_text_length": 686
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "CHOP YEW LIAN",
+        "ocr_value": "CHOP YEW LIAN",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "23/03/17",
+        "ocr_value": "23/03/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "30.00",
+        "ocr_value": "30.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT PT 5121, PER. KLANG, SEK. 27 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": "1164 Telephone : 03-51911239 GST No : 000840966144 >>>>>>> Pre-Author/sation <<<<< Pre auth code A01A1490249339 11.54 litre Pump # 01 V-Power 97 RM 30.00 A 2.600 RM 1 / litre Total RM 30.00 Cash RM 30.00 6.00% GST A RM 1.70 Total Gross A RM 30.00 Shell Loyalty Card 6018840117325593 Points will be awarded for any eligible purchases. Pay your fuel with pointsl Cashier: Jamaluddin This is not the final fiscal receipt Date Time Num POS CNo Shift 23/03/17 14:08 17542 01 8994 160 Diesel & Petrol Rong5 glven relief under Sectlon 56(3)(b) GST Act 2014 Thank You and Please Come Again",
+        "gt_similarity": 41,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 68.2
+    }
+  },
+  "errors": []
+}

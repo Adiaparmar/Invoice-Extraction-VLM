@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51006334770.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "S&Y STATIONERY",
+      "date": "09/01/2017",
+      "address": "JALAN BULAN BM U5/BM, BANDAR PINGGIRAN SUBANG, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR.",
+      "total": 1.4,
+      "tax": 0.08,
+      "category": "supplies",
+      "items": [
+        {
+          "name": "EXERCISE BOOK 80 PAGES SINGLE LIN PCS",
+          "quantity": 2,
+          "unit_price": 0.7,
+          "total": 1.4
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"S&Y STATIONERY\", \"date\": \"09/01/2017\", \"address\": \"JALAN BULAN BM U5/BM, BANDAR PINGGIRAN SUBANG, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR.\", \"total\": 1.40, \"tax\": 0.08, \"category\": \"supplies\", \"items\": [ { \"name\": \"EXERCISE BOOK 80 PAGES SINGLE LIN PCS\", \"quantity\": 2, \"unit_price\": 0.70, \"total\": 1.40 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "EXERCISE BOOK 80 PAGES SINGLE LIN PCS",
+        "quantity": 2.0,
+        "unit_price": 0.7,
+        "total": 1.4,
+        "valid": true,
+        "calculated_total": 1.4
+      }
+    ],
+    "calculated_total": 1.4,
+    "invoice_total": 1.4,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "stationery"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "S&Y STATIONERY",
+        "ground_truth": "S&Y STATIONERY",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "09/01/2017",
+        "ground_truth": "09-JAN-2017",
+        "ocr_value": null,
+        "gt_similarity": 67,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 1.4,
+        "ground_truth": "1.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.08,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "JALAN BULAN BM U5/BM, BANDAR PINGGIRAN SUBANG, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR.",
+        "ground_truth": "NO.36G JALAN BULAN BM U5/BM, BANDAR PINGGIRAN SUBANG, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 73.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "S&Y STATIONERY",
+    "date": "09/01/2017",
+    "address": "JALAN BULAN BM U5/BM, BANDAR PINGGIRAN SUBANG, SEKSYEN U5, 40150 SHAH ALAM, SELANGOR.",
+    "total": 1.4,
+    "tax": 0.08,
+    "category": "supplies",
+    "items": [
+      {
+        "name": "EXERCISE BOOK 80 PAGES SINGLE LIN PCS",
+        "quantity": 2.0,
+        "unit_price": 0.7,
+        "total": 1.4,
+        "valid": true,
+        "calculated_total": 1.4
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 1.4
+  }
+}

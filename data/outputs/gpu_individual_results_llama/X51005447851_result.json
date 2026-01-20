@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005447851.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "PASARAYA BORONG PINTAR SDN BHD",
+      "date": "30/01/2018",
+      "address": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845",
+      "total": 1.7,
+      "tax": 0.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "REVIVE 500ML",
+          "quantity": 1,
+          "unit_price": 1.7,
+          "total": 1.7
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"PASARAYA BORONG PINTAR SDN BHD\",\n  \"date\": \"30/01/2018\",\n  \"address\": \"NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845\",\n  \"total\": 1.70,\n  \"tax\": 0.00,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"REVIVE 500ML\", \"quantity\": 1, \"unit_price\": 1.70, \"total\": 1.70}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "REVIVE 500ML",
+        "quantity": 1.0,
+        "unit_price": 1.7,
+        "total": 1.7,
+        "valid": true,
+        "calculated_total": 1.7
+      }
+    ],
+    "calculated_total": 1.7,
+    "invoice_total": 1.7,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PASARAYA BORONG PINTAR SDN BHD",
+        "ground_truth": "PASARAYA BORONG PINTAR SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "30/01/2018",
+        "ground_truth": "30/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 1.7,
+        "ground_truth": "1.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845",
+        "ground_truth": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PASARAYA BORONG PINTAR SDN BHD",
+    "date": "30/01/2018",
+    "address": "NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI 016-5498845",
+    "total": 1.7,
+    "tax": 0.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "REVIVE 500ML",
+        "quantity": 1.0,
+        "unit_price": 1.7,
+        "total": 1.7,
+        "valid": true,
+        "calculated_total": 1.7
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 1.7
+  }
+}

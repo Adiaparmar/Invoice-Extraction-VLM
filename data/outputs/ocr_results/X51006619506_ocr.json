@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619506.jpg",
+  "image_name": "X51006619506.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 72,
+    "extracted_fields": {
+      "date": "24/2/62",
+      "total": null,
+      "tax": null,
+      "company": "KEDAI UBAT & RUNCIT HONG",
+      "address": "717853-P) (GST ID No : 002006163436) NO8,JALAN LANG KUNING, KEPONGBARU, 52100 KUALA LIMPUR Tel: 03-4273 2163 Bill No : POS/268311 Date ; 24/2/62:28:22PM Canhior : admmin Paymont : Cash Itom Qty Price Amount YIJNFLAN 2.83 GS"
+    },
+    "full_text_length": 624
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KEDAI UBAT & RUNCIT HONG NING SDN. BHD.",
+        "ocr_value": "KEDAI UBAT & RUNCIT HONG",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "24/12/16",
+        "ocr_value": "24/2/62",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "25.55",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.8,JALAN LANG KUNING, KEPONG BARU, 52100 KUALA LUMPUR",
+        "ocr_value": "717853-P) (GST ID No : 002006163436) NO8,JALAN LANG KUNING, KEPONGBARU, 52100 KUALA LIMPUR Tel: 03-4273 2163 Bill No : POS/268311 Date ; 24/2/62:28:22PM Canhior : admmin Paymont : Cash Itom Qty Price Amount YIJNFLAN 2.83 GS",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 55.0
+    }
+  },
+  "errors": []
+}

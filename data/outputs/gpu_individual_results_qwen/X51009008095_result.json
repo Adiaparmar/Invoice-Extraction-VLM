@@ -1,0 +1,151 @@
+{
+  "image_path": "data/test/img/X51009008095.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "BOON SENG PAPER SDN BHD",
+      "date": "19/03/2018",
+      "address": "12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR",
+      "total": "31.80",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "TAPE",
+          "quantity": 12,
+          "unit_price": 2.5,
+          "total": 30.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"BOON SENG PAPER SDN BHD\",\n  \"date\": \"19/03/2018\",\n  \"address\": \"12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR\",\n  \"total\": \"31.80\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"TAPE\", \"quantity\": 12, \"unit_price\": 2.50, \"total\": 30.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "TAPE",
+        "quantity": 12.0,
+        "unit_price": 2.5,
+        "total": 30.0,
+        "valid": true,
+        "calculated_total": 30.0
+      }
+    ],
+    "calculated_total": 30.0,
+    "invoice_total": 31.8,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 1.8000000000000007,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "paper"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "BOON SENG PAPER SDN BHD",
+        "ground_truth": "BOON SENG PAPER SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/03/2018",
+        "ground_truth": "19/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "31.80",
+        "ground_truth": "31.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR",
+        "ground_truth": "12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "BOON SENG PAPER SDN BHD",
+    "date": "19/03/2018",
+    "address": "12, JALAN BUNGA TANJUNG, 2/16 SEKSYEN 2, 40000 SHAH ALAM, SELANGOR",
+    "total": "31.80",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "TAPE",
+        "quantity": 12.0,
+        "unit_price": 2.5,
+        "total": 30.0,
+        "valid": true,
+        "calculated_total": 30.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 30.0
+  }
+}

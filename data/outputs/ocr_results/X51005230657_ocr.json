@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005230657.jpg",
+  "image_name": "X51005230657.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 55,
+    "extracted_fields": {
+      "date": "31/12/2017",
+      "total": "7.50",
+      "tax": null,
+      "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+      "address": "03-6057 9688 Fax : 03-6057 9678 GST ID :001151500288 Tax Invoice No. : BTG-050036 Qty RM Tax 2OMM HERO PVC CONDUIT PIPE 1 1.80 SR @ 1.7000 15A PVC CONNECTOR @ 1.8000 1 1.91 SR R & B-C/CLIP 8MM X 100PCS 1 3.71 SR CABLE CLIPS @ 3 5000 3\" X 3\" 2862 A1 PVC NUT BOX @ 1 0.53 SR 0.5000 Total Amt Incl. GST @ 6% 7.95 Rounding Adjustment : Total Amt Payable 7.95 Paid Amount 10.00 Change 205 Total Qty Tender 4.00 GST Summary Amount Tax (RM) (RM) SR@A 7.50 0.45 Total 7.50 0.45 THANK YOU For any enquiry, please e mail us: gowa9688@gmail.com 31/12/2017 10:33:59 AM"
+    },
+    "full_text_length": 676
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "CROSS CHANNEL NETWORK SDN. BHD.",
+        "ocr_value": "CROSS CHANNEL NETWORK SDN. BHD.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "31/12/2017",
+        "ocr_value": "31/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.95",
+        "ocr_value": "7.50",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR.",
+        "ocr_value": "03-6057 9688 Fax : 03-6057 9678 GST ID :001151500288 Tax Invoice No. : BTG-050036 Qty RM Tax 2OMM HERO PVC CONDUIT PIPE 1 1.80 SR @ 1.7000 15A PVC CONNECTOR @ 1.8000 1 1.91 SR R & B-C/CLIP 8MM X 100PCS 1 3.71 SR CABLE CLIPS @ 3 5000 3\" X 3\" 2862 A1 PVC NUT BOX @ 1 0.53 SR 0.5000 Total Amt Incl. GST @ 6% 7.95 Rounding Adjustment : Total Amt Payable 7.95 Paid Amount 10.00 Change 205 Total Qty Tender 4.00 GST Summary Amount Tax (RM) (RM) SR@A 7.50 0.45 Total 7.50 0.45 THANK YOU For any enquiry, please e mail us: gowa9688@gmail.com 31/12/2017 10:33:59 AM",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 62.8
+    }
+  },
+  "errors": []
+}

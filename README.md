@@ -94,6 +94,12 @@ Process multiple invoices from SROIE dataset:
 python scripts/run_batch_processing.py
 ```
 
+### Edge Case Analysis
+Analyze edge cases and failure patterns:
+```bash
+python scripts/run_edge_case_analysis.py
+```
+
 ### Create Ground Truth
 Generate a template for manual annotation:
 ```bash

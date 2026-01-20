@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006389894.jpg",
+  "image_name": "X51006389894.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 46,
+    "extracted_fields": {
+      "date": "10/10/17",
+      "total": null,
+      "tax": null,
+      "company": "KING'S ConFeCtIOnERY S7B 273500-U (JJ)",
+      "address": "52100 K.L. TEL :03-67311233 (GST ID : 000294060032) Tax Invoice Inv No :JJ30275852 Date:10/10/17 20:58 Cashier:FT11822 Ctr :01 Code Desc Qty RM D% Amt 691023 ICE-CREAM *- 58.00 0 58.00 S 211010 Portuques 6 2.00 0 12.00 S Qty 7 70.00 Rounding Adj 0.00 404 Due 70.00 Pay 100.00 Change 30.00 (Total Included GST @ 6X : 3.96) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! THANK YOU PLEASE COME AGAIN! : TASTY BAKING HEALTHY NATION!: ==Visit us online at www-kings-com-myes"
+    },
+    "full_text_length": 544
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KING'S CONFECTIONERY S/B",
+        "ocr_value": "KING'S ConFeCtIOnERY S7B 273500-U (JJ)",
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "10/10/17",
+        "ocr_value": "10/10/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "70.00",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3425, GR. FLOOR JLN THEATER, JINJANG UTARA 52100 K.L.",
+        "ocr_value": "52100 K.L. TEL :03-67311233 (GST ID : 000294060032) Tax Invoice Inv No :JJ30275852 Date:10/10/17 20:58 Cashier:FT11822 Ctr :01 Code Desc Qty RM D% Amt 691023 ICE-CREAM *- 58.00 0 58.00 S 211010 Portuques 6 2.00 0 12.00 S Qty 7 70.00 Rounding Adj 0.00 404 Due 70.00 Pay 100.00 Change 30.00 (Total Included GST @ 6X : 3.96) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! THANK YOU PLEASE COME AGAIN! : TASTY BAKING HEALTHY NATION!: ==Visit us online at www-kings-com-myes",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 46.0
+    }
+  },
+  "errors": []
+}

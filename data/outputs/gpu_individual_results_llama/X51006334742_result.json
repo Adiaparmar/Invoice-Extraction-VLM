@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006334742.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "The Cut Steakhouse &Burger's",
+      "date": "01-01-2017",
+      "address": "Lot L1-4 Star Avenue Mall, Jalan Zuhail U5/179 Seksyen U5, Pusat Komersial Arena Bintang, 40150 Shah Alam, Selangor",
+      "total": "167.56",
+      "tax": "9.48",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** The Cut Steakhouse &Burger's\n*   **Date:** 01-01-2017\n*   **Address:** Lot L1-4 Star Avenue Mall, Jalan Zuhail U5/179 Seksyen U5, Pusat Komersial Arena Bintang, 40150 Shah Alam, Selangor\n*   **Total:** 167.56\n*   **Tax:** 9.48\n*   **Category:** meals\n*   **Items:**\n\n    *   **Beef Steak Escalope:** 2 x 37.50 = 75.00\n    *   **Chicken Dome:** 1 x 27.50 = 27.50\n    *   **Tenderloin:** 1 x 43.50 = 43.50\n    *   **Warm Water:** 4 x 1.50 = 6.00\n\n**JSON Output:**\n\n{\n    \"company\": \"The Cut Steakhouse &Burger's\",\n    \"date\": \"01-01-2017\",\n    \"address\": \"Lot L1-4 Star Avenue Mall, Jalan Zuhail U5/179 Seksyen U5, Pusat Komersial Arena Bintang, 40150 Shah Alam, Selangor\",\n    \"total\": 167.56,\n    \"tax\": 9.48,\n    \"category\": \"meals\",\n    \"items\": [\n        {\n            \"name\": \"Beef Steak Escalope\",\n            \"quantity\": 2,\n            \"unit_price\": 37.50,\n            \"total\": 75.00\n        },\n        {\n            \"name\": \"Chicken Dome\",\n            \"quantity\": 1,\n            \"unit_price\": 27.50,\n            \"total\": 27.50\n        },\n        {\n            \"name\": \"Tenderloin\",\n            \"quantity\": 1,\n            \"unit_price\": 43.50,\n            \"total\": 43.50\n        },\n        {\n            \"name\": \"Warm Water\",\n            \"quantity\": 4,\n            \"unit_price\": 1.50,\n            \"total\": 6.00\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 167.56,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "burger"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "The Cut Steakhouse &Burger's",
+        "ground_truth": "THE CUT STEAKHOUSE &BURGERS",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01-01-2017",
+        "ground_truth": "01-01-2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "167.56",
+        "ground_truth": "167.55",
+        "ocr_value": null,
+        "gt_similarity": 83,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "9.48",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot L1-4 Star Avenue Mall, Jalan Zuhail U5/179 Seksyen U5, Pusat Komersial Arena Bintang, 40150 Shah Alam, Selangor",
+        "ground_truth": "LOT L1-4 STAR AVENUE MALL JALAN ZUHAL U5/179 SEKSYEN U5 PUSAT KOMERSIAL ARENA BINTANG 40150 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 76.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "The Cut Steakhouse &Burger's",
+    "date": "01-01-2017",
+    "address": "Lot L1-4 Star Avenue Mall, Jalan Zuhail U5/179 Seksyen U5, Pusat Komersial Arena Bintang, 40150 Shah Alam, Selangor",
+    "total": "167.56",
+    "tax": "9.48",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006857126.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SKL DAMANSARA ENTERPRISE",
+      "date": "28/07/17",
+      "address": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR",
+      "total": "28.80",
+      "tax": "1.63",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "PTFE THREAD SEAL TAPE",
+          "quantity": 3,
+          "unit_price": 1.0,
+          "total": 3.0
+        },
+        {
+          "name": "VANCE GAS REFILL 50ML",
+          "quantity": 2,
+          "unit_price": 12.9,
+          "total": 25.8
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SKL DAMANSARA ENTERPRISE\",\n  \"date\": \"28/07/17\",\n  \"address\": \"69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR\",\n  \"total\": \"28.80\",\n  \"tax\": \"1.63\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"PTFE THREAD SEAL TAPE\", \"quantity\": 3, \"unit_price\": 1.00, \"total\": 3.00},\n    {\"name\": \"VANCE GAS REFILL 50ML\", \"quantity\": 2, \"unit_price\": 12.90, \"total\": 25.80}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PTFE THREAD SEAL TAPE",
+        "quantity": 3.0,
+        "unit_price": 1.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "VANCE GAS REFILL 50ML",
+        "quantity": 2.0,
+        "unit_price": 12.9,
+        "total": 25.8,
+        "valid": true,
+        "calculated_total": 25.8
+      }
+    ],
+    "calculated_total": 28.8,
+    "invoice_total": 28.8,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SKL DAMANSARA ENTERPRISE",
+        "ground_truth": "SKL DAMANSARA ENTERPRISE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/07/17",
+        "ground_truth": "28/07/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "28.80",
+        "ground_truth": "28.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.63",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR",
+        "ground_truth": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SKL DAMANSARA ENTERPRISE",
+    "date": "28/07/17",
+    "address": "69G, JALAN SS21/60, DAMANSARA UTAMA, 47400 PETALING JAYA, SELANGOR",
+    "total": "28.80",
+    "tax": "1.63",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "PTFE THREAD SEAL TAPE",
+        "quantity": 3.0,
+        "unit_price": 1.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      },
+      {
+        "name": "VANCE GAS REFILL 50ML",
+        "quantity": 2.0,
+        "unit_price": 12.9,
+        "total": 25.8,
+        "valid": true,
+        "calculated_total": 25.8
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 28.8
+  }
+}

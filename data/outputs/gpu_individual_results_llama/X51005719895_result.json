@@ -1,0 +1,217 @@
+{
+  "image_path": "data/test/img/X51005719895.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "GREEN LANE PHARMACY SDN BHD",
+      "date": "01/08/2018",
+      "address": "33 JLN BANGAU 1, KEPONG BARU, 52100 KEPONG, KL",
+      "total": 34.8,
+      "tax": 0.51,
+      "category": "healthcare",
+      "items": [
+        {
+          "name": "UAM006K AMOXICAP 500MG CAPSU",
+          "quantity": 1.0,
+          "unit_price": 6.0,
+          "total": 6.0
+        },
+        {
+          "name": "0984K NOFLUX TAB 90MG",
+          "quantity": 2.0,
+          "unit_price": 9.01,
+          "total": 18.02
+        },
+        {
+          "name": "9557892102639 IBUPROFEN 400MG",
+          "quantity": 3.0,
+          "unit_price": 9.0,
+          "total": 27.0
+        },
+        {
+          "name": "9556492002837K FEBRICOL -RX",
+          "quantity": 4.0,
+          "unit_price": 10.8,
+          "total": 43.2
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"GREEN LANE PHARMACY SDN BHD\", \"date\": \"01/08/2018\", \"address\": \"33 JLN BANGAU 1, KEPONG BARU, 52100 KEPONG, KL\", \"total\": 34.80, \"tax\": 0.51, \"category\": \"healthcare\", \"items\": [ { \"name\": \"UAM006K AMOXICAP 500MG CAPSU\", \"quantity\": 1.00, \"unit_price\": 6.00, \"total\": 6.00 }, { \"name\": \"0984K NOFLUX TAB 90MG\", \"quantity\": 2.00, \"unit_price\": 9.01, \"total\": 18.02 }, { \"name\": \"9557892102639 IBUPROFEN 400MG\", \"quantity\": 3.00, \"unit_price\": 9.00, \"total\": 27.00 }, { \"name\": \"9556492002837K FEBRICOL -RX\", \"quantity\": 4.00, \"unit_price\": 10.80, \"total\": 43.20 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "UAM006K AMOXICAP 500MG CAPSU",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "0984K NOFLUX TAB 90MG",
+        "quantity": 2.0,
+        "unit_price": 9.01,
+        "total": 18.02,
+        "valid": true,
+        "calculated_total": 18.02
+      },
+      {
+        "name": "9557892102639 IBUPROFEN 400MG",
+        "quantity": 3.0,
+        "unit_price": 9.0,
+        "total": 27.0,
+        "valid": true,
+        "calculated_total": 27.0
+      },
+      {
+        "name": "9556492002837K FEBRICOL -RX",
+        "quantity": 4.0,
+        "unit_price": 10.8,
+        "total": 43.2,
+        "valid": true,
+        "calculated_total": 43.2
+      }
+    ],
+    "calculated_total": 94.22,
+    "invoice_total": 34.8,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 59.42,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "healthcare",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "pharmacy"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GREEN LANE PHARMACY SDN BHD",
+        "ground_truth": "GREEN LANE PHARMACY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/08/2018",
+        "ground_truth": "1/8/2018",
+        "ocr_value": null,
+        "gt_similarity": 89,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 34.8,
+        "ground_truth": "34.80",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.51,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "33 JLN BANGAU 1, KEPONG BARU, 52100 KEPONG, KL",
+        "ground_truth": "33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 77.8
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GREEN LANE PHARMACY SDN BHD",
+    "date": "01/08/2018",
+    "address": "33 JLN BANGAU 1, KEPONG BARU, 52100 KEPONG, KL",
+    "total": 34.8,
+    "tax": 0.51,
+    "category": "healthcare",
+    "items": [
+      {
+        "name": "UAM006K AMOXICAP 500MG CAPSU",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "0984K NOFLUX TAB 90MG",
+        "quantity": 2.0,
+        "unit_price": 9.01,
+        "total": 18.02,
+        "valid": true,
+        "calculated_total": 18.02
+      },
+      {
+        "name": "9557892102639 IBUPROFEN 400MG",
+        "quantity": 3.0,
+        "unit_price": 9.0,
+        "total": 27.0,
+        "valid": true,
+        "calculated_total": 27.0
+      },
+      {
+        "name": "9556492002837K FEBRICOL -RX",
+        "quantity": 4.0,
+        "unit_price": 10.8,
+        "total": 43.2,
+        "valid": true,
+        "calculated_total": 43.2
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 94.22
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006349083.jpg",
+  "image_name": "X51006349083.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 50,
+    "extracted_fields": {
+      "date": "19/04/2018",
+      "total": "46.25",
+      "tax": null,
+      "company": "CHA FOR TEA",
+      "address": "001698439168 Tax Invo1ce No: 1541 Date : 19/04/2018 14:19 Cashier : JESS TABLE: 27 *** RESTAURANT *** DESCRIPTION QTY PRICE B01 - MUSHROOM BR 1 RM12.90 SR 001 - SIZZLING PO 1 RM13.90 SR 003 - BLACK SUGAR 1 PM11.90 SR PO5 - BROWN SUGAR 1 RM4.95 SR *1 ***ITEM DISCOUNT SubTotal : RM 43.6:: Round+ Round- -0.02 GS1 6% RM2.67 Total: RM46.25 Cash RM46.25 Paid : 100.00 Change 53.75 GST SUMMARY TAX(RM) AMOUNT(RM) SR=6% 2.62 43.63 THANK YOU, PLEASE COME AGAIN *Powered by Dinesoft* www.dinesoft.com.my"
+    },
+    "full_text_length": 599
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "CHA FOR TEA",
+        "ocr_value": "CHA FOR TEA",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "19/04/2018",
+        "ocr_value": "19/04/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM46.25",
+        "ocr_value": "46.25",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "1-1, CENTRAL PARK , JALAN PJU5/13, DATARAN SUNWAY, 47810 KOTA DAMANSARA, SELANGOR",
+        "ocr_value": "001698439168 Tax Invo1ce No: 1541 Date : 19/04/2018 14:19 Cashier : JESS TABLE: 27 *** RESTAURANT *** DESCRIPTION QTY PRICE B01 - MUSHROOM BR 1 RM12.90 SR 001 - SIZZLING PO 1 RM13.90 SR 003 - BLACK SUGAR 1 PM11.90 SR PO5 - BROWN SUGAR 1 RM4.95 SR *1 ***ITEM DISCOUNT SubTotal : RM 43.6:: Round+ Round- -0.02 GS1 6% RM2.67 Total: RM46.25 Cash RM46.25 Paid : 100.00 Change 53.75 GST SUMMARY TAX(RM) AMOUNT(RM) SR=6% 2.62 43.63 THANK YOU, PLEASE COME AGAIN *Powered by Dinesoft* www.dinesoft.com.my",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 67.0
+    }
+  },
+  "errors": []
+}

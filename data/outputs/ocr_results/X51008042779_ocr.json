@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51008042779.jpg",
+  "image_name": "X51008042779.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 48,
+    "extracted_fields": {
+      "date": "05-05-2018",
+      "total": "7.60",
+      "tax": null,
+      "company": "Restoran Wan Sheng",
+      "address": "001335787520 Tax Invoice INV No. : 1126679 Cashier: Nicole Date : 05-05-2018 13:16:46 Description Qty U. price Total TAX Teh (B) 2 x 2.20 4.40 SR Nescafe (B) 1 × 2.60 2.60 SR Take Away 3 x 0.20 0.60 SR TotalQTY: 6 Total (Excluding GST): 7.18 GST payable (6%) : 0.42 Total (Inclusive of GST): 7.60 TOTAL : 7.60 CASH : 7.60 GST Summary Amount (RM) Tax (RM) SR (@ 6%) 7.18 0.42"
+    },
+    "full_text_length": 505
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": "Restoran Wan Sheng",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05-05-2018",
+        "ocr_value": "05-05-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.60",
+        "ocr_value": "7.60",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": "001335787520 Tax Invoice INV No. : 1126679 Cashier: Nicole Date : 05-05-2018 13:16:46 Description Qty U. price Total TAX Teh (B) 2 x 2.20 4.40 SR Nescafe (B) 1 × 2.60 2.60 SR Take Away 3 x 0.20 0.60 SR TotalQTY: 6 Total (Excluding GST): 7.18 GST payable (6%) : 0.42 Total (Inclusive of GST): 7.60 TOTAL : 7.60 CASH : 7.60 GST Summary Amount (RM) Tax (RM) SR (@ 6%) 7.18 0.42",
+        "gt_similarity": 34,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 66.8
+    }
+  },
+  "errors": []
+}

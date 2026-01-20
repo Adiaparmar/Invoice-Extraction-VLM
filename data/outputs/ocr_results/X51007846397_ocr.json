@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846397.jpg",
+  "image_name": "X51007846397.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 72,
+    "extracted_fields": {
+      "date": null,
+      "total": "7.70",
+      "tax": null,
+      "company": "1",
+      "address": "0R18062102160440 $ Item Qty a Total SR I00100000035- 1 Meat + 3 Vege RM6.69 1 RM6.69 SR I00100000015- Vegetable 2 RM1.03 1 RM1.03 Total Amount: RM7.72 GST @0%: RM0.00 Rounding: -RM0.02 ' Nett Total: RM7.70 Payment Mode Amount CASH RM7.70 Change RM0.00 GST Summary Amount(RM) Tax(RM) SR = GST @0% - 772 0.00 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA T Thank You & Come Again! Like and Follow Us on Facebook! Facebook.com/BarWangRice . . - $ # . + \" * *• 4 i + :"
+    },
+    "full_text_length": 652
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "UNIHAKKA INTERANTIONAL SDN BHD",
+        "ocr_value": "1",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21 JUN 2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM7.70",
+        "ocr_value": "7.70",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "12,JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU, JOHOR",
+        "ocr_value": "0R18062102160440 $ Item Qty a Total SR I00100000035- 1 Meat + 3 Vege RM6.69 1 RM6.69 SR I00100000015- Vegetable 2 RM1.03 1 RM1.03 Total Amount: RM7.72 GST @0%: RM0.00 Rounding: -RM0.02 ' Nett Total: RM7.70 Payment Mode Amount CASH RM7.70 Change RM0.00 GST Summary Amount(RM) Tax(RM) SR = GST @0% - 772 0.00 GST REG #000656195584 BAR WANG RICE@PERMAS JAYA T Thank You & Come Again! Like and Follow Us on Facebook! Facebook.com/BarWangRice . . - $ # . + \" * *• 4 i + :",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 26.6
+    }
+  },
+  "errors": []
+}

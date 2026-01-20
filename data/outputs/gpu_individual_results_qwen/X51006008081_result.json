@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51006008081.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "PRINT EXPERT SDN BHD",
+      "date": "19/03/2018",
+      "address": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+      "total": "226.60",
+      "tax": "12.83",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "BANNER 8X4FEET",
+          "quantity": 1,
+          "unit_price": 28.58,
+          "total": 28.58
+        },
+        {
+          "name": "DESIGN BANNER",
+          "quantity": 1,
+          "unit_price": 31.8,
+          "total": 31.8
+        },
+        {
+          "name": "BUSINESS SPOT UV",
+          "quantity": 1,
+          "unit_price": 159.0,
+          "total": 159.0
+        },
+        {
+          "name": "DIE-CUT TRANSPARENT PF10",
+          "quantity": 1,
+          "unit_price": 11.98,
+          "total": 11.98
+        },
+        {
+          "name": "DESIGN STICKER",
+          "quantity": 1,
+          "unit_price": 31.8,
+          "total": 31.8
+        },
+        {
+          "name": "T SHIRT PRINTING",
+          "quantity": 5,
+          "unit_price": 11.13,
+          "total": 55.65
+        },
+        {
+          "name": "DEPOSIT (CS00530344)",
+          "quantity": 1,
+          "unit_price": -200.0,
+          "total": -200.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"PRINT EXPERT SDN BHD\",\n  \"date\": \"19/03/2018\",\n  \"address\": \"NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR\",\n  \"total\": \"226.60\",\n  \"tax\": \"12.83\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"BANNER 8X4FEET\", \"quantity\": 1, \"unit_price\": 28.58, \"total\": 28.58},\n    {\"name\": \"DESIGN BANNER\", \"quantity\": 1, \"unit_price\": 31.80, \"total\": 31.80},\n    {\"name\": \"BUSINESS SPOT UV\", \"quantity\": 1, \"unit_price\": 159.00, \"total\": 159.00},\n    {\"name\": \"DIE-CUT TRANSPARENT PF10\", \"quantity\": 1, \"unit_price\": 11.98, \"total\": 11.98},\n    {\"name\": \"DESIGN STICKER\", \"quantity\": 1, \"unit_price\": 31.80, \"total\": 31.80},\n    {\"name\": \"T SHIRT PRINTING\", \"quantity\": 5, \"unit_price\": 11.13, \"total\": 55.65},\n    {\"name\": \"DEPOSIT (CS00530344)\", \"quantity\": 1, \"unit_price\": -200.00, \"total\": -200.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "BANNER 8X4FEET",
+        "quantity": 1.0,
+        "unit_price": 28.58,
+        "total": 28.58,
+        "valid": true,
+        "calculated_total": 28.58
+      },
+      {
+        "name": "DESIGN BANNER",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "BUSINESS SPOT UV",
+        "quantity": 1.0,
+        "unit_price": 159.0,
+        "total": 159.0,
+        "valid": true,
+        "calculated_total": 159.0
+      },
+      {
+        "name": "DIE-CUT TRANSPARENT PF10",
+        "quantity": 1.0,
+        "unit_price": 11.98,
+        "total": 11.98,
+        "valid": true,
+        "calculated_total": 11.98
+      },
+      {
+        "name": "DESIGN STICKER",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "T SHIRT PRINTING",
+        "quantity": 5.0,
+        "unit_price": 11.13,
+        "total": 55.65,
+        "valid": true,
+        "calculated_total": 55.65
+      },
+      {
+        "name": "DEPOSIT (CS00530344)",
+        "quantity": 1.0,
+        "unit_price": -200.0,
+        "total": -200.0,
+        "valid": true,
+        "calculated_total": -200.0
+      }
+    ],
+    "calculated_total": 118.81,
+    "invoice_total": 226.6,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 107.79000000000005,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PRINT EXPERT SDN BHD",
+        "ground_truth": "PRINT EXPERT SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/03/2018",
+        "ground_truth": "19/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "226.60",
+        "ground_truth": "226.60",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "12.83",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+        "ground_truth": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PRINT EXPERT SDN BHD",
+    "date": "19/03/2018",
+    "address": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+    "total": "226.60",
+    "tax": "12.83",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "BANNER 8X4FEET",
+        "quantity": 1.0,
+        "unit_price": 28.58,
+        "total": 28.58,
+        "valid": true,
+        "calculated_total": 28.58
+      },
+      {
+        "name": "DESIGN BANNER",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "BUSINESS SPOT UV",
+        "quantity": 1.0,
+        "unit_price": 159.0,
+        "total": 159.0,
+        "valid": true,
+        "calculated_total": 159.0
+      },
+      {
+        "name": "DIE-CUT TRANSPARENT PF10",
+        "quantity": 1.0,
+        "unit_price": 11.98,
+        "total": 11.98,
+        "valid": true,
+        "calculated_total": 11.98
+      },
+      {
+        "name": "DESIGN STICKER",
+        "quantity": 1.0,
+        "unit_price": 31.8,
+        "total": 31.8,
+        "valid": true,
+        "calculated_total": 31.8
+      },
+      {
+        "name": "T SHIRT PRINTING",
+        "quantity": 5.0,
+        "unit_price": 11.13,
+        "total": 55.65,
+        "valid": true,
+        "calculated_total": 55.65
+      },
+      {
+        "name": "DEPOSIT (CS00530344)",
+        "quantity": 1.0,
+        "unit_price": -200.0,
+        "total": -200.0,
+        "valid": true,
+        "calculated_total": -200.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 118.81
+  }
+}

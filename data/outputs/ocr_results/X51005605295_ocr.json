@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005605295.jpg",
+  "image_name": "X51005605295.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 40,
+    "extracted_fields": {
+      "date": "22/03/18",
+      "total": "5.15",
+      "tax": null,
+      "company": "ECONSAVE",
+      "address": "67 Jln Jbu Kota Tmn Danau Kota, KL Tel : (603) 4148 1027 22/03/18 10:17 RG:4 TX:24382 GST Reg No : 001919221760 Inv No: 220318/10049/04/24382 QTY RH ITEM # 9555501403092 (NR)ES CHOICE SOFT 4.20 3 ITEM # 9555501400367 (NR)ES ICE COOL HI 1 0.95 $ SUBTOTAL 5.15 TOTAL(INCL GST) 5.15 CASH 5.20 CHANGE DUE 0.05 ITENS PURCHASED: 2 GST - RATE-.--AHT(RM) -- TAX(RH) S 58 4.86 0.29 BANDINGKAN HARGA KAMI Thank You. Please Come Again. PAULINE AK JABAN St:10049 Rg:4 Ch:1010 Tr:24382 10:18 22/03/18"
+    },
+    "full_text_length": 569
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "ECONSAVE CASH & CARRY (FC) S/B",
+        "ocr_value": "ECONSAVE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "22/03/18",
+        "ocr_value": "22/03/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "5.15",
+        "ocr_value": "5.15",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT GO1, KL FESTIVAL CITY, NO. 67 JIN IBU KOTA TMN DANAU KOTA, KL",
+        "ocr_value": "67 Jln Jbu Kota Tmn Danau Kota, KL Tel : (603) 4148 1027 22/03/18 10:17 RG:4 TX:24382 GST Reg No : 001919221760 Inv No: 220318/10049/04/24382 QTY RH ITEM # 9555501403092 (NR)ES CHOICE SOFT 4.20 3 ITEM # 9555501400367 (NR)ES ICE COOL HI 1 0.95 $ SUBTOTAL 5.15 TOTAL(INCL GST) 5.15 CASH 5.20 CHANGE DUE 0.05 ITENS PURCHASED: 2 GST - RATE-.--AHT(RM) -- TAX(RH) S 58 4.86 0.29 BANDINGKAN HARGA KAMI Thank You. Please Come Again. PAULINE AK JABAN St:10049 Rg:4 Ch:1010 Tr:24382 10:18 22/03/18",
+        "gt_similarity": 46,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 69.2
+    }
+  },
+  "errors": []
+}

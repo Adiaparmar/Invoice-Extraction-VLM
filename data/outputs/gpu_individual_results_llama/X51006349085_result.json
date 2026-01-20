@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51006349085.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "PLATINUM RACKING SDN BHD (PLAT MART)",
+      "date": "22/04/2018",
+      "address": "8B, JALAN LUMPUR, OFF JALAN PUTRA, 05100 ALOR SETAR, KEDAH.",
+      "total": 77.0,
+      "tax": 1.3,
+      "category": "retail",
+      "items": [
+        {
+          "name": "VIVID STOOL - BLUE/ORANGE",
+          "quantity": 2,
+          "unit_price": 11.5,
+          "total": 23.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"PLATINUM RACKING SDN BHD (PLAT MART)\",\n  \"date\": \"22/04/2018\",\n  \"address\": \"8B, JALAN LUMPUR, OFF JALAN PUTRA, 05100 ALOR SETAR, KEDAH.\",\n  \"total\": 77.00,\n  \"tax\": 1.30,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"VIVID STOOL - BLUE/ORANGE\",\n      \"quantity\": 2,\n      \"unit_price\": 11.50,\n      \"total\": 23.00\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "VIVID STOOL - BLUE/ORANGE",
+        "quantity": 2.0,
+        "unit_price": 11.5,
+        "total": 23.0,
+        "valid": true,
+        "calculated_total": 23.0
+      }
+    ],
+    "calculated_total": 23.0,
+    "invoice_total": 77.0,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 54.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "PLATINUM RACKING SDN BHD (PLAT MART)",
+        "ground_truth": "PLATINUM RACKING SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/04/2018",
+        "ground_truth": "22/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 77.0,
+        "ground_truth": "23.00",
+        "ocr_value": null,
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.3,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "8B, JALAN LUMPUR, OFF JALAN PUTRA, 05100 ALOR SETAR, KEDAH.",
+        "ground_truth": "8B, JALAN LUMPUR,OFF JALAN PUTRA,05100 ALOR SETAR,KEDAH,",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 70.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "PLATINUM RACKING SDN BHD (PLAT MART)",
+    "date": "22/04/2018",
+    "address": "8B, JALAN LUMPUR, OFF JALAN PUTRA, 05100 ALOR SETAR, KEDAH.",
+    "total": 77.0,
+    "tax": 1.3,
+    "category": "retail",
+    "items": [
+      {
+        "name": "VIVID STOOL - BLUE/ORANGE",
+        "quantity": 2.0,
+        "unit_price": 11.5,
+        "total": 23.0,
+        "valid": true,
+        "calculated_total": 23.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 23.0
+  }
+}

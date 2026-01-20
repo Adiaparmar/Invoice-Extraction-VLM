@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51005705727.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "KEDAI BUKU NEW ACHEIVERS",
+      "date": "28/12/2017",
+      "address": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+      "total": 50.0,
+      "tax": 2.16,
+      "category": "retail",
+      "items": [
+        {
+          "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+          "quantity": 1,
+          "unit_price": 42.16,
+          "total": 42.16
+        },
+        {
+          "name": "Rounding",
+          "quantity": -0.01,
+          "unit_price": 38.15,
+          "total": 38.15
+        },
+        {
+          "name": "CASH",
+          "quantity": 1,
+          "unit_price": 50.0,
+          "total": 50.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"KEDAI BUKU NEW ACHEIVERS\", \"date\": \"28/12/2017\", \"address\": \"NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.\", \"total\": 50.00, \"tax\": 2.16, \"category\": \"retail\", \"items\": [ { \"name\": \"CRE ASTAR LAMINATING FILM A4 100STS\", \"quantity\": 1, \"unit_price\": 42.16, \"total\": 42.16 }, { \"name\": \"Rounding\", \"quantity\": -0.01, \"unit_price\": 38.15, \"total\": 38.15 }, { \"name\": \"CASH\", \"quantity\": 1, \"unit_price\": 50.00, \"total\": 50.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+        "quantity": 1.0,
+        "unit_price": 42.16,
+        "total": 42.16,
+        "valid": true,
+        "calculated_total": 42.16
+      },
+      {
+        "name": "Rounding",
+        "quantity": -0.01,
+        "unit_price": 38.15,
+        "total": 38.15,
+        "valid": false,
+        "calculated_total": -0.38
+      },
+      {
+        "name": "CASH",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      }
+    ],
+    "calculated_total": 130.31,
+    "invoice_total": 50.0,
+    "totals_match": false,
+    "item_count": 3,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 80.31,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KEDAI BUKU NEW ACHEIVERS",
+        "ground_truth": "KEDAI BUKU NEW ACHEIVERS",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "28/12/2017",
+        "ground_truth": "28/12/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 50.0,
+        "ground_truth": "38.15",
+        "ocr_value": null,
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 2.16,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+        "ground_truth": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KEDAI BUKU NEW ACHEIVERS",
+    "date": "28/12/2017",
+    "address": "NO. 12 & 14, JALAN JINJANG 27/54 TAMAN ALAM MEGAH, SEKSYEN 27 40400 SHAH ALAM, SELANGOR D. E.",
+    "total": 50.0,
+    "tax": 2.16,
+    "category": "retail",
+    "items": [
+      {
+        "name": "CRE ASTAR LAMINATING FILM A4 100STS",
+        "quantity": 1.0,
+        "unit_price": 42.16,
+        "total": 42.16,
+        "valid": true,
+        "calculated_total": 42.16
+      },
+      {
+        "name": "Rounding",
+        "quantity": -0.01,
+        "unit_price": 38.15,
+        "total": 38.15,
+        "valid": false,
+        "calculated_total": -0.38
+      },
+      {
+        "name": "CASH",
+        "quantity": 1.0,
+        "unit_price": 50.0,
+        "total": 50.0,
+        "valid": true,
+        "calculated_total": 50.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": false,
+    "calculated_total": 130.31
+  }
+}

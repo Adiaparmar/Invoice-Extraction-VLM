@@ -1,0 +1,120 @@
+{
+  "image_path": "data/test/img/X51006334819.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "BEMED (SP) SDN. BHD.",
+      "date": "20/Jan/2017",
+      "address": "No.49, Jalan Olar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",
+      "total": "203.00",
+      "tax": "11.42",
+      "category": "Retail",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** BEMED (SP) SDN. BHD.\n*   **Date:** 20/Jan/2017\n*   **Address:** No.49, Jalan Olar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.\n*   **Total:** 203.00\n*   **Tax:** 11.42\n*   **Category:** Retail\n*   **Items:**\n\n    *   **Alpha Lipid Life Line 450MG 450G:** 1, 105.00\n    *   **Dr Fit Vege High Fiber 15'SX12G:** 1, 38.00\n\n**JSON Output:**\n\n{\n    \"company\": \"BEMED (SP) SDN. BHD.\",\n    \"date\": \"20/Jan/2017\",\n    \"address\": \"No.49, Jalan Olar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.\",\n    \"total\": 203.00,\n    \"tax\": 11.42,\n    \"category\": \"retail\",\n    \"items\": [\n        {\n            \"name\": \"ALPHA LIPID LIFE LINE 450MG 450G\",\n            \"quantity\": 1,\n            \"unit_price\": 105.00,\n            \"total\": 105.00\n        },\n        {\n            \"name\": \"DR FIT VEGE HIGH FIBER 15'SX12G\",\n            \"quantity\": 1,\n            \"unit_price\": 38.00,\n            \"total\": 38.00\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 203.0,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "BEMED (SP) SDN. BHD.",
+        "ground_truth": "BEMED (SP) SDN. BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "20/Jan/2017",
+        "ground_truth": "20/JAN/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "203.00",
+        "ground_truth": "203.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "11.42",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No.49, Jalan Olar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",
+        "ground_truth": "NO.49, JALAN DINAR G U3/G, SUBANG PERDANA, 40150 SHAH ALAM, SELANGOR D.E.",
+        "ocr_value": null,
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "BEMED (SP) SDN. BHD.",
+    "date": "20/Jan/2017",
+    "address": "No.49, Jalan Olar G U3/G, Subang Perdana, 40150 Shah Alam, Selangor D.E.",
+    "total": "203.00",
+    "tax": "11.42",
+    "category": "retail",
+    "items": [],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

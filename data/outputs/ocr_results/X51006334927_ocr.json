@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006334927.jpg",
+  "image_name": "X51006334927.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 36,
+    "extracted_fields": {
+      "date": "7/11/16",
+      "total": "6.40",
+      "tax": "6.04",
+      "company": "CALTEX",
+      "address": "001684044-P KELANA JAYA. 47301 PETALING SelanGor Darul EHsan. GST No.001410277376 λ>>>>>>>>>>>>Ta −οCe <<<<<<<<<<<<< Sweetie Ban Kacang Merah RM 3.20 S Sweetie Potato Bun RM 3.20 S Total RM 6.40 Cash RM 50.00 Change Due RM 43.60 6.00 % TAX S RM 0.36 Total Exclusive of Tax RM 6.04 Transaction number: 01000206618 e Time Num POS CNO PSNO 7/11/16 09:58 64051 01 0004 437 b4 Enjoy the Journey"
+    },
+    "full_text_length": 418
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "BIRU PETROLEUM",
+        "ocr_value": "CALTEX",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11/11/16",
+        "ocr_value": "7/11/16",
+        "gt_similarity": 86,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "6.40",
+        "ocr_value": "6.40",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "6.04",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "KELANA JAYA. 47301 PETALING SELANGOR DARUL EHSAN.",
+        "ocr_value": "001684044-P KELANA JAYA. 47301 PETALING SelanGor Darul EHsan. GST No.001410277376 λ>>>>>>>>>>>>Ta −οCe <<<<<<<<<<<<< Sweetie Ban Kacang Merah RM 3.20 S Sweetie Potato Bun RM 3.20 S Total RM 6.40 Cash RM 50.00 Change Due RM 43.60 6.00 % TAX S RM 0.36 Total Exclusive of Tax RM 6.04 Transaction number: 01000206618 e Time Num POS CNO PSNO 7/11/16 09:58 64051 01 0004 437 b4 Enjoy the Journey",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 63.8
+    }
+  },
+  "errors": []
+}

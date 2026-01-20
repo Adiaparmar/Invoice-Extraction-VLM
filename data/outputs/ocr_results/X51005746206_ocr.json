@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005746206.jpg",
+  "image_name": "X51005746206.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 49,
+    "extracted_fields": {
+      "date": "21-03-2018",
+      "total": "105.00",
+      "tax": null,
+      "company": "PANA JAYA ENTERPAISE",
+      "address": "03-7847 2376 FAX:03-7847 2378 (GSt Reg. No : 002069438464) Tax Invoice INV No.: 539405 Qty(s): 2 Date 21-03-2018 10:37:49 Cashiel: CASHIER2 Description Qty U price Total TAX 9928 28 IN BASIN 1 x 35.00 35.00 SR TG WFD32 PP 8OWL CTN 1 x 70.00 70.00 SA Total (Excluding GST): 99.06 GST payable (6%): 5.94 Total (Inclusive of GSt): 105.00 TOTAL: 105.00- CASH : 105.00 GST Summary Amount(AM) Tax(AM) SA (@ 6%) 99.06 5.94 Thank You Please Come Again Goods Sold Ara Not Refundable"
+    },
+    "full_text_length": 601
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PANA JAYA ENTERPRISE",
+        "ocr_value": "PANA JAYA ENTERPAISE",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "21-03-2018",
+        "ocr_value": "21-03-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "105.00",
+        "ocr_value": "105.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 10-G, GROUND FLOOR. JALAN DINAR D, U3/D. TAMAN SUBANG PEADANA. SEK U3. 40150 SHAH ALAM, SELANGOR.",
+        "ocr_value": "03-7847 2376 FAX:03-7847 2378 (GSt Reg. No : 002069438464) Tax Invoice INV No.: 539405 Qty(s): 2 Date 21-03-2018 10:37:49 Cashiel: CASHIER2 Description Qty U price Total TAX 9928 28 IN BASIN 1 x 35.00 35.00 SR TG WFD32 PP 8OWL CTN 1 x 70.00 70.00 SA Total (Excluding GST): 99.06 GST payable (6%): 5.94 Total (Inclusive of GSt): 105.00 TOTAL: 105.00- CASH : 105.00 GST Summary Amount(AM) Tax(AM) SA (@ 6%) 99.06 5.94 Thank You Please Come Again Goods Sold Ara Not Refundable",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 66.4
+    }
+  },
+  "errors": []
+}

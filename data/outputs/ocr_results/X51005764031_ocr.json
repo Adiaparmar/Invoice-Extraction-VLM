@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005764031.jpg",
+  "image_name": "X51005764031.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 64,
+    "extracted_fields": {
+      "date": "01-02-2018",
+      "total": "42.10",
+      "tax": null,
+      "company": "SUPER SEVEN CASH & CARRY SON 3HD",
+      "address": "3HD (590150-A) PASARAYA BORCNG SUPER SEVEN NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buioh Seksyen U3 Shah Alam, 40150 http://www.super7.com.my TEL : 03-78590861 FAX : 03-78590864 GST ID : 000639090688 TAX INVOICE Customer : [77853745] Mrs. ONG GUAT CHYE TAX INVOICE NO : 192636 COUNTER :002 OPERATOR :(SYED AHMAD FALLAH 3I-CUSTOMER SERVICE CLERK] 01-02-2018 09:52:50 AM (RM) Lady ChOiCe 3l TartaR SaUc @35.50 9556024001383 *1 35.50 SR SayUR RM1.00 @1.00 FM420000000 *2 2.00 ZR SAYUR RM1.00 @1.00 FM420000000 3 3.00 ZR KOBIS MERAH @1.60 42129 *1 1,60 ZR QUANTITY : 7 Units Total Sales (Incl. GST @6%) RM42.10 Rounding Adjustment RM0.00 Net Total RM42.10 Payment Method VISA CARD GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 33.49 2.01 ZR (0%) 6.60 0.00 PLEASE VERIFY YOUR RECEIPT BEFORE LEAVING THE COUNTER. GOODS SOLD ARE NOT RETURNABLE. THANK YOU"
+    },
+    "full_text_length": 884
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ocr_value": "SUPER SEVEN CASH & CARRY SON 3HD",
+        "gt_similarity": 94,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "01-02-2018",
+        "ocr_value": "01-02-2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM42.10",
+        "ocr_value": "42.10",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ocr_value": "3HD (590150-A) PASARAYA BORCNG SUPER SEVEN NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buioh Seksyen U3 Shah Alam, 40150 http://www.super7.com.my TEL : 03-78590861 FAX : 03-78590864 GST ID : 000639090688 TAX INVOICE Customer : [77853745] Mrs. ONG GUAT CHYE TAX INVOICE NO : 192636 COUNTER :002 OPERATOR :(SYED AHMAD FALLAH 3I-CUSTOMER SERVICE CLERK] 01-02-2018 09:52:50 AM (RM) Lady ChOiCe 3l TartaR SaUc @35.50 9556024001383 *1 35.50 SR SayUR RM1.00 @1.00 FM420000000 *2 2.00 ZR SAYUR RM1.00 @1.00 FM420000000 3 3.00 ZR KOBIS MERAH @1.60 42129 *1 1,60 ZR QUANTITY : 7 Units Total Sales (Incl. GST @6%) RM42.10 Rounding Adjustment RM0.00 Net Total RM42.10 Payment Method VISA CARD GST Summary Sales Amt Tax Amt (RM) (RM) SR (6%) 33.49 2.01 ZR (0%) 6.60 0.00 PLEASE VERIFY YOUR RECEIPT BEFORE LEAVING THE COUNTER. GOODS SOLD ARE NOT RETURNABLE. THANK YOU",
+        "gt_similarity": 99,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 78.6
+    }
+  },
+  "errors": []
+}

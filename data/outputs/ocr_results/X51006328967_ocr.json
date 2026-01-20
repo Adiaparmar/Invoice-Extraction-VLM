@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006328967.jpg",
+  "image_name": "X51006328967.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "17/03/2017",
+      "total": "62.00",
+      "tax": "62.00",
+      "company": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+      "address": "03-8060 4233 ( NO. ID GST: 002147033088 ) TAX INVOICE BILL: 28544 CASH1 #10-02 17/03/2017 21:35 B.CODE & DESC. QTY U/PRICE AMT 4971850134824 53.00 53.00s CALCULATOR SCIENT IFIC 27932 1 5.40 5.40s M&G R3 GEL PEN 0.5MM 3'S 9555684639363 1 3.60 3.605 FABER CASTEL SUPER TRUE SUB-TOTAL 62.00 Total GST(I) 3.51 TOTAL ITEM(S): 3 TOTAL QUANTITY(S): 3 TOTAL INCL GST RM 62.00 CARD TYPE : VISA 62.00 CARD NO : THAnK YOU. PLEasE COME AgaIN. GoodS SOlD aRE NOT REturnable. GST Taxable Amt GST AMt S-SR(I)- 6% 58.49 3.51"
+    },
+    "full_text_length": 643
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+        "ocr_value": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "17/03/2017",
+        "ocr_value": "17/03/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "62.00",
+        "ocr_value": "62.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "62.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR",
+        "ocr_value": "03-8060 4233 ( NO. ID GST: 002147033088 ) TAX INVOICE BILL: 28544 CASH1 #10-02 17/03/2017 21:35 B.CODE & DESC. QTY U/PRICE AMT 4971850134824 53.00 53.00s CALCULATOR SCIENT IFIC 27932 1 5.40 5.40s M&G R3 GEL PEN 0.5MM 3'S 9555684639363 1 3.60 3.605 FABER CASTEL SUPER TRUE SUB-TOTAL 62.00 Total GST(I) 3.51 TOTAL ITEM(S): 3 TOTAL QUANTITY(S): 3 TOTAL INCL GST RM 62.00 CARD TYPE : VISA 62.00 CARD NO : THAnK YOU. PLEasE COME AgaIN. GoodS SOlD aRE NOT REturnable. GST Taxable Amt GST AMt S-SR(I)- 6% 58.49 3.51",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 67.4
+    }
+  },
+  "errors": []
+}

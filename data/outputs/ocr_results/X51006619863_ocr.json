@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619863.jpg",
+  "image_name": "X51006619863.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 28,
+    "extracted_fields": {
+      "date": "08-06-16",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (519537-X)",
+      "address": "4 JALAN KAPAR, MUKIH KAPAR 42100 KLANG, SELANGOR 1181-TMN SRI SINAR GST IO. NO : 000181747712 INVOICE NO : 17692/102/T0515 07:13PM 561169 08-06-16 6145 WONG AH LEK KAYA (PAND RM2.11 s Total Sales (Inclusive GST) RM 2.11 Rounding Adjustment RM -.01 Rounding RM 2.10 CASH RM 2.20 CHANGE RM .10 GST Summary Amount(RM) Tax(RM) s = 6% 1.99 .12"
+    },
+    "full_text_length": 388
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (519537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "08-06-16",
+        "ocr_value": "08-06-16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "2.10",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1181-TMN SRI SINAR",
+        "ocr_value": "4 JALAN KAPAR, MUKIH KAPAR 42100 KLANG, SELANGOR 1181-TMN SRI SINAR GST IO. NO : 000181747712 INVOICE NO : 17692/102/T0515 07:13PM 561169 08-06-16 6145 WONG AH LEK KAYA (PAND RM2.11 s Total Sales (Inclusive GST) RM 2.11 Rounding Adjustment RM -.01 Rounding RM 2.10 CASH RM 2.20 CHANGE RM .10 GST Summary Amount(RM) Tax(RM) s = 6% 1.99 .12",
+        "gt_similarity": 70,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 54.0
+    }
+  },
+  "errors": []
+}

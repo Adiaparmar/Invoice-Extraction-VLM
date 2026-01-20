@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51007846321.jpg",
+  "image_name": "X51007846321.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 88,
+    "extracted_fields": {
+      "date": "05/06/2016",
+      "total": null,
+      "tax": null,
+      "company": "#",
+      "address": "016-7057219 Invoice No: 001853 AMT(RM) 2@18.80 37.60 CHICKEN BlaCk Pepper 5 Sauce 1@14.80 14.80 Chic PASTA W TOmato 1@4.80 4.80 GREEN TEA 105.80 5.80 LEMON TEA 1@5.00 5.00 > Mashed Potato 1036.80 36.80 MIXED COMBO 1@0.00 0.00 MOJITO 1@15.80 15.80 Seafood PASTA W O/OIL-LESS SPICY 120.60 S.B-IOTAL 16.76 DISCOUNT 20.00 oo 0.01 ADJUSTMENT . (RM) 103.85 TOTAL ¤ (RM) 200.0C CASH B a (RM) 9F.15 CHANGE 0 7 QUANTITY COUNT N 21:07:08 05/06/2016 2 Thank You.Please Come Again! a Fn # ' - . '- *1 C 4: < i * - 2"
+    },
+    "full_text_length": 623
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "CHEF HENRY RIBS HOUSE",
+        "ocr_value": "#",
+        "gt_similarity": 0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "05/06/2018",
+        "ocr_value": "05/06/2016",
+        "gt_similarity": 90,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "103.85",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "4, JALAN KEBUDAYAAN 1 TAMAN UNIVERSITI 81300, SKUDAI",
+        "ocr_value": "016-7057219 Invoice No: 001853 AMT(RM) 2@18.80 37.60 CHICKEN BlaCk Pepper 5 Sauce 1@14.80 14.80 Chic PASTA W TOmato 1@4.80 4.80 GREEN TEA 105.80 5.80 LEMON TEA 1@5.00 5.00 > Mashed Potato 1036.80 36.80 MIXED COMBO 1@0.00 0.00 MOJITO 1@15.80 15.80 Seafood PASTA W O/OIL-LESS SPICY 120.60 S.B-IOTAL 16.76 DISCOUNT 20.00 oo 0.01 ADJUSTMENT . (RM) 103.85 TOTAL ¤ (RM) 200.0C CASH B a (RM) 9F.15 CHANGE 0 7 QUANTITY COUNT N 21:07:08 05/06/2016 2 Thank You.Please Come Again! a Fn # ' - . '- *1 C 4: < i * - 2",
+        "gt_similarity": 37,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 2,
+      "avg_similarity": 25.4
+    }
+  },
+  "errors": []
+}

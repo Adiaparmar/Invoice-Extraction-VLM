@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X00016469670.jpg",
+  "image_name": "X00016469670.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 45,
+    "extracted_fields": {
+      "date": "15/01/2019",
+      "total": "193.00",
+      "tax": "193.00",
+      "company": "tan chay yee",
+      "address": "07-388 2218 Fax:07-388 8218 Email: ng@ojcgroup.com TAX INVOICE Invoice No : PEGIV-1030765 Date : 15/01/2019 11:05:16 AM Cashier : NG CHUAN MIN Sales Persor: FATIN Bill To : THE PEAK QUARRY WORKS Address :. Description Qty... Price Amount 000000111 1 193.00 193.00 SR KINGS SAFETY SHOES KWD B05 Qty: 1 Total Exclude GST: 193.00 Total GST @6%: 0.00 Total Inclusive GST: 193.00 Round Amt: 0.00 TOTAL: 193.00 VISA CARD 193.00 xxxxxxxxx0xx4318 Approval Code:000 Goods Sold Are Not Returnable & Refundable ***+Thank You. Please Come Again.****"
+    },
+    "full_text_length": 667
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "OJC MARKETING SDN BHD",
+        "ocr_value": "tan chay yee",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "15/01/2019",
+        "ocr_value": "15/01/2019",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "193.00",
+        "ocr_value": "193.00",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "193.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, B1750 MASAI, JOHOR",
+        "ocr_value": "07-388 2218 Fax:07-388 8218 Email: ng@ojcgroup.com TAX INVOICE Invoice No : PEGIV-1030765 Date : 15/01/2019 11:05:16 AM Cashier : NG CHUAN MIN Sales Persor: FATIN Bill To : THE PEAK QUARRY WORKS Address :. Description Qty... Price Amount 000000111 1 193.00 193.00 SR KINGS SAFETY SHOES KWD B05 Qty: 1 Total Exclude GST: 193.00 Total GST @6%: 0.00 Total Inclusive GST: 193.00 Round Amt: 0.00 TOTAL: 193.00 VISA CARD 193.00 xxxxxxxxx0xx4318 Approval Code:000 Goods Sold Are Not Returnable & Refundable ***+Thank You. Please Come Again.****",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 53.6
+    }
+  },
+  "errors": []
+}

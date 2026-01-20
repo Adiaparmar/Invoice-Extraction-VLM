@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51007391390.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Super Ninety Nine Sdn. Bhd.",
+      "date": "31/05/2018",
+      "address": "No.3343, Ground Floor, Jalan 18/32, Taman Sri Serdang, 43300 Seri Kembangan, 603-9545 1212",
+      "total": 2.99,
+      "tax": 0.17,
+      "category": "retail",
+      "items": [
+        {
+          "name": "SR RED POLE",
+          "quantity": 1,
+          "unit_price": 2.99,
+          "total": 2.99
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"Super Ninety Nine Sdn. Bhd.\", \"date\": \"31/05/2018\", \"address\": \"No.3343, Ground Floor, Jalan 18/32, Taman Sri Serdang, 43300 Seri Kembangan, 603-9545 1212\", \"total\": 2.99, \"tax\": 0.17, \"category\": \"retail\", \"items\": [ { \"name\": \"SR RED POLE\", \"quantity\": 1, \"unit_price\": 2.99, \"total\": 2.99 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SR RED POLE",
+        "quantity": 1.0,
+        "unit_price": 2.99,
+        "total": 2.99,
+        "valid": true,
+        "calculated_total": 2.99
+      }
+    ],
+    "calculated_total": 2.99,
+    "invoice_total": 2.99,
+    "totals_match": true,
+    "item_count": 1,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Super Ninety Nine Sdn. Bhd.",
+        "ground_truth": "SUPER NINETY NINE SDN.BHD.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "31/05/2018",
+        "ground_truth": "31/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 2.99,
+        "ground_truth": "3.00",
+        "ocr_value": null,
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.17,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No.3343, Ground Floor, Jalan 18/32, Taman Sri Serdang, 43300 Seri Kembangan, 603-9545 1212",
+        "ground_truth": "NO.3343, GROUND FLOOR, JALAN 18/32, TAMAN SRI SERDANG, 43300 SERI KEMBANGAN,",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Super Ninety Nine Sdn. Bhd.",
+    "date": "31/05/2018",
+    "address": "No.3343, Ground Floor, Jalan 18/32, Taman Sri Serdang, 43300 Seri Kembangan, 603-9545 1212",
+    "total": 2.99,
+    "tax": 0.17,
+    "category": "retail",
+    "items": [
+      {
+        "name": "SR RED POLE",
+        "quantity": 1.0,
+        "unit_price": 2.99,
+        "total": 2.99,
+        "valid": true,
+        "calculated_total": 2.99
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": true,
+    "calculated_total": 2.99
+  }
+}

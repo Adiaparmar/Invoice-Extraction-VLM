@@ -1,0 +1,391 @@
+{
+  "image_path": "data/test/img/X51006912976.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "THE TOAST F&B SDN BHD",
+      "date": "19/05/2018",
+      "address": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750, JOHOR BAHRU JOHOR",
+      "total": "71.10",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "CANTONESE",
+          "quantity": 1,
+          "unit_price": 10.0,
+          "total": 10.0
+        },
+        {
+          "name": "CHICKEN SOUP...",
+          "quantity": 1,
+          "unit_price": 8.5,
+          "total": 8.5
+        },
+        {
+          "name": "NASI LEMAK (OTAK)",
+          "quantity": 1,
+          "unit_price": 8.8,
+          "total": 8.8
+        },
+        {
+          "name": "HONEY LEMON (ICE)",
+          "quantity": 1,
+          "unit_price": 4.4,
+          "total": 4.4
+        },
+        {
+          "name": "TUNA MAYO",
+          "quantity": 1,
+          "unit_price": 3.7,
+          "total": 3.7
+        },
+        {
+          "name": "HORLICKS (ICE)",
+          "quantity": 1,
+          "unit_price": 4.0,
+          "total": 4.0
+        },
+        {
+          "name": "BUTTER KAYA",
+          "quantity": 1,
+          "unit_price": 2.5,
+          "total": 2.5
+        },
+        {
+          "name": "LEMON TEA - HOT",
+          "quantity": 1,
+          "unit_price": 4.0,
+          "total": 4.0
+        },
+        {
+          "name": "KOPI - HOT",
+          "quantity": 1,
+          "unit_price": 2.8,
+          "total": 2.8
+        },
+        {
+          "name": "CHRYSANTHEMUM (ICE)",
+          "quantity": 1,
+          "unit_price": 2.9,
+          "total": 2.9
+        },
+        {
+          "name": "CANTONESE",
+          "quantity": 1,
+          "unit_price": 10.0,
+          "total": 10.0
+        },
+        {
+          "name": "FRIED.....",
+          "quantity": 1,
+          "unit_price": 9.5,
+          "total": 9.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"THE TOAST F&B SDN BHD\",\n  \"date\": \"19/05/2018\",\n  \"address\": \"LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750, JOHOR BAHRU JOHOR\",\n  \"total\": \"71.10\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"CANTONESE\", \"quantity\": 1, \"unit_price\": 10.00, \"total\": 10.00},\n    {\"name\": \"CHICKEN SOUP...\", \"quantity\": 1, \"unit_price\": 8.50, \"total\": 8.50},\n    {\"name\": \"NASI LEMAK (OTAK)\", \"quantity\": 1, \"unit_price\": 8.80, \"total\": 8.80},\n    {\"name\": \"HONEY LEMON (ICE)\", \"quantity\": 1, \"unit_price\": 4.40, \"total\": 4.40},\n    {\"name\": \"TUNA MAYO\", \"quantity\": 1, \"unit_price\": 3.70, \"total\": 3.70},\n    {\"name\": \"HORLICKS (ICE)\", \"quantity\": 1, \"unit_price\": 4.00, \"total\": 4.00},\n    {\"name\": \"BUTTER KAYA\", \"quantity\": 1, \"unit_price\": 2.50, \"total\": 2.50},\n    {\"name\": \"LEMON TEA - HOT\", \"quantity\": 1, \"unit_price\": 4.00, \"total\": 4.00},\n    {\"name\": \"KOPI - HOT\", \"quantity\": 1, \"unit_price\": 2.80, \"total\": 2.80},\n    {\"name\": \"CHRYSANTHEMUM (ICE)\", \"quantity\": 1, \"unit_price\": 2.90, \"total\": 2.90},\n    {\"name\": \"CANTONESE\", \"quantity\": 1, \"unit_price\": 10.00, \"total\": 10.00},\n    {\"name\": \"FRIED.....\", \"quantity\": 1, \"unit_price\": 9.50, \"total\": 9.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CANTONESE",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "CHICKEN SOUP...",
+        "quantity": 1.0,
+        "unit_price": 8.5,
+        "total": 8.5,
+        "valid": true,
+        "calculated_total": 8.5
+      },
+      {
+        "name": "NASI LEMAK (OTAK)",
+        "quantity": 1.0,
+        "unit_price": 8.8,
+        "total": 8.8,
+        "valid": true,
+        "calculated_total": 8.8
+      },
+      {
+        "name": "HONEY LEMON (ICE)",
+        "quantity": 1.0,
+        "unit_price": 4.4,
+        "total": 4.4,
+        "valid": true,
+        "calculated_total": 4.4
+      },
+      {
+        "name": "TUNA MAYO",
+        "quantity": 1.0,
+        "unit_price": 3.7,
+        "total": 3.7,
+        "valid": true,
+        "calculated_total": 3.7
+      },
+      {
+        "name": "HORLICKS (ICE)",
+        "quantity": 1.0,
+        "unit_price": 4.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "BUTTER KAYA",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "LEMON TEA - HOT",
+        "quantity": 1.0,
+        "unit_price": 4.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "KOPI - HOT",
+        "quantity": 1.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": true,
+        "calculated_total": 2.8
+      },
+      {
+        "name": "CHRYSANTHEMUM (ICE)",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      },
+      {
+        "name": "CANTONESE",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "FRIED.....",
+        "quantity": 1.0,
+        "unit_price": 9.5,
+        "total": 9.5,
+        "valid": true,
+        "calculated_total": 9.5
+      }
+    ],
+    "calculated_total": 71.1,
+    "invoice_total": 71.1,
+    "totals_match": true,
+    "item_count": 12,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "THE TOAST F&B SDN BHD",
+        "ground_truth": "THE TOAST F&B SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "19/05/2018",
+        "ground_truth": "19/05/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "71.10",
+        "ground_truth": "71.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750, JOHOR BAHRU JOHOR",
+        "ground_truth": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750,JOHOR BAHRU JOHOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "THE TOAST F&B SDN BHD",
+    "date": "19/05/2018",
+    "address": "LOT 2110&2111 JALAN PERMAS UTARA BANDAR BARU PERMAS 81750, JOHOR BAHRU JOHOR",
+    "total": "71.10",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "CANTONESE",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "CHICKEN SOUP...",
+        "quantity": 1.0,
+        "unit_price": 8.5,
+        "total": 8.5,
+        "valid": true,
+        "calculated_total": 8.5
+      },
+      {
+        "name": "NASI LEMAK (OTAK)",
+        "quantity": 1.0,
+        "unit_price": 8.8,
+        "total": 8.8,
+        "valid": true,
+        "calculated_total": 8.8
+      },
+      {
+        "name": "HONEY LEMON (ICE)",
+        "quantity": 1.0,
+        "unit_price": 4.4,
+        "total": 4.4,
+        "valid": true,
+        "calculated_total": 4.4
+      },
+      {
+        "name": "TUNA MAYO",
+        "quantity": 1.0,
+        "unit_price": 3.7,
+        "total": 3.7,
+        "valid": true,
+        "calculated_total": 3.7
+      },
+      {
+        "name": "HORLICKS (ICE)",
+        "quantity": 1.0,
+        "unit_price": 4.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "BUTTER KAYA",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "LEMON TEA - HOT",
+        "quantity": 1.0,
+        "unit_price": 4.0,
+        "total": 4.0,
+        "valid": true,
+        "calculated_total": 4.0
+      },
+      {
+        "name": "KOPI - HOT",
+        "quantity": 1.0,
+        "unit_price": 2.8,
+        "total": 2.8,
+        "valid": true,
+        "calculated_total": 2.8
+      },
+      {
+        "name": "CHRYSANTHEMUM (ICE)",
+        "quantity": 1.0,
+        "unit_price": 2.9,
+        "total": 2.9,
+        "valid": true,
+        "calculated_total": 2.9
+      },
+      {
+        "name": "CANTONESE",
+        "quantity": 1.0,
+        "unit_price": 10.0,
+        "total": 10.0,
+        "valid": true,
+        "calculated_total": 10.0
+      },
+      {
+        "name": "FRIED.....",
+        "quantity": 1.0,
+        "unit_price": 9.5,
+        "total": 9.5,
+        "valid": true,
+        "calculated_total": 9.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 12,
+    "totals_match": true,
+    "calculated_total": 71.1
+  }
+}

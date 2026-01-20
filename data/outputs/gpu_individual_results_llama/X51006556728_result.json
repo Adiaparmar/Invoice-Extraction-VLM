@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51006556728.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "07/08/2017",
+      "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+      "total": 39.4,
+      "tax": 1.18,
+      "category": "retail",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 2.13,
+          "unit_price": 10.65,
+          "total": 10.65
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 2.73,
+          "unit_price": 13.9,
+          "total": 13.9
+        },
+        {
+          "name": "O.C JUMBO",
+          "quantity": 2.97,
+          "unit_price": 14.85,
+          "total": 14.85
+        },
+        {
+          "name": "DELICIA-B/SCOTCH",
+          "quantity": 3.72,
+          "unit_price": 11.16,
+          "total": 11.16
+        },
+        {
+          "name": "CR-CHOCLT",
+          "quantity": 0.72,
+          "unit_price": 2.88,
+          "total": 2.88
+        },
+        {
+          "name": "CR-B' SCOTCH",
+          "quantity": 0.72,
+          "unit_price": 6.48,
+          "total": 6.48
+        },
+        {
+          "name": "BUN-SBILIS",
+          "quantity": 0.84,
+          "unit_price": -0.84,
+          "total": -0.84
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"07/08/2017\",\n  \"address\": \"Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.\",\n  \"total\": 39.40,\n  \"tax\": 1.18,\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"O.C. WHITE\", \"quantity\": 2.13, \"unit_price\": 10.65, \"total\": 10.65},\n    {\"name\": \"WHOLEMEAL\", \"quantity\": 2.73, \"unit_price\": 13.90, \"total\": 13.90},\n    {\"name\": \"O.C JUMBO\", \"quantity\": 2.97, \"unit_price\": 14.85, \"total\": 14.85},\n    {\"name\": \"DELICIA-B/SCOTCH\", \"quantity\": 3.72, \"unit_price\": 11.16, \"total\": 11.16},\n    {\"name\": \"CR-CHOCLT\", \"quantity\": 0.72, \"unit_price\": 2.88, \"total\": 2.88},\n    {\"name\": \"CR-B' SCOTCH\", \"quantity\": 0.72, \"unit_price\": 6.48, \"total\": 6.48},\n    {\"name\": \"BUN-SBILIS\", \"quantity\": 0.84, \"unit_price\": -0.84, \"total\": -0.84}\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 10.65,
+        "total": 10.65,
+        "valid": false,
+        "calculated_total": 22.68
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.73,
+        "unit_price": 13.9,
+        "total": 13.9,
+        "valid": false,
+        "calculated_total": 37.95
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 2.97,
+        "unit_price": 14.85,
+        "total": 14.85,
+        "valid": false,
+        "calculated_total": 44.1
+      },
+      {
+        "name": "DELICIA-B/SCOTCH",
+        "quantity": 3.72,
+        "unit_price": 11.16,
+        "total": 11.16,
+        "valid": false,
+        "calculated_total": 41.52
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 0.72,
+        "unit_price": 2.88,
+        "total": 2.88,
+        "valid": false,
+        "calculated_total": 2.07
+      },
+      {
+        "name": "CR-B' SCOTCH",
+        "quantity": 0.72,
+        "unit_price": 6.48,
+        "total": 6.48,
+        "valid": false,
+        "calculated_total": 4.67
+      },
+      {
+        "name": "BUN-SBILIS",
+        "quantity": 0.84,
+        "unit_price": -0.84,
+        "total": -0.84,
+        "valid": false,
+        "calculated_total": -0.71
+      }
+    ],
+    "calculated_total": 59.08,
+    "invoice_total": 39.4,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 19.68,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "07/08/2017",
+        "ground_truth": "07/08/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 39.4,
+        "ground_truth": "60.26",
+        "ocr_value": null,
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 1.18,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 65.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "07/08/2017",
+    "address": "Lot 3, Jalan Pelabur 23/1, 40300 Shah Alam, Selangor.",
+    "total": 39.4,
+    "tax": 1.18,
+    "category": "retail",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.13,
+        "unit_price": 10.65,
+        "total": 10.65,
+        "valid": false,
+        "calculated_total": 22.68
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 2.73,
+        "unit_price": 13.9,
+        "total": 13.9,
+        "valid": false,
+        "calculated_total": 37.95
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 2.97,
+        "unit_price": 14.85,
+        "total": 14.85,
+        "valid": false,
+        "calculated_total": 44.1
+      },
+      {
+        "name": "DELICIA-B/SCOTCH",
+        "quantity": 3.72,
+        "unit_price": 11.16,
+        "total": 11.16,
+        "valid": false,
+        "calculated_total": 41.52
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 0.72,
+        "unit_price": 2.88,
+        "total": 2.88,
+        "valid": false,
+        "calculated_total": 2.07
+      },
+      {
+        "name": "CR-B' SCOTCH",
+        "quantity": 0.72,
+        "unit_price": 6.48,
+        "total": 6.48,
+        "valid": false,
+        "calculated_total": 4.67
+      },
+      {
+        "name": "BUN-SBILIS",
+        "quantity": 0.84,
+        "unit_price": -0.84,
+        "total": -0.84,
+        "valid": false,
+        "calculated_total": -0.71
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 59.08
+  }
+}

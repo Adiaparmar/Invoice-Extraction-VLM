@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51006556808.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "GARDENIA BAKERIES (KL) SDN BHD",
+      "date": "22/09/2017",
+      "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+      "total": "79.26",
+      "tax": "3.41",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "O.C. WHITE",
+          "quantity": 2,
+          "unit_price": 2.13,
+          "total": 4.26
+        },
+        {
+          "name": "WHOLEMEAL",
+          "quantity": 1,
+          "unit_price": 2.78,
+          "total": 2.78
+        },
+        {
+          "name": "O.C JUMBO",
+          "quantity": 4,
+          "unit_price": 2.97,
+          "total": 11.88
+        },
+        {
+          "name": "CR-CHOCLT",
+          "quantity": 20,
+          "unit_price": 0.72,
+          "total": 14.4
+        },
+        {
+          "name": "SQ-S.BERRY",
+          "quantity": 12,
+          "unit_price": 0.84,
+          "total": 10.08
+        },
+        {
+          "name": "MUFFIN C&W",
+          "quantity": 10,
+          "unit_price": 1.25,
+          "total": 12.5
+        },
+        {
+          "name": "TWG T'MISU",
+          "quantity": 15,
+          "unit_price": 1.33,
+          "total": 19.95
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"GARDENIA BAKERIES (KL) SDN BHD\",\n  \"date\": \"22/09/2017\",\n  \"address\": \"LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.\",\n  \"total\": \"79.26\",\n  \"tax\": \"3.41\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"O.C. WHITE\",\n      \"quantity\": 2,\n      \"unit_price\": 2.13,\n      \"total\": 4.26\n    },\n    {\n      \"name\": \"WHOLEMEAL\",\n      \"quantity\": 1,\n      \"unit_price\": 2.78,\n      \"total\": 2.78\n    },\n    {\n      \"name\": \"O.C JUMBO\",\n      \"quantity\": 4,\n      \"unit_price\": 2.97,\n      \"total\": 11.88\n    },\n    {\n      \"name\": \"CR-CHOCLT\",\n      \"quantity\": 20,\n      \"unit_price\": 0.72,\n      \"total\": 14.40\n    },\n    {\n      \"name\": \"SQ-S.BERRY\",\n      \"quantity\": 12,\n      \"unit_price\": 0.84,\n      \"total\": 10.08\n    },\n    {\n      \"name\": \"MUFFIN C&W\",\n      \"quantity\": 10,\n      \"unit_price\": 1.25,\n      \"total\": 12.50\n    },\n    {\n      \"name\": \"TWG T'MISU\",\n      \"quantity\": 15,\n      \"unit_price\": 1.33,\n      \"total\": 19.95\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.0,
+        "unit_price": 2.13,
+        "total": 4.26,
+        "valid": true,
+        "calculated_total": 4.26
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 1.0,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": true,
+        "calculated_total": 2.78
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 20.0,
+        "unit_price": 0.72,
+        "total": 14.4,
+        "valid": true,
+        "calculated_total": 14.4
+      },
+      {
+        "name": "SQ-S.BERRY",
+        "quantity": 12.0,
+        "unit_price": 0.84,
+        "total": 10.08,
+        "valid": true,
+        "calculated_total": 10.08
+      },
+      {
+        "name": "MUFFIN C&W",
+        "quantity": 10.0,
+        "unit_price": 1.25,
+        "total": 12.5,
+        "valid": true,
+        "calculated_total": 12.5
+      },
+      {
+        "name": "TWG T'MISU",
+        "quantity": 15.0,
+        "unit_price": 1.33,
+        "total": 19.95,
+        "valid": true,
+        "calculated_total": 19.95
+      }
+    ],
+    "calculated_total": 75.85,
+    "invoice_total": 79.26,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.410000000000011,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "22/09/2017",
+        "ground_truth": "22/09/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "79.26",
+        "ground_truth": "79.26",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.41",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "GARDENIA BAKERIES (KL) SDN BHD",
+    "date": "22/09/2017",
+    "address": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+    "total": "79.26",
+    "tax": "3.41",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "O.C. WHITE",
+        "quantity": 2.0,
+        "unit_price": 2.13,
+        "total": 4.26,
+        "valid": true,
+        "calculated_total": 4.26
+      },
+      {
+        "name": "WHOLEMEAL",
+        "quantity": 1.0,
+        "unit_price": 2.78,
+        "total": 2.78,
+        "valid": true,
+        "calculated_total": 2.78
+      },
+      {
+        "name": "O.C JUMBO",
+        "quantity": 4.0,
+        "unit_price": 2.97,
+        "total": 11.88,
+        "valid": true,
+        "calculated_total": 11.88
+      },
+      {
+        "name": "CR-CHOCLT",
+        "quantity": 20.0,
+        "unit_price": 0.72,
+        "total": 14.4,
+        "valid": true,
+        "calculated_total": 14.4
+      },
+      {
+        "name": "SQ-S.BERRY",
+        "quantity": 12.0,
+        "unit_price": 0.84,
+        "total": 10.08,
+        "valid": true,
+        "calculated_total": 10.08
+      },
+      {
+        "name": "MUFFIN C&W",
+        "quantity": 10.0,
+        "unit_price": 1.25,
+        "total": 12.5,
+        "valid": true,
+        "calculated_total": 12.5
+      },
+      {
+        "name": "TWG T'MISU",
+        "quantity": 15.0,
+        "unit_price": 1.33,
+        "total": 19.95,
+        "valid": true,
+        "calculated_total": 19.95
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 75.85
+  }
+}

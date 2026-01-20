@@ -1,0 +1,171 @@
+{
+  "image_path": "data/test/img/X51006389894.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "KING'S CONFECTIONERY S/B",
+      "date": "10/10/17",
+      "address": "3425, Gr. Floor Jln Theater, Jinjang Utara 52100 K.L.",
+      "total": "70.00",
+      "tax": "3.96",
+      "category": "meals",
+      "items": [
+        {
+          "name": "ICE-CREAM",
+          "quantity": 1,
+          "unit_price": 58.0,
+          "total": 58.0
+        },
+        {
+          "name": "Portugues",
+          "quantity": 6,
+          "unit_price": 2.0,
+          "total": 12.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"KING'S CONFECTIONERY S/B\",\n  \"date\": \"10/10/17\",\n  \"address\": \"3425, Gr. Floor Jln Theater, Jinjang Utara 52100 K.L.\",\n  \"total\": \"70.00\",\n  \"tax\": \"3.96\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"ICE-CREAM\", \"quantity\": 1, \"unit_price\": 58.00, \"total\": 58.00},\n    {\"name\": \"Portugues\", \"quantity\": 6, \"unit_price\": 2.00, \"total\": 12.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "ICE-CREAM",
+        "quantity": 1.0,
+        "unit_price": 58.0,
+        "total": 58.0,
+        "valid": true,
+        "calculated_total": 58.0
+      },
+      {
+        "name": "Portugues",
+        "quantity": 6.0,
+        "unit_price": 2.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      }
+    ],
+    "calculated_total": 70.0,
+    "invoice_total": 70.0,
+    "totals_match": true,
+    "item_count": 2,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "KING'S CONFECTIONERY S/B",
+        "ground_truth": "KING'S CONFECTIONERY S/B",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "10/10/17",
+        "ground_truth": "10/10/17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "70.00",
+        "ground_truth": "70.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.96",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "3425, Gr. Floor Jln Theater, Jinjang Utara 52100 K.L.",
+        "ground_truth": "3425, GR. FLOOR JLN THEATER, JINJANG UTARA 52100 K.L.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "KING'S CONFECTIONERY S/B",
+    "date": "10/10/17",
+    "address": "3425, Gr. Floor Jln Theater, Jinjang Utara 52100 K.L.",
+    "total": "70.00",
+    "tax": "3.96",
+    "category": "meals",
+    "items": [
+      {
+        "name": "ICE-CREAM",
+        "quantity": 1.0,
+        "unit_price": 58.0,
+        "total": 58.0,
+        "valid": true,
+        "calculated_total": 58.0
+      },
+      {
+        "name": "Portugues",
+        "quantity": 6.0,
+        "unit_price": 2.0,
+        "total": 12.0,
+        "valid": true,
+        "calculated_total": 12.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 2,
+    "totals_match": true,
+    "calculated_total": 70.0
+  }
+}

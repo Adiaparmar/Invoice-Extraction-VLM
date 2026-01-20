@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005577191.jpg",
+  "image_name": "X51005577191.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 54,
+    "extracted_fields": {
+      "date": "07/12/2017",
+      "total": "9.43",
+      "tax": "0.57",
+      "company": "FT EAGLE ENTERPRISE",
+      "address": "03-89433143 FAXs 03-89433143 GST NO: 001663156224 TAX INVOICE RECEIPT #: C500031383 DATE: 07/12/2017 SALESPERSON an TIME: 16:18:00 CASHIER : USER ITEM QTY U/F AMOUNT (RM) (RM) 13451 syomnf 10.00 10.00 SR:5OOML PAINT REMOVER(M.TE)-KTH TOTAL QUANTITY 7 SUB-TOTAL 9.43 DISC 0.00 GST 0.57 ROUNDING 0.00 TOTAL 10-00 51 10.00 CHANGE 0-00 GST SUMMARY CODE AMOUNT % TAX/AMT SR 9.43 6 0.57 TAX TOTAL: 0.57 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 566
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "FY EAGLE ENTERPRISE",
+        "ocr_value": "FT EAGLE ENTERPRISE",
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "07/12/2017",
+        "ocr_value": "07/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "10.00",
+        "ocr_value": "9.43",
+        "gt_similarity": 25,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.57",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": "03-89433143 FAXs 03-89433143 GST NO: 001663156224 TAX INVOICE RECEIPT #: C500031383 DATE: 07/12/2017 SALESPERSON an TIME: 16:18:00 CASHIER : USER ITEM QTY U/F AMOUNT (RM) (RM) 13451 syomnf 10.00 10.00 SR:5OOML PAINT REMOVER(M.TE)-KTH TOTAL QUANTITY 7 SUB-TOTAL 9.43 DISC 0.00 GST 0.57 ROUNDING 0.00 TOTAL 10-00 51 10.00 CHANGE 0-00 GST SUMMARY CODE AMOUNT % TAX/AMT SR 9.43 6 0.57 TAX TOTAL: 0.57 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 51.2
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006414715.jpg",
+  "image_name": "X51006414715.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 71,
+    "extracted_fields": {
+      "date": "4/22/2018",
+      "total": "41.81",
+      "tax": null,
+      "company": "A04115",
+      "address": "04115 . *• a SECRET RECIPE RESTAURANT (Company No 559208-M) Lot G16, Permas Jaya Jusco Tel : 07-3889980 Fax: 07-3889981 TABLE #11 BILL #1 2 1 ORDER #P3057498 COVERS #1 TAX INVOICE #P1176502 1 M/ROOM CHIC (RICE) 16.98 S 3 : 1 SP/TI MBALL CHK 18.87 S RM SUBTOTAL RM41.81 > TOTAL RM41.81 2 ITEMS CASH 42.00 ROUNDING RM-0.01 + CHANGE 0.20 SV CHG @ 10% Sales RM35.85 SV CHG @ 10% Amount RM3.59 , S = GST @ 6% Sales RM39.44 S = GST @ 6% included RM2.37 √ * INDICATES TAXED ITEMS \\ P1-286815 4/22/2018 08:10PM SV-Wani GST NO. 000260571136 Thank you. Please come again! 4 * 7 * , . 5 i * 4 1"
+    },
+    "full_text_length": 598
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SECRET RECIPE RESTAURANT",
+        "ocr_value": "A04115",
+        "gt_similarity": 17,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "4/22/2018",
+        "ocr_value": "4/22/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "RM41.81",
+        "ocr_value": "41.81",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT G16, PERMAS JAYA JUSCO",
+        "ocr_value": "04115 . *• a SECRET RECIPE RESTAURANT (Company No 559208-M) Lot G16, Permas Jaya Jusco Tel : 07-3889980 Fax: 07-3889981 TABLE #11 BILL #1 2 1 ORDER #P3057498 COVERS #1 TAX INVOICE #P1176502 1 M/ROOM CHIC (RICE) 16.98 S 3 : 1 SP/TI MBALL CHK 18.87 S RM SUBTOTAL RM41.81 > TOTAL RM41.81 2 ITEMS CASH 42.00 ROUNDING RM-0.01 + CHANGE 0.20 SV CHG @ 10% Sales RM35.85 SV CHG @ 10% Amount RM3.59 , S = GST @ 6% Sales RM39.44 S = GST @ 6% included RM2.37 √ * INDICATES TAXED ITEMS \\ P1-286815 4/22/2018 08:10PM SV-Wani GST NO. 000260571136 Thank you. Please come again! 4 * 7 * , . 5 i * 4 1",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 63.4
+    }
+  },
+  "errors": []
+}

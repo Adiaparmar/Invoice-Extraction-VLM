@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006502540.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Gerbang Alaf Restaurants Sdn Bhd",
+      "date": "27/04/2018",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": "109.05",
+      "tax": "6.17",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Gerbang Alaf Restaurants Sdn Bhd\n*   **Date:** 27/04/2018\n*   **Address:** Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor\n*   **Total:** 109.05\n*   **Tax:** 6.17\n*   **Category:** meals\n*   **Items:**\n\n    *   **Nasi Lemak Burger:** 4 units, price: 75.80\n    *   **Fries:** 4 units, price: 29.00\n    *   **McC Deluxe:** 2 units, price: 4.25\n    *   **Coke:** 2 units, price: 4.25\n    *   **MDS Charge:** 1 unit, price: 4.25",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 109.05,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Gerbang Alaf Restaurants Sdn Bhd",
+        "ground_truth": "GERBANG ALAF RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "27/04/2018",
+        "ground_truth": "27/04/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "109.05",
+        "ground_truth": "109.05",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "6.17",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39, 47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Gerbang Alaf Restaurants Sdn Bhd",
+    "date": "27/04/2018",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": "109.05",
+    "tax": "6.17",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

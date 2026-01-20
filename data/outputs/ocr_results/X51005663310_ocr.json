@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005663310.jpg",
+  "image_name": "X51005663310.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 47,
+    "extracted_fields": {
+      "date": "09/02/2018",
+      "total": "8.40",
+      "tax": "8.40",
+      "company": "LIM SENG THO HARDWARE TRADING",
+      "address": "3180201 LIM SENG THO HARDWARE TRADING No 7, Simpang Off Batu Village. Jalan Ipoh Batu 5. 51200 Kuala Lumpur MALAYSIA Tei & Fax No : 03-6258 7191 03-6258 7191 Company Reg No. (002231061-T) GST Reg No. :001269075968 TAX INVOICE InvoceNo: CS 24388 Date 09/02/2018 10:05 Cashier # LST RM Code BEG GUNI 1200 NOS × 0.70 8 40 SR Subtotal: 8.40 Totai Incl of GST 8.40 Payment 8.40 Change Due : 0.00 Total Item(s) :12 GST Summary Amount(RM) Tax(RM) SR @ 6% 7.92 048 2AKAARAA THANK YOU AA**R** * PLEASE COME AGAIN AA *GOODS SOLD ARE NOT RETURNABLE"
+    },
+    "full_text_length": 537
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "LIM SENG THO HARDWARE TRADING",
+        "ocr_value": "LIM SENG THO HARDWARE TRADING",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "09/02/2018",
+        "ocr_value": "09/02/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "8.40",
+        "ocr_value": "8.40",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "8.40",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+        "ocr_value": "3180201 LIM SENG THO HARDWARE TRADING No 7, Simpang Off Batu Village. Jalan Ipoh Batu 5. 51200 Kuala Lumpur MALAYSIA Tei & Fax No : 03-6258 7191 03-6258 7191 Company Reg No. (002231061-T) GST Reg No. :001269075968 TAX INVOICE InvoceNo: CS 24388 Date 09/02/2018 10:05 Cashier # LST RM Code BEG GUNI 1200 NOS × 0.70 8 40 SR Subtotal: 8.40 Totai Incl of GST 8.40 Payment 8.40 Change Due : 0.00 Total Item(s) :12 GST Summary Amount(RM) Tax(RM) SR @ 6% 7.92 048 2AKAARAA THANK YOU AA**R** * PLEASE COME AGAIN AA *GOODS SOLD ARE NOT RETURNABLE",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 79.4
+    }
+  },
+  "errors": []
+}

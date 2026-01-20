@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006619784.jpg",
+  "image_name": "X51006619784.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 43,
+    "extracted_fields": {
+      "date": null,
+      "total": "376.42",
+      "tax": null,
+      "company": "BIZ LNK",
+      "address": "3rd Floor, SG, Wang Plaza Tel/Fax : 03-2148 6633 GST NO : 000345100288 Date : 7/0z018 Time :2:47:04 PM Tax Invoice Sales Person No. : R10109 LYLIAN Description Qty RM Tex TIMIEC-11O CHEQUE 1.00 399.00 88 WrIter 0 399.00 Total Ant Ind GST 0 6% : 399,00 Rounding Adjusinent: Toted Ant Poyuble : 399.00 Paid Amount: 4"
+    },
+    "full_text_length": 541
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SECURITY & OA TRADING",
+        "ocr_value": "BIZ LNK",
+        "gt_similarity": 29,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "7/6/2016",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "399.00",
+        "ocr_value": "376.42",
+        "gt_similarity": 33,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT TC007 & 008, 3RD FLOOR, SG. WANG PLAZA",
+        "ocr_value": "3rd Floor, SG, Wang Plaza Tel/Fax : 03-2148 6633 GST NO : 000345100288 Date : 7/0z018 Time :2:47:04 PM Tax Invoice Sales Person No. : R10109 LYLIAN Description Qty RM Tex TIMIEC-11O CHEQUE 1.00 399.00 88 WrIter 0 399.00 Total Ant Ind GST 0 6% : 399,00 Rounding Adjusinent: Toted Ant Poyuble : 399.00 Paid Amount: 4",
+        "gt_similarity": 45,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 0,
+      "accuracy": 0.0,
+      "hallucinations": 3,
+      "avg_similarity": 21.4
+    }
+  },
+  "errors": []
+}

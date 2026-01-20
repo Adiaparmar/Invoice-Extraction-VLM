@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005719888.jpg",
+  "image_name": "X51005719888.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 40,
+    "extracted_fields": {
+      "date": "04/01/2018",
+      "total": "39.80",
+      "tax": null,
+      "company": "POTTERS GARDEN SDN BHD",
+      "address": "016-333 3812 GST Reg No: 000392024064 TAX INVOICE TABLE : 01 POS ID : G INV NO: G/00002268 CASHIER: Administrator INV DT: 04/01/2018 12:29:18 PM RM ITEM AMOUNT AA00007 PLASTIC PLATE 1.00 SR AAO0022 CHINA POT 2 @7.90 15.80 SR AA00016 PLANT 16.00 SR AA00016 PLANT 7.00 SR 5 SUB TOTAL 39.80 39.80 NET TOTAL Cash 40.00 0.20 CHANGE Tax Summary Amount Tax SR Inclusive GST 6% 37.54 2.26 *** Thank you Please Come Again *** Item Sold are Not Refundable & Exchangeable"
+    },
+    "full_text_length": 549
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "POTTERS GARDEN SDN BHD",
+        "ocr_value": "POTTERS GARDEN SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "04/01/2018",
+        "ocr_value": "04/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "39.80",
+        "ocr_value": "39.80",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "BATU 11 . SG BULOH , 47000 SELANGOR .",
+        "ocr_value": "016-333 3812 GST Reg No: 000392024064 TAX INVOICE TABLE : 01 POS ID : G INV NO: G/00002268 CASHIER: Administrator INV DT: 04/01/2018 12:29:18 PM RM ITEM AMOUNT AA00007 PLASTIC PLATE 1.00 SR AAO0022 CHINA POT 2 @7.90 15.80 SR AA00016 PLANT 16.00 SR AA00016 PLANT 7.00 SR 5 SUB TOTAL 39.80 39.80 NET TOTAL Cash 40.00 0.20 CHANGE Tax Summary Amount Tax SR Inclusive GST 6% 37.54 2.26 *** Thank you Please Come Again *** Item Sold are Not Refundable & Exchangeable",
+        "gt_similarity": 46,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 1,
+      "avg_similarity": 69.2
+    }
+  },
+  "errors": []
+}

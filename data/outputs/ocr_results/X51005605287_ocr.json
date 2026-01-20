@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005605287.jpg",
+  "image_name": "X51005605287.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 38,
+    "extracted_fields": {
+      "date": "14/03/2018",
+      "total": "12.25",
+      "tax": "12.25",
+      "company": "AEON CO. (M) BHD (126926-H)",
+      "address": "126926-H) 3Rd flr, Aeon taman MalurI Sc JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS MON-SUN: 1000 HRS - 2200 HRS VALUED CUSTOMER: 1130307913 1x 000005469765 6.65SR TOPVALU FLOOR C 1x 000001101575 5.60SR CIF REGULAR 50 Sub-total 12.25 Total Sales Incl GST 12.25 Total After Adj Incl GST 12.25 CASH 50.00 Item Count 2 Change Amt 37.75 Invo1ce No: 2018031430090060035 GST Summary Amount Tax SR 6% 11.55 0.70 Total 11.55 0.70 14/03/2018 12:43 3009 006 0060035 0284846 AMIRUL"
+    },
+    "full_text_length": 534
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": "AEON CO. (M) BHD (126926-H)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "14/03/2018",
+        "ocr_value": "14/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "12.25",
+        "ocr_value": "12.25",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "12.25",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": "126926-H) 3Rd flr, Aeon taman MalurI Sc JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR GST ID : 002017394688 SHOPPING HOURS MON-SUN: 1000 HRS - 2200 HRS VALUED CUSTOMER: 1130307913 1x 000005469765 6.65SR TOPVALU FLOOR C 1x 000001101575 5.60SR CIF REGULAR 50 Sub-total 12.25 Total Sales Incl GST 12.25 Total After Adj Incl GST 12.25 CASH 50.00 Item Count 2 Change Amt 37.75 Invo1ce No: 2018031430090060035 GST Summary Amount Tax SR 6% 11.55 0.70 Total 11.55 0.70 14/03/2018 12:43 3009 006 0060035 0284846 AMIRUL",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 1,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": []
+}

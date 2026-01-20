@@ -11,39 +11,25 @@ def run_sroie_batch():
     print("SROIE Dataset Batch Processing")
     print(f"{'='*70}\n")
     
-    # Initialize batch processor
     processor = BatchProcessor()
     
-    # SROIE dataset paths
     image_dir = "data/test/img"
     ground_truth_dir = "data/test/entities"
     output_file = "data/outputs/sroie_batch_results.json"
-    individual_output_dir = "data/outputs/individual_results"
     
     print(f"Image Directory: {image_dir}")
     print(f"Ground Truth Directory: {ground_truth_dir}")
-    print(f"Consolidated Output File: {output_file}")
-    print(f"Individual Results Directory: {individual_output_dir}\n")
+    print(f"Output File: {output_file}\n")
     
-    # Check if directories exist
     if not Path(image_dir).exists():
         print(f"❌ Error: Image directory not found: {image_dir}")
         print("Please ensure the SROIE dataset is in data/test/")
         return
     
-    # Process batch
-    print("Starting batch processing...")
-    print("This may take a while depending on the number of images...")
-    print("Each invoice will be saved as a separate JSON file.\n")
+    print("Starting batch processing...\n")
     
-    batch_result = processor.process_batch(
-        image_dir=image_dir,
-        ground_truth_dir=ground_truth_dir,
-        output_file=output_file,
-        individual_output_dir=individual_output_dir
-    )
+    batch_result = processor.process_batch(image_dir, ground_truth_dir, output_file)
     
-    # Display results
     print(f"\n{'='*70}")
     print("Batch Processing Complete")
     print(f"{'='*70}\n")
@@ -53,7 +39,6 @@ def run_sroie_batch():
     print(f"Failed: {batch_result['failed']}")
     print(f"Success Rate: {batch_result['success_rate']:.1f}%\n")
     
-    # Get statistics
     stats = processor.get_batch_statistics(batch_result)
     
     print(f"{'='*70}")
@@ -78,7 +63,6 @@ def run_sroie_batch():
             print(f"  {category:<15} {count:>3} ({percentage:>5.1f}%)")
         print()
     
-    # Generate reports
     print(f"{'='*70}")
     print("Generating Reports")
     print(f"{'='*70}\n")
@@ -89,30 +73,6 @@ def run_sroie_batch():
         print(f"✓ {report_type.upper()}: {path}")
     
     print(f"\n{'='*70}")
-    print("Sample Results (First 5)")
-    print(f"{'='*70}\n")
-    
-    # Show first 5 successful results
-    successful_results = [r for r in batch_result['results'] if r['success']]
-    
-    for i, result in enumerate(successful_results[:5], 1):
-        invoice = result['invoice_data']
-        validation = result.get('validation_result')
-        
-        print(f"{i}. {Path(result['image_path']).name}")
-        print(f"   Company: {invoice.get('company', 'N/A')[:50]}")
-        print(f"   Total: ${invoice.get('total', 'N/A')}")
-        print(f"   Category: {invoice.get('category', 'N/A')} ({invoice.get('category_confidence', 'N/A')})")
-        print(f"   Items: {invoice.get('item_count', 0)}")
-        print(f"   Totals Match: {invoice.get('totals_match', False)}")
-        
-        if validation:
-            accuracy = validation['summary']['accuracy']
-            print(f"   Validation Accuracy: {accuracy:.1f}%")
-        
-        print()
-    
-    print(f"{'='*70}")
     print(f"Full results saved to: {output_file}")
     print(f"{'='*70}\n")
 

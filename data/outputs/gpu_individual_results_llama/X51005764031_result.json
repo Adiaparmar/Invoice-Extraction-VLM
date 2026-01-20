@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51005764031.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+      "date": "01/02/2018",
+      "address": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+      "total": 42.1,
+      "tax": 2.01,
+      "category": "retail",
+      "items": [
+        {
+          "name": "LADY CHOICE 3L TARTAR SAUC",
+          "quantity": 1,
+          "unit_price": 35.5,
+          "total": 35.5
+        },
+        {
+          "name": "SAYUR RM1.00",
+          "quantity": 1,
+          "unit_price": 1.0,
+          "total": 1.0
+        },
+        {
+          "name": "SAYUR RM1.00",
+          "quantity": 1,
+          "unit_price": 2.0,
+          "total": 2.0
+        },
+        {
+          "name": "KOBIS MERAH",
+          "quantity": 1,
+          "unit_price": 3.0,
+          "total": 3.0
+        }
+      ]
+    },
+    "raw_response": "{\n  \"company\": \"SUPER SEVEN CASH & CARRY SDN BHD\",\n  \"date\": \"01/02/2018\",\n  \"address\": \"NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150\",\n  \"total\": 42.10,\n  \"tax\": 2.01,\n  \"category\": \"retail\",\n  \"items\": [\n    {\n      \"name\": \"LADY CHOICE 3L TARTAR SAUC\",\n      \"quantity\": 1,\n      \"unit_price\": 35.50,\n      \"total\": 35.50\n    },\n    {\n      \"name\": \"SAYUR RM1.00\",\n      \"quantity\": 1,\n      \"unit_price\": 1.00,\n      \"total\": 1.00\n    },\n    {\n      \"name\": \"SAYUR RM1.00\",\n      \"quantity\": 1,\n      \"unit_price\": 2.00,\n      \"total\": 2.00\n    },\n    {\n      \"name\": \"KOBIS MERAH\",\n      \"quantity\": 1,\n      \"unit_price\": 3.00,\n      \"total\": 3.00\n    }\n  ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "LADY CHOICE 3L TARTAR SAUC",
+        "quantity": 1.0,
+        "unit_price": 35.5,
+        "total": 35.5,
+        "valid": true,
+        "calculated_total": 35.5
+      },
+      {
+        "name": "SAYUR RM1.00",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "SAYUR RM1.00",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "KOBIS MERAH",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "calculated_total": 41.5,
+    "invoice_total": 42.1,
+    "totals_match": false,
+    "item_count": 4,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.6000000000000014,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ground_truth": "SUPER SEVEN CASH & CARRY SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "01/02/2018",
+        "ground_truth": "01-02-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 42.1,
+        "ground_truth": "RM42.10",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 2.01,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ground_truth": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+    "date": "01/02/2018",
+    "address": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+    "total": 42.1,
+    "tax": 2.01,
+    "category": "retail",
+    "items": [
+      {
+        "name": "LADY CHOICE 3L TARTAR SAUC",
+        "quantity": 1.0,
+        "unit_price": 35.5,
+        "total": 35.5,
+        "valid": true,
+        "calculated_total": 35.5
+      },
+      {
+        "name": "SAYUR RM1.00",
+        "quantity": 1.0,
+        "unit_price": 1.0,
+        "total": 1.0,
+        "valid": true,
+        "calculated_total": 1.0
+      },
+      {
+        "name": "SAYUR RM1.00",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      },
+      {
+        "name": "KOBIS MERAH",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": false,
+    "calculated_total": 41.5
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006620437.jpg",
+  "image_name": "X51006620437.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 26,
+    "extracted_fields": {
+      "date": "20-09-16",
+      "total": null,
+      "tax": null,
+      "company": "99 SPEED MART S/B (S19537-X)",
+      "address": "4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1558-TMN PUSAT KEPONG GST ID. NO : 000181747712 INVOICE NO : 17796/103/T0356 09:46PM 561915 20-09-16 559 TIGER BEER BOTTLE 660ML RM14.20 s Total Sales (Inclusive GST) RM 14.20 CASH RM 15.00 CHANGE RM .80 GST Sumary Amount(RM) Tax(RM) s = 6% 13.40 .80 Thank You. Please come again Keep the invoice for applicable returns"
+    },
+    "full_text_length": 418
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "99 SPEED MART S/B",
+        "ocr_value": "99 SPEED MART S/B (S19537-X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "20-09-16",
+        "ocr_value": "20-09-16",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "14.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT P.T. 33198, BATU 4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1558-TMN PUSAT KEPONG",
+        "ocr_value": "4 JALAN KAPAR, MUKIM KAPAR 42100 KLANG, SELANGOR 1558-TMN PUSAT KEPONG GST ID. NO : 000181747712 INVOICE NO : 17796/103/T0356 09:46PM 561915 20-09-16 559 TIGER BEER BOTTLE 660ML RM14.20 s Total Sales (Inclusive GST) RM 14.20 CASH RM 15.00 CHANGE RM .80 GST Sumary Amount(RM) Tax(RM) s = 6% 13.40 .80 Thank You. Please come again Keep the invoice for applicable returns",
+        "gt_similarity": 73,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 0,
+      "avg_similarity": 54.6
+    }
+  },
+  "errors": []
+}

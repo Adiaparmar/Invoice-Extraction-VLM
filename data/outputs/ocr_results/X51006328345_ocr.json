@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006328345.jpg",
+  "image_name": "X51006328345.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 41,
+    "extracted_fields": {
+      "date": "23/02/17",
+      "total": null,
+      "tax": null,
+      "company": "KING'S CONFECTIONERY S/B 273SOO-U (KJ1)",
+      "address": "473 PETALING JAYA SELANGOR D.E. TEL/FAX :- 03 - 78800732 TEL:0122144371 (GST ID : 000294060032) Tax Invoice Inv No :KJ130661528 Date:23/02/17 10:53 Cashier:FW1254 Ctr :01 Code Dlesc Aty RM 0% Amt 181010 French Lo 3 2.40 0 7.20 9 Qty 3 7.20 Rounding Adj 0.00 Due 7.20 Pay 10.00 Change 2.80 (iotal Included GST @ 6% : 0.41) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! TERIMA KASIH SILA DATANG LAGI!TQ TASTY BAKING HEALTY NATION! ! s=Visit us online at www.kings.com.my== 7.20"
+    },
+    "full_text_length": 547
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KING'S CONFECTIONERY S/B",
+        "ocr_value": "KING'S CONFECTIONERY S/B 273SOO-U (KJ1)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "23/02/17",
+        "ocr_value": "23/02/17",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "7.20",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 20-A1, JALAN SS6/3, KELANA JAYA, 473 PETALING JAYA SELANGOR D.E.",
+        "ocr_value": "473 PETALING JAYA SELANGOR D.E. TEL/FAX :- 03 - 78800732 TEL:0122144371 (GST ID : 000294060032) Tax Invoice Inv No :KJ130661528 Date:23/02/17 10:53 Cashier:FW1254 Ctr :01 Code Dlesc Aty RM 0% Amt 181010 French Lo 3 2.40 0 7.20 9 Qty 3 7.20 Rounding Adj 0.00 Due 7.20 Pay 10.00 Change 2.80 (iotal Included GST @ 6% : 0.41) GOODS SOLD NOT RETURNABLE/EXCHANGEABLE! TERIMA KASIH SILA DATANG LAGI!TQ TASTY BAKING HEALTY NATION! ! s=Visit us online at www.kings.com.my== 7.20",
+        "gt_similarity": 46,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 49.2
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,122 @@
+{
+  "image_path": "data/test/img/X51006619507.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "Golden Arches Restaurants Sdn Bhd",
+      "date": "03/12/2016",
+      "address": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+      "total": "14.70",
+      "tax": "0.30",
+      "category": "meals",
+      "items": []
+    },
+    "raw_response": "**Invoice Details**\n\n*   **Company:** Golden Arches Restaurants Sdn Bhd\n*   **Date:** 03/12/2016\n*   **Address:** Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor\n*   **Total:** 14.70\n*   **Tax:** 0.30\n*   **Category:** meals\n*   **Items:**\n\n    *   **Cappuccino:** 1, 4.70\n    *   **Green Tea Latte:** 1, 10.00\n\n**JSON Output:**\n\n{\n    \"company\": \"Golden Arches Restaurants Sdn Bhd\",\n    \"date\": \"03/12/2016\",\n    \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor\",\n    \"total\": 14.70,\n    \"tax\": 0.30,\n    \"category\": \"meals\",\n    \"items\": [\n        {\n            \"name\": \"Cappuccino\",\n            \"quantity\": 1,\n            \"unit_price\": 4.70,\n            \"total\": 4.70\n        },\n        {\n            \"name\": \"Green Tea Latte\",\n            \"quantity\": 1,\n            \"unit_price\": 10.00,\n            \"total\": 10.00\n        }\n    ]\n}",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [],
+    "calculated_total": 0.0,
+    "invoice_total": 14.7,
+    "totals_match": false,
+    "item_count": 0,
+    "confidence": "none",
+    "source": "none"
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "Golden Arches Restaurants Sdn Bhd",
+        "ground_truth": "GOLDEN ARCHES RESTAURANTS SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/12/2016",
+        "ground_truth": "03/12/2016",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "14.70",
+        "ground_truth": "14.70",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.30",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+        "ground_truth": "NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 96,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.2
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "Golden Arches Restaurants Sdn Bhd",
+    "date": "03/12/2016",
+    "address": "Level 6, Bangunan TH, Damansara Uptown3 No. 3, Jalan SS21/39, 47400 Petaling Jaya Selangor",
+    "total": "14.70",
+    "tax": "0.30",
+    "category": "meals",
+    "items": [],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 0,
+    "totals_match": false,
+    "calculated_total": 0.0
+  }
+}

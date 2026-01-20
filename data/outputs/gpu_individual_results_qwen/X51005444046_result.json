@@ -1,0 +1,281 @@
+{
+  "image_path": "data/test/img/X51005444046.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "STAR GROCER SDN BHD",
+      "date": "25/03/18",
+      "address": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+      "total": "66.15",
+      "tax": "0.00",
+      "category": "retail",
+      "items": [
+        {
+          "name": "CARROT S/M 500GM CH (PKT)",
+          "quantity": 8,
+          "unit_price": 1.59,
+          "total": 12.72
+        },
+        {
+          "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+          "quantity": 0.214,
+          "unit_price": 6.92,
+          "total": 1.48
+        },
+        {
+          "name": "MANGO HONEY (SUSU) (KG)",
+          "quantity": 0.528,
+          "unit_price": 4.91,
+          "total": 2.59
+        },
+        {
+          "name": "PINEAPPLE LOCAL 1S",
+          "quantity": 2,
+          "unit_price": 8.6,
+          "total": 17.2
+        },
+        {
+          "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+          "quantity": 0.837,
+          "unit_price": 1.29,
+          "total": 1.08
+        },
+        {
+          "name": "US GREEN APPLE (175) 10S",
+          "quantity": 1,
+          "unit_price": 7.5,
+          "total": 7.5
+        },
+        {
+          "name": "VALENCIA SA (105) 8S",
+          "quantity": 4,
+          "unit_price": 5.9,
+          "total": 23.6
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"STAR GROCER SDN BHD\",\n  \"date\": \"25/03/18\",\n  \"address\": \"No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur\",\n  \"total\": \"66.15\",\n  \"tax\": \"0.00\",\n  \"category\": \"retail\",\n  \"items\": [\n    {\"name\": \"CARROT S/M 500GM CH (PKT)\", \"quantity\": 8, \"unit_price\": 1.59, \"total\": 12.72},\n    {\"name\": \"JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG\", \"quantity\": 0.214, \"unit_price\": 6.92, \"total\": 1.48},\n    {\"name\": \"MANGO HONEY (SUSU) (KG)\", \"quantity\": 0.528, \"unit_price\": 4.91, \"total\": 2.59},\n    {\"name\": \"PINEAPPLE LOCAL 1S\", \"quantity\": 2, \"unit_price\": 8.60, \"total\": 17.20},\n    {\"name\": \"TIMUN JEPUN (JAPANESE CUCUMBER) KG\", \"quantity\": 0.837, \"unit_price\": 1.29, \"total\": 1.08},\n    {\"name\": \"US GREEN APPLE (175) 10S\", \"quantity\": 1, \"unit_price\": 7.50, \"total\": 7.50},\n    {\"name\": \"VALENCIA SA (105) 8S\", \"quantity\": 4, \"unit_price\": 5.90, \"total\": 23.60}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "CARROT S/M 500GM CH (PKT)",
+        "quantity": 8.0,
+        "unit_price": 1.59,
+        "total": 12.72,
+        "valid": true,
+        "calculated_total": 12.72
+      },
+      {
+        "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+        "quantity": 0.214,
+        "unit_price": 6.92,
+        "total": 1.48,
+        "valid": true,
+        "calculated_total": 1.48
+      },
+      {
+        "name": "MANGO HONEY (SUSU) (KG)",
+        "quantity": 0.528,
+        "unit_price": 4.91,
+        "total": 2.59,
+        "valid": true,
+        "calculated_total": 2.59
+      },
+      {
+        "name": "PINEAPPLE LOCAL 1S",
+        "quantity": 2.0,
+        "unit_price": 8.6,
+        "total": 17.2,
+        "valid": true,
+        "calculated_total": 17.2
+      },
+      {
+        "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+        "quantity": 0.837,
+        "unit_price": 1.29,
+        "total": 1.08,
+        "valid": true,
+        "calculated_total": 1.08
+      },
+      {
+        "name": "US GREEN APPLE (175) 10S",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "VALENCIA SA (105) 8S",
+        "quantity": 4.0,
+        "unit_price": 5.9,
+        "total": 23.6,
+        "valid": true,
+        "calculated_total": 23.6
+      }
+    ],
+    "calculated_total": 66.17,
+    "invoice_total": 66.15,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.01999999999998181,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "STAR GROCER SDN BHD",
+        "ground_truth": "STAR GROCER SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "25/03/18",
+        "ground_truth": "25/03/18",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "66.15",
+        "ground_truth": "66.15",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+        "ground_truth": "NO 4, DESA PANDAN, OFF KAMPONG PANDAN, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "STAR GROCER SDN BHD",
+    "date": "25/03/18",
+    "address": "No 4, Desa Pandan, Off kampong Pandan, 55100 Kuala Lumpur",
+    "total": "66.15",
+    "tax": "0.00",
+    "category": "retail",
+    "items": [
+      {
+        "name": "CARROT S/M 500GM CH (PKT)",
+        "quantity": 8.0,
+        "unit_price": 1.59,
+        "total": 12.72,
+        "valid": true,
+        "calculated_total": 12.72
+      },
+      {
+        "name": "JAMBU BATU (GUAVA SEEDLESS/ MUTIARA) KG",
+        "quantity": 0.214,
+        "unit_price": 6.92,
+        "total": 1.48,
+        "valid": true,
+        "calculated_total": 1.48
+      },
+      {
+        "name": "MANGO HONEY (SUSU) (KG)",
+        "quantity": 0.528,
+        "unit_price": 4.91,
+        "total": 2.59,
+        "valid": true,
+        "calculated_total": 2.59
+      },
+      {
+        "name": "PINEAPPLE LOCAL 1S",
+        "quantity": 2.0,
+        "unit_price": 8.6,
+        "total": 17.2,
+        "valid": true,
+        "calculated_total": 17.2
+      },
+      {
+        "name": "TIMUN JEPUN (JAPANESE CUCUMBER) KG",
+        "quantity": 0.837,
+        "unit_price": 1.29,
+        "total": 1.08,
+        "valid": true,
+        "calculated_total": 1.08
+      },
+      {
+        "name": "US GREEN APPLE (175) 10S",
+        "quantity": 1.0,
+        "unit_price": 7.5,
+        "total": 7.5,
+        "valid": true,
+        "calculated_total": 7.5
+      },
+      {
+        "name": "VALENCIA SA (105) 8S",
+        "quantity": 4.0,
+        "unit_price": 5.9,
+        "total": 23.6,
+        "valid": true,
+        "calculated_total": 23.6
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 66.17
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005806695.jpg",
+  "image_name": "X51005806695.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 39,
+    "extracted_fields": {
+      "date": null,
+      "total": "4.10",
+      "tax": "6.00",
+      "company": "JUWITA WEDDINGS (366310-U)",
+      "address": "366310-U) SAYANG YOU STATION SDN BHD LOT G18 & G19, JLN 8/27A WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR Tel : 0341434733 / Fax : 0341434722 GST ID : 000689004544 TAX INVOICE Invoice No. : RCP180228-0101-77106 Receipt Date : 28-Feb-2018 16:37:04 Cashier : Juwita Weddings Qty RM ItemDescription 1640310083 2 4.10 SR 1PCS MEASUREMENTTAPE 714WH Sub Total : 4.10 TOTAL 4.10 CASH : 0.00 BALANCE : 0 23 INC. GST 6.00% : GST Summary Amount (RM) Tax (RM) 3.87 0.23 SR All Payments must be made only in the form of a credit card or cash payable to Juwita Weddings Sdn Bhd. Exchange are allowed within 3 day with receipt. Strictly no cash refund.Thank you."
+    },
+    "full_text_length": 679
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SAYANG YOU STATION SDN BHD",
+        "ocr_value": "JUWITA WEDDINGS (366310-U)",
+        "gt_similarity": 27,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "28-FEB-2018",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "4.10",
+        "ocr_value": "4.10",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "6.00",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT G18 & G19, JLN 8/27A WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR",
+        "ocr_value": "366310-U) SAYANG YOU STATION SDN BHD LOT G18 & G19, JLN 8/27A WANGSA MAJU (AEON BIG SHOPPING CENTER) 53300 KUALA LUMPUR Tel : 0341434733 / Fax : 0341434722 GST ID : 000689004544 TAX INVOICE Invoice No. : RCP180228-0101-77106 Receipt Date : 28-Feb-2018 16:37:04 Cashier : Juwita Weddings Qty RM ItemDescription 1640310083 2 4.10 SR 1PCS MEASUREMENTTAPE 714WH Sub Total : 4.10 TOTAL 4.10 CASH : 0.00 BALANCE : 0 23 INC. GST 6.00% : GST Summary Amount (RM) Tax (RM) 3.87 0.23 SR All Payments must be made only in the form of a credit card or cash payable to Juwita Weddings Sdn Bhd. Exchange are allowed within 3 day with receipt. Strictly no cash refund.Thank you.",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 45.4
+    }
+  },
+  "errors": []
+}

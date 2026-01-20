@@ -1,0 +1,173 @@
+{
+  "image_path": "data/test/img/X51005442343.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "YONG TAT HARDWARE TRADING",
+      "date": "13/03/2018",
+      "address": "NO 4, JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+      "total": "72.00",
+      "tax": "4.08",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "8603",
+          "quantity": 1,
+          "unit_price": 67.82,
+          "total": 72.0
+        },
+        {
+          "name": "0.8MM X 50* X 60* AR RED GASKET",
+          "quantity": 1,
+          "unit_price": 72.0,
+          "total": 72.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"YONG TAT HARDWARE TRADING\",\n  \"date\": \"13/03/2018\",\n  \"address\": \"NO 4, JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.\",\n  \"total\": \"72.00\",\n  \"tax\": \"4.08\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"8603\",\n      \"quantity\": 1,\n      \"unit_price\": 67.82,\n      \"total\": 72.00\n    },\n    {\n      \"name\": \"0.8MM X 50* X 60* AR RED GASKET\",\n      \"quantity\": 1,\n      \"unit_price\": 72.00,\n      \"total\": 72.00\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "8603",
+        "quantity": 1.0,
+        "unit_price": 67.82,
+        "total": 72.0,
+        "valid": false,
+        "calculated_total": 67.82
+      },
+      {
+        "name": "0.8MM X 50* X 60* AR RED GASKET",
+        "quantity": 1.0,
+        "unit_price": 72.0,
+        "total": 72.0,
+        "valid": true,
+        "calculated_total": 72.0
+      }
+    ],
+    "calculated_total": 144.0,
+    "invoice_total": 72.0,
+    "totals_match": false,
+    "item_count": 2,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 72.0,
+      "all_items_valid": false
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "YONG TAT HARDWARE TRADING",
+        "ground_truth": "YONG TAT HARDWARE TRADING",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "13/03/2018",
+        "ground_truth": "13/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "72.00",
+        "ground_truth": "72.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "4.08",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 4, JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+        "ground_truth": "NO 4,JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "YONG TAT HARDWARE TRADING",
+    "date": "13/03/2018",
+    "address": "NO 4, JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+    "total": "72.00",
+    "tax": "4.08",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "8603",
+        "quantity": 1.0,
+        "unit_price": 67.82,
+        "total": 72.0,
+        "valid": false,
+        "calculated_total": 67.82
+      },
+      {
+        "name": "0.8MM X 50* X 60* AR RED GASKET",
+        "quantity": 1.0,
+        "unit_price": 72.0,
+        "total": 72.0,
+        "valid": true,
+        "calculated_total": 72.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 2,
+    "totals_match": false,
+    "calculated_total": 144.0
+  }
+}

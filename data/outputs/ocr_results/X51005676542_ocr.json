@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005676542.jpg",
+  "image_name": "X51005676542.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 60,
+    "extracted_fields": {
+      "date": "29/12/2017",
+      "total": "10.00",
+      "tax": "0.60",
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "address": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012465 Date: 29/12/2017 Cashier : USER Time: 15:32:00 Salesperson Ref. : Item Qty S/Price Amount Tax 3015 1 10.60 10.60 SR G.I WIRE RM10 Total Qty: 1 10.60 Total Sales (Excluding GST): 10.00 Discount : 0.00 Total GST: 0.60 Rounding 0.00 Total Sales (Inclusive of GsT) : 10.60 CASH : 10.60 Change : 0.00 GST SUMMARY Tax Code %f$ Amt(RM) Tax(RM) SR 6 10.00 0.60 Total: 10.00 0.60 GOODS SOLD ARE NOT RETURNABLE, THANK YOU."
+    },
+    "full_text_length": 594
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "29/12/2017",
+        "ocr_value": "29/12/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "10.60",
+        "ocr_value": "10.00",
+        "gt_similarity": 80,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.60",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": "03-40210276 GST ID : 000750673920 SIMPLIFIED TAX INVOICE CASH Doc No. : CS00012465 Date: 29/12/2017 Cashier : USER Time: 15:32:00 Salesperson Ref. : Item Qty S/Price Amount Tax 3015 1 10.60 10.60 SR G.I WIRE RM10 Total Qty: 1 10.60 Total Sales (Excluding GST): 10.00 Discount : 0.00 Total GST: 0.60 Rounding 0.00 Total Sales (Inclusive of GsT) : 10.60 CASH : 10.60 Change : 0.00 GST SUMMARY Tax Code %f$ Amt(RM) Tax(RM) SR 6 10.00 0.60 Total: 10.00 0.60 GOODS SOLD ARE NOT RETURNABLE, THANK YOU.",
+        "gt_similarity": 44,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 2,
+      "avg_similarity": 64.8
+    }
+  },
+  "errors": []
+}

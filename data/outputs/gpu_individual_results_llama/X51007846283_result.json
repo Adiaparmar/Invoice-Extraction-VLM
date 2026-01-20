@@ -1,0 +1,457 @@
+{
+  "image_path": "data/test/img/X51007846283.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "AEON PERMAS JAYA",
+      "date": "03/06/2018",
+      "address": "3RD FLR, AEON Taman Maluri SC JLN JEJAKA, Taman Maluri Cheras, 55100 Kuala Lumpur",
+      "total": 147.45,
+      "tax": 0.0,
+      "category": "retail",
+      "items": [
+        {
+          "name": "SUSHI SET-PTC",
+          "quantity": 1,
+          "unit_price": 15.0,
+          "total": 15.0
+        },
+        {
+          "name": "CHEK HUP ZIN1",
+          "quantity": 1,
+          "unit_price": 15.56,
+          "total": 15.56
+        },
+        {
+          "name": "LUCIZADE SPORT",
+          "quantity": 1,
+          "unit_price": 12.73,
+          "total": 12.73
+        },
+        {
+          "name": "JAPAN SUN FUJI",
+          "quantity": 1,
+          "unit_price": 22.5,
+          "total": 22.5
+        },
+        {
+          "name": "CHILE ANGELINO",
+          "quantity": 1,
+          "unit_price": 10.9,
+          "total": 10.9
+        },
+        {
+          "name": "AUS SEEKA KIWI",
+          "quantity": 1,
+          "unit_price": -1.41,
+          "total": -1.41
+        },
+        {
+          "name": "BLUEBERRY",
+          "quantity": 1,
+          "unit_price": 8.0,
+          "total": 8.0
+        },
+        {
+          "name": "T. CHERRY HONEY",
+          "quantity": 1,
+          "unit_price": 5.4,
+          "total": 5.4
+        },
+        {
+          "name": "TOMATO PLUM",
+          "quantity": 1,
+          "unit_price": 2.5,
+          "total": 2.5
+        },
+        {
+          "name": "CUT FRUITS 1.99",
+          "quantity": 1,
+          "unit_price": 9.14,
+          "total": 9.14
+        },
+        {
+          "name": "GUAVA KING",
+          "quantity": 1,
+          "unit_price": 5.18,
+          "total": 5.18
+        },
+        {
+          "name": "CAYANDISH BANAN",
+          "quantity": 1,
+          "unit_price": 14.65,
+          "total": 14.65
+        },
+        {
+          "name": "US RED GLOBE",
+          "quantity": 1,
+          "unit_price": 5.75,
+          "total": 5.75
+        },
+        {
+          "name": "PAPAYA",
+          "quantity": 1,
+          "unit_price": 11.22,
+          "total": 11.22
+        },
+        {
+          "name": "E-1150 POWERFUL",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 0.0
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"AEON PERMAS JAYA\", \"date\": \"03/06/2018\", \"address\": \"3RD FLR, AEON Taman Maluri SC JLN JEJAKA, Taman Maluri Cheras, 55100 Kuala Lumpur\", \"total\": 147.45, \"tax\": 0.00, \"category\": \"retail\", \"items\": [ { \"name\": \"SUSHI SET-PTC\", \"quantity\": 1, \"unit_price\": 15.00, \"total\": 15.00 }, { \"name\": \"CHEK HUP ZIN1\", \"quantity\": 1, \"unit_price\": 15.56, \"total\": 15.56 }, { \"name\": \"LUCIZADE SPORT\", \"quantity\": 1, \"unit_price\": 12.73, \"total\": 12.73 }, { \"name\": \"JAPAN SUN FUJI\", \"quantity\": 1, \"unit_price\": 22.50, \"total\": 22.50 }, { \"name\": \"CHILE ANGELINO\", \"quantity\": 1, \"unit_price\": 10.90, \"total\": 10.90 }, { \"name\": \"AUS SEEKA KIWI\", \"quantity\": 1, \"unit_price\": -1.41, \"total\": -1.41 }, { \"name\": \"BLUEBERRY\", \"quantity\": 1, \"unit_price\": 8.00, \"total\": 8.00 }, { \"name\": \"T. CHERRY HONEY\", \"quantity\": 1, \"unit_price\": 5.40, \"total\": 5.40 }, { \"name\": \"TOMATO PLUM\", \"quantity\": 1, \"unit_price\": 2.50, \"total\": 2.50 }, { \"name\": \"CUT FRUITS 1.99\", \"quantity\": 1, \"unit_price\": 9.14, \"total\": 9.14 }, { \"name\": \"GUAVA KING\", \"quantity\": 1, \"unit_price\": 5.18, \"total\": 5.18 }, { \"name\": \"CAYANDISH BANAN\", \"quantity\": 1, \"unit_price\": 14.65, \"total\": 14.65 }, { \"name\": \"US RED GLOBE\", \"quantity\": 1, \"unit_price\": 5.75, \"total\": 5.75 }, { \"name\": \"PAPAYA\", \"quantity\": 1, \"unit_price\": 11.22, \"total\": 11.22 }, { \"name\": \"E-1150 POWERFUL\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 0.00 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "SUSHI SET-PTC",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "CHEK HUP ZIN1",
+        "quantity": 1.0,
+        "unit_price": 15.56,
+        "total": 15.56,
+        "valid": true,
+        "calculated_total": 15.56
+      },
+      {
+        "name": "LUCIZADE SPORT",
+        "quantity": 1.0,
+        "unit_price": 12.73,
+        "total": 12.73,
+        "valid": true,
+        "calculated_total": 12.73
+      },
+      {
+        "name": "JAPAN SUN FUJI",
+        "quantity": 1.0,
+        "unit_price": 22.5,
+        "total": 22.5,
+        "valid": true,
+        "calculated_total": 22.5
+      },
+      {
+        "name": "CHILE ANGELINO",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "AUS SEEKA KIWI",
+        "quantity": 1.0,
+        "unit_price": -1.41,
+        "total": -1.41,
+        "valid": true,
+        "calculated_total": -1.41
+      },
+      {
+        "name": "BLUEBERRY",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "T. CHERRY HONEY",
+        "quantity": 1.0,
+        "unit_price": 5.4,
+        "total": 5.4,
+        "valid": true,
+        "calculated_total": 5.4
+      },
+      {
+        "name": "TOMATO PLUM",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "CUT FRUITS 1.99",
+        "quantity": 1.0,
+        "unit_price": 9.14,
+        "total": 9.14,
+        "valid": true,
+        "calculated_total": 9.14
+      },
+      {
+        "name": "GUAVA KING",
+        "quantity": 1.0,
+        "unit_price": 5.18,
+        "total": 5.18,
+        "valid": true,
+        "calculated_total": 5.18
+      },
+      {
+        "name": "CAYANDISH BANAN",
+        "quantity": 1.0,
+        "unit_price": 14.65,
+        "total": 14.65,
+        "valid": true,
+        "calculated_total": 14.65
+      },
+      {
+        "name": "US RED GLOBE",
+        "quantity": 1.0,
+        "unit_price": 5.75,
+        "total": 5.75,
+        "valid": true,
+        "calculated_total": 5.75
+      },
+      {
+        "name": "PAPAYA",
+        "quantity": 1.0,
+        "unit_price": 11.22,
+        "total": 11.22,
+        "valid": true,
+        "calculated_total": 11.22
+      },
+      {
+        "name": "E-1150 POWERFUL",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "calculated_total": 137.12,
+    "invoice_total": 147.45,
+    "totals_match": false,
+    "item_count": 15,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 10.329999999999956,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "retail",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "AEON PERMAS JAYA",
+        "ground_truth": "AEON CO. (M) BHD",
+        "ocr_value": null,
+        "gt_similarity": 48,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "03/06/2018",
+        "ground_truth": "03/06/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 147.45,
+        "ground_truth": "147.45",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.0,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "3RD FLR, AEON Taman Maluri SC JLN JEJAKA, Taman Maluri Cheras, 55100 Kuala Lumpur",
+        "ground_truth": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 3,
+      "accuracy": 60.0,
+      "hallucinations": 0,
+      "avg_similarity": 69.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "AEON PERMAS JAYA",
+    "date": "03/06/2018",
+    "address": "3RD FLR, AEON Taman Maluri SC JLN JEJAKA, Taman Maluri Cheras, 55100 Kuala Lumpur",
+    "total": 147.45,
+    "tax": 0.0,
+    "category": "retail",
+    "items": [
+      {
+        "name": "SUSHI SET-PTC",
+        "quantity": 1.0,
+        "unit_price": 15.0,
+        "total": 15.0,
+        "valid": true,
+        "calculated_total": 15.0
+      },
+      {
+        "name": "CHEK HUP ZIN1",
+        "quantity": 1.0,
+        "unit_price": 15.56,
+        "total": 15.56,
+        "valid": true,
+        "calculated_total": 15.56
+      },
+      {
+        "name": "LUCIZADE SPORT",
+        "quantity": 1.0,
+        "unit_price": 12.73,
+        "total": 12.73,
+        "valid": true,
+        "calculated_total": 12.73
+      },
+      {
+        "name": "JAPAN SUN FUJI",
+        "quantity": 1.0,
+        "unit_price": 22.5,
+        "total": 22.5,
+        "valid": true,
+        "calculated_total": 22.5
+      },
+      {
+        "name": "CHILE ANGELINO",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "AUS SEEKA KIWI",
+        "quantity": 1.0,
+        "unit_price": -1.41,
+        "total": -1.41,
+        "valid": true,
+        "calculated_total": -1.41
+      },
+      {
+        "name": "BLUEBERRY",
+        "quantity": 1.0,
+        "unit_price": 8.0,
+        "total": 8.0,
+        "valid": true,
+        "calculated_total": 8.0
+      },
+      {
+        "name": "T. CHERRY HONEY",
+        "quantity": 1.0,
+        "unit_price": 5.4,
+        "total": 5.4,
+        "valid": true,
+        "calculated_total": 5.4
+      },
+      {
+        "name": "TOMATO PLUM",
+        "quantity": 1.0,
+        "unit_price": 2.5,
+        "total": 2.5,
+        "valid": true,
+        "calculated_total": 2.5
+      },
+      {
+        "name": "CUT FRUITS 1.99",
+        "quantity": 1.0,
+        "unit_price": 9.14,
+        "total": 9.14,
+        "valid": true,
+        "calculated_total": 9.14
+      },
+      {
+        "name": "GUAVA KING",
+        "quantity": 1.0,
+        "unit_price": 5.18,
+        "total": 5.18,
+        "valid": true,
+        "calculated_total": 5.18
+      },
+      {
+        "name": "CAYANDISH BANAN",
+        "quantity": 1.0,
+        "unit_price": 14.65,
+        "total": 14.65,
+        "valid": true,
+        "calculated_total": 14.65
+      },
+      {
+        "name": "US RED GLOBE",
+        "quantity": 1.0,
+        "unit_price": 5.75,
+        "total": 5.75,
+        "valid": true,
+        "calculated_total": 5.75
+      },
+      {
+        "name": "PAPAYA",
+        "quantity": 1.0,
+        "unit_price": 11.22,
+        "total": 11.22,
+        "valid": true,
+        "calculated_total": 11.22
+      },
+      {
+        "name": "E-1150 POWERFUL",
+        "quantity": 1.0,
+        "unit_price": 0.0,
+        "total": 0.0,
+        "valid": true,
+        "calculated_total": 0.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 15,
+    "totals_match": false,
+    "calculated_total": 137.12
+  }
+}

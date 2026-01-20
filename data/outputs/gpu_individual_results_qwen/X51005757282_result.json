@@ -1,0 +1,195 @@
+{
+  "image_path": "data/test/img/X51005757282.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "TSH POWER HARDWARE TRADING",
+      "date": "12/09/2017",
+      "address": "13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR",
+      "total": "24.50",
+      "tax": "0.00",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "DRAWER",
+          "quantity": 1,
+          "unit_price": 6.0,
+          "total": 6.0
+        },
+        {
+          "name": "LOCK C 2 - HL500 / HL502",
+          "quantity": 1,
+          "unit_price": 18.0,
+          "total": 18.0
+        },
+        {
+          "name": "AXON GARDEN",
+          "quantity": 1,
+          "unit_price": 0.5,
+          "total": 0.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"TSH POWER HARDWARE TRADING\",\n  \"date\": \"12/09/2017\",\n  \"address\": \"13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR\",\n  \"total\": \"24.50\",\n  \"tax\": \"0.00\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"DRAWER\", \"quantity\": 1, \"unit_price\": 6.00, \"total\": 6.00},\n    {\"name\": \"LOCK C 2 - HL500 / HL502\", \"quantity\": 1, \"unit_price\": 18.00, \"total\": 18.00},\n    {\"name\": \"AXON GARDEN\", \"quantity\": 1, \"unit_price\": 0.50, \"total\": 0.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "DRAWER",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "LOCK C 2 - HL500 / HL502",
+        "quantity": 1.0,
+        "unit_price": 18.0,
+        "total": 18.0,
+        "valid": true,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "AXON GARDEN",
+        "quantity": 1.0,
+        "unit_price": 0.5,
+        "total": 0.5,
+        "valid": true,
+        "calculated_total": 0.5
+      }
+    ],
+    "calculated_total": 24.5,
+    "invoice_total": 24.5,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "hardware"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "TSH POWER HARDWARE TRADING",
+        "ground_truth": "TSH POWER HARDWARE TRADING",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "12/09/2017",
+        "ground_truth": "12/09/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "24.50",
+        "ground_truth": "24.50",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR",
+        "ground_truth": "13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "TSH POWER HARDWARE TRADING",
+    "date": "12/09/2017",
+    "address": "13-1, JALAN PJU 5/10, DATARAN SUNWAY, KOTA DAMANSARA, 47810, PETALING JAYA, SELANGOR",
+    "total": "24.50",
+    "tax": "0.00",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "DRAWER",
+        "quantity": 1.0,
+        "unit_price": 6.0,
+        "total": 6.0,
+        "valid": true,
+        "calculated_total": 6.0
+      },
+      {
+        "name": "LOCK C 2 - HL500 / HL502",
+        "quantity": 1.0,
+        "unit_price": 18.0,
+        "total": 18.0,
+        "valid": true,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "AXON GARDEN",
+        "quantity": 1.0,
+        "unit_price": 0.5,
+        "total": 0.5,
+        "valid": true,
+        "calculated_total": 0.5
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 24.5
+  }
+}

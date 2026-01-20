@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51008042779.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "unsloth/Llama-3.2-11B-Vision-Instruct",
+    "data": {
+      "company": "RESTORAN WAN SHENG",
+      "date": "05/05/2018",
+      "address": "No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+      "total": 7.6,
+      "tax": 0.42,
+      "category": "meals",
+      "items": [
+        {
+          "name": "Teh (B)",
+          "quantity": 2,
+          "unit_price": 2.2,
+          "total": 4.4
+        },
+        {
+          "name": "Nescafe (B)",
+          "quantity": 1,
+          "unit_price": 2.6,
+          "total": 2.6
+        },
+        {
+          "name": "Take Away",
+          "quantity": 3,
+          "unit_price": 0.2,
+          "total": 0.6
+        }
+      ]
+    },
+    "raw_response": "{ \"company\": \"RESTORAN WAN SHENG\", \"date\": \"05/05/2018\", \"address\": \"No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor\", \"total\": 7.60, \"tax\": 0.42, \"category\": \"meals\", \"items\": [ { \"name\": \"Teh (B)\", \"quantity\": 2, \"unit_price\": 2.20, \"total\": 4.40 }, { \"name\": \"Nescafe (B)\", \"quantity\": 1, \"unit_price\": 2.60, \"total\": 2.60 }, { \"name\": \"Take Away\", \"quantity\": 3, \"unit_price\": 0.20, \"total\": 0.60 } ] }",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Teh (B)",
+        "quantity": 2.0,
+        "unit_price": 2.2,
+        "total": 4.4,
+        "valid": true,
+        "calculated_total": 4.4
+      },
+      {
+        "name": "Nescafe (B)",
+        "quantity": 1.0,
+        "unit_price": 2.6,
+        "total": 2.6,
+        "valid": true,
+        "calculated_total": 2.6
+      },
+      {
+        "name": "Take Away",
+        "quantity": 3.0,
+        "unit_price": 0.2,
+        "total": 0.6,
+        "valid": true,
+        "calculated_total": 0.6
+      }
+    ],
+    "calculated_total": 7.6,
+    "invoice_total": 7.6,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTORAN WAN SHENG",
+        "ground_truth": "RESTORAN WAN SHENG",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "05/05/2018",
+        "ground_truth": "05-05-2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": 7.6,
+        "ground_truth": "7.60",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": 0.42,
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+        "ground_truth": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTORAN WAN SHENG",
+    "date": "05/05/2018",
+    "address": "No. 2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor",
+    "total": 7.6,
+    "tax": 0.42,
+    "category": "meals",
+    "items": [
+      {
+        "name": "Teh (B)",
+        "quantity": 2.0,
+        "unit_price": 2.2,
+        "total": 4.4,
+        "valid": true,
+        "calculated_total": 4.4
+      },
+      {
+        "name": "Nescafe (B)",
+        "quantity": 1.0,
+        "unit_price": 2.6,
+        "total": 2.6,
+        "valid": true,
+        "calculated_total": 2.6
+      },
+      {
+        "name": "Take Away",
+        "quantity": 3.0,
+        "unit_price": 0.2,
+        "total": 0.6,
+        "valid": true,
+        "calculated_total": 0.6
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 7.6
+  }
+}

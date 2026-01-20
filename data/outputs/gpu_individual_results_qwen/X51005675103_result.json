@@ -1,0 +1,259 @@
+{
+  "image_path": "data/test/img/X51005675103.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SYARIKAT PERNIAGAAN GIN KEE",
+      "date": "04/01/2018",
+      "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+      "total": "100.17",
+      "tax": "5.67",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "1840",
+          "quantity": 1,
+          "unit_price": 40.28,
+          "total": 40.28
+        },
+        {
+          "name": "K10' 1 X 8",
+          "quantity": 1,
+          "unit_price": 40.28,
+          "total": 40.28
+        },
+        {
+          "name": "1664",
+          "quantity": 2,
+          "unit_price": 26.5,
+          "total": 53.0
+        },
+        {
+          "name": "1LT BIG TREE HIGH GLOSS PAINT",
+          "quantity": 1,
+          "unit_price": 26.5,
+          "total": 26.5
+        },
+        {
+          "name": "1909",
+          "quantity": 1,
+          "unit_price": 6.89,
+          "total": 6.89
+        },
+        {
+          "name": "7\" ROLLER REFILL",
+          "quantity": 1,
+          "unit_price": 6.89,
+          "total": 6.89
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n  \"date\": \"04/01/2018\",\n  \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR\",\n  \"total\": \"100.17\",\n  \"tax\": \"5.67\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"1840\", \"quantity\": 1, \"unit_price\": 40.28, \"total\": 40.28},\n    {\"name\": \"K10' 1 X 8\", \"quantity\": 1, \"unit_price\": 40.28, \"total\": 40.28},\n    {\"name\": \"1664\", \"quantity\": 2, \"unit_price\": 26.50, \"total\": 53.00},\n    {\"name\": \"1LT BIG TREE HIGH GLOSS PAINT\", \"quantity\": 1, \"unit_price\": 26.50, \"total\": 26.50},\n    {\"name\": \"1909\", \"quantity\": 1, \"unit_price\": 6.89, \"total\": 6.89},\n    {\"name\": \"7\\\" ROLLER REFILL\", \"quantity\": 1, \"unit_price\": 6.89, \"total\": 6.89}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "1840",
+        "quantity": 1.0,
+        "unit_price": 40.28,
+        "total": 40.28,
+        "valid": true,
+        "calculated_total": 40.28
+      },
+      {
+        "name": "K10' 1 X 8",
+        "quantity": 1.0,
+        "unit_price": 40.28,
+        "total": 40.28,
+        "valid": true,
+        "calculated_total": 40.28
+      },
+      {
+        "name": "1664",
+        "quantity": 2.0,
+        "unit_price": 26.5,
+        "total": 53.0,
+        "valid": true,
+        "calculated_total": 53.0
+      },
+      {
+        "name": "1LT BIG TREE HIGH GLOSS PAINT",
+        "quantity": 1.0,
+        "unit_price": 26.5,
+        "total": 26.5,
+        "valid": true,
+        "calculated_total": 26.5
+      },
+      {
+        "name": "1909",
+        "quantity": 1.0,
+        "unit_price": 6.89,
+        "total": 6.89,
+        "valid": true,
+        "calculated_total": 6.89
+      },
+      {
+        "name": "7\" ROLLER REFILL",
+        "quantity": 1.0,
+        "unit_price": 6.89,
+        "total": 6.89,
+        "valid": true,
+        "calculated_total": 6.89
+      }
+    ],
+    "calculated_total": 173.84,
+    "invoice_total": 100.17,
+    "totals_match": false,
+    "item_count": 6,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 73.66999999999997,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ground_truth": "SYARIKAT PERNIAGAAN GIN KEE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "04/01/2018",
+        "ground_truth": "04/01/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "100.17",
+        "ground_truth": "100.17",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "5.67",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+        "ground_truth": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SYARIKAT PERNIAGAAN GIN KEE",
+    "date": "04/01/2018",
+    "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR",
+    "total": "100.17",
+    "tax": "5.67",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "1840",
+        "quantity": 1.0,
+        "unit_price": 40.28,
+        "total": 40.28,
+        "valid": true,
+        "calculated_total": 40.28
+      },
+      {
+        "name": "K10' 1 X 8",
+        "quantity": 1.0,
+        "unit_price": 40.28,
+        "total": 40.28,
+        "valid": true,
+        "calculated_total": 40.28
+      },
+      {
+        "name": "1664",
+        "quantity": 2.0,
+        "unit_price": 26.5,
+        "total": 53.0,
+        "valid": true,
+        "calculated_total": 53.0
+      },
+      {
+        "name": "1LT BIG TREE HIGH GLOSS PAINT",
+        "quantity": 1.0,
+        "unit_price": 26.5,
+        "total": 26.5,
+        "valid": true,
+        "calculated_total": 26.5
+      },
+      {
+        "name": "1909",
+        "quantity": 1.0,
+        "unit_price": 6.89,
+        "total": 6.89,
+        "valid": true,
+        "calculated_total": 6.89
+      },
+      {
+        "name": "7\" ROLLER REFILL",
+        "quantity": 1.0,
+        "unit_price": 6.89,
+        "total": 6.89,
+        "valid": true,
+        "calculated_total": 6.89
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 6,
+    "totals_match": false,
+    "calculated_total": 173.84
+  }
+}

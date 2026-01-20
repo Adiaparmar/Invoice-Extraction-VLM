@@ -1,0 +1,149 @@
+{
+  "image_path": "data/test/img/X51005568885.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "EVERGREEN LIGHT SDN BHD",
+      "date": "10/07/2017",
+      "address": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, SELANGOR",
+      "total": "56.00",
+      "tax": "3.17",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "PROBMK 10W LED STICK",
+          "quantity": 4,
+          "unit_price": 13.21,
+          "total": 52.84
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"EVERGREEN LIGHT SDN BHD\",\n  \"date\": \"10/07/2017\",\n  \"address\": \"NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, SELANGOR\",\n  \"total\": \"56.00\",\n  \"tax\": \"3.17\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\n      \"name\": \"PROBMK 10W LED STICK\",\n      \"quantity\": 4,\n      \"unit_price\": 13.21,\n      \"total\": 52.84\n    }\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "PROBMK 10W LED STICK",
+        "quantity": 4.0,
+        "unit_price": 13.21,
+        "total": 52.84,
+        "valid": true,
+        "calculated_total": 52.84
+      }
+    ],
+    "calculated_total": 52.84,
+    "invoice_total": 56.0,
+    "totals_match": false,
+    "item_count": 1,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 3.1599999999999966,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "EVERGREEN LIGHT SDN BHD",
+        "ground_truth": "EVERGREEN LIGHT SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "10/07/2017",
+        "ground_truth": "10/07/2017",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "56.00",
+        "ground_truth": "56.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "3.17",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, SELANGOR",
+        "ground_truth": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, BELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 98,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.6
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "EVERGREEN LIGHT SDN BHD",
+    "date": "10/07/2017",
+    "address": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, SELANGOR",
+    "total": "56.00",
+    "tax": "3.17",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "PROBMK 10W LED STICK",
+        "quantity": 4.0,
+        "unit_price": 13.21,
+        "total": 52.84,
+        "valid": true,
+        "calculated_total": 52.84
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 1,
+    "totals_match": false,
+    "calculated_total": 52.84
+  }
+}

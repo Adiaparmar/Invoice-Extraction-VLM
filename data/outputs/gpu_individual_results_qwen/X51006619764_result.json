@@ -1,0 +1,215 @@
+{
+  "image_path": "data/test/img/X51006619764.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+      "date": "05/01/16",
+      "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+      "total": "34.40",
+      "tax": "1.95",
+      "category": "supplies",
+      "items": [
+        {
+          "name": "MOSQUITO RACKET 108#",
+          "quantity": 1,
+          "unit_price": 13.5,
+          "total": 13.5
+        },
+        {
+          "name": "MIRROR STICKER 60CM*2M",
+          "quantity": 1,
+          "unit_price": 10.9,
+          "total": 10.9
+        },
+        {
+          "name": "TABLE MAT 50P-42*VS",
+          "quantity": 1,
+          "unit_price": 6.5,
+          "total": 6.5
+        },
+        {
+          "name": "MOP HOOK 703#",
+          "quantity": 1,
+          "unit_price": 3.5,
+          "total": 3.5
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"MR. D.I.Y. (KUCHAI) SDN BHD\",\n  \"date\": \"05/01/16\",\n  \"address\": \"LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR\",\n  \"total\": \"34.40\",\n  \"tax\": \"1.95\",\n  \"category\": \"supplies\",\n  \"items\": [\n    {\"name\": \"MOSQUITO RACKET 108#\", \"quantity\": 1, \"unit_price\": 13.50, \"total\": 13.50},\n    {\"name\": \"MIRROR STICKER 60CM*2M\", \"quantity\": 1, \"unit_price\": 10.90, \"total\": 10.90},\n    {\"name\": \"TABLE MAT 50P-42*VS\", \"quantity\": 1, \"unit_price\": 6.50, \"total\": 6.50},\n    {\"name\": \"MOP HOOK 703#\", \"quantity\": 1, \"unit_price\": 3.50, \"total\": 3.50}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "MOSQUITO RACKET 108#",
+        "quantity": 1.0,
+        "unit_price": 13.5,
+        "total": 13.5,
+        "valid": true,
+        "calculated_total": 13.5
+      },
+      {
+        "name": "MIRROR STICKER 60CM*2M",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "TABLE MAT 50P-42*VS",
+        "quantity": 1.0,
+        "unit_price": 6.5,
+        "total": 6.5,
+        "valid": true,
+        "calculated_total": 6.5
+      },
+      {
+        "name": "MOP HOOK 703#",
+        "quantity": 1.0,
+        "unit_price": 3.5,
+        "total": 3.5,
+        "valid": true,
+        "calculated_total": 3.5
+      }
+    ],
+    "calculated_total": 34.4,
+    "invoice_total": 34.4,
+    "totals_match": true,
+    "item_count": 4,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "supplies",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "MR. D.I.Y. (KUCHAI) SDN BHD",
+        "ground_truth": "MR. D.I.Y. (KUCHAI) SDN BHD",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "05/01/16",
+        "ground_truth": "05-01-16",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "34.40",
+        "ground_truth": "RM 34.40",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "1.95",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ground_truth": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "MR. D.I.Y. (KUCHAI) SDN BHD",
+    "date": "05/01/16",
+    "address": "LOT 1851-A & 1851-B, JALAN KPB 6, KAWASAN PERINDUSTRIAN BALAKONG, 43300 SERI KEMBANGAN, SELANGOR",
+    "total": "34.40",
+    "tax": "1.95",
+    "category": "supplies",
+    "items": [
+      {
+        "name": "MOSQUITO RACKET 108#",
+        "quantity": 1.0,
+        "unit_price": 13.5,
+        "total": 13.5,
+        "valid": true,
+        "calculated_total": 13.5
+      },
+      {
+        "name": "MIRROR STICKER 60CM*2M",
+        "quantity": 1.0,
+        "unit_price": 10.9,
+        "total": 10.9,
+        "valid": true,
+        "calculated_total": 10.9
+      },
+      {
+        "name": "TABLE MAT 50P-42*VS",
+        "quantity": 1.0,
+        "unit_price": 6.5,
+        "total": 6.5,
+        "valid": true,
+        "calculated_total": 6.5
+      },
+      {
+        "name": "MOP HOOK 703#",
+        "quantity": 1.0,
+        "unit_price": 3.5,
+        "total": 3.5,
+        "valid": true,
+        "calculated_total": 3.5
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 4,
+    "totals_match": true,
+    "calculated_total": 34.4
+  }
+}

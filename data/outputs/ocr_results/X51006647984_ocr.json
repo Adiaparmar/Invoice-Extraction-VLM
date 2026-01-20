@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006647984.jpg",
+  "image_name": "X51006647984.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 72,
+    "extracted_fields": {
+      "date": "15/05/18",
+      "total": "55.30",
+      "tax": null,
+      "company": "Vorsan",
+      "address": "2uax1 31 **TAX INVOICE** Kechara Oasis Kechara Vegetarian Restaurant S/B (835643-A) 63&67-P1, Block D, The Suite, Jaya One"
+    },
+    "full_text_length": 806
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "KECHARA VEGETARIAN RESTAURANT S/B",
+        "ocr_value": "Vorsan",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "15/05/18",
+        "ocr_value": "15/05/18",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "64.50",
+        "ocr_value": "55.30",
+        "gt_similarity": 40,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO. 72A, JALAN UNIVERSITI, 46200, PETALING JAYA, SELANGOR.",
+        "ocr_value": "2uax1 31 **TAX INVOICE** Kechara Oasis Kechara Vegetarian Restaurant S/B (835643-A) 63&67-P1, Block D, The Suite, Jaya One",
+        "gt_similarity": 35,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 1,
+      "accuracy": 20.0,
+      "hallucinations": 3,
+      "avg_similarity": 45.0
+    }
+  },
+  "errors": []
+}

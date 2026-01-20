@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006557196.jpg",
+  "image_name": "X51006557196.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 71,
+    "extracted_fields": {
+      "date": "11/10/2017",
+      "total": null,
+      "tax": "0.78",
+      "company": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+      "address": "03-55423228 Fax:03- 55423213 GST1D:000381399040 TAX INVOICE / ADJUSTMENT NOTE Cash Inv No.: 7011F713 VI Date: 11/10/2017 MAKASSAR FRESH MARKET SDN BHD GROUND FI.OOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA"
+    },
+    "full_text_length": 929
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "GARDENIA BAKERIES (KL) SDN BHD",
+        "ocr_value": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "11/10/2017",
+        "ocr_value": "11/10/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "27.10",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "0.78",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 3, JALAN PELABUR 23/1, 40300 SHAH ALAM, SELANGOR.",
+        "ocr_value": "03-55423228 Fax:03- 55423213 GST1D:000381399040 TAX INVOICE / ADJUSTMENT NOTE Cash Inv No.: 7011F713 VI Date: 11/10/2017 MAKASSAR FRESH MARKET SDN BHD GROUND FI.OOR, NO. 4 & 6, JALAN SS 15/4B, 47500 SUBANG JAYA",
+        "gt_similarity": 43,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 48.6
+    }
+  },
+  "errors": []
+}

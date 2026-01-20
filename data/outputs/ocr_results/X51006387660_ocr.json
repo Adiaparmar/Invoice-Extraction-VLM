@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006387660.jpg",
+  "image_name": "X51006387660.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 51,
+    "extracted_fields": {
+      "date": "02/04/2017",
+      "total": "4.38",
+      "tax": "4.39",
+      "company": "TANJONGHAS BOOKCENTRE (PJ) SDN BHD",
+      "address": "93-8060 4233 ( NO. ID GST: 002147033088 ) TAX INVOICE BILL: 29631 CASH1 #18-02 02/04/2017 21:20 B.CODE & DESC. QTY U/PRICE AMT 9555078906927 1 2.30 2.30s INK CHINESE KIN'S ASTAR 9556939330165 + 2.00 2.00s DOLPHIN PURE GOAT CHINESE SUB-TOTAL 4.38 Total GST(I) 8.24 2 TOTAL ITEM(S): 2 TOTAL QUANTITY(S): 2 TOTAL INCL GST RM 4.39 PAY CASH 5.00 CHANGE RM 0-70 THANK YOU. PLEASE COME AGAIN. GOoDS SOlD ArE NOT RETUrnaBLE. GST Taxable Amt 6ST Ant s-SR(1) - 6% 4.86 8.24 Ok 4:30"
+    },
+    "full_text_length": 607
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "TANJONGMAS BOOKCENTRE (PJ) SDN BHD",
+        "ocr_value": "TANJONGHAS BOOKCENTRE (PJ) SDN BHD",
+        "gt_similarity": 97,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "02/04/2017",
+        "ocr_value": "02/04/2017",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "4.30",
+        "ocr_value": "4.38",
+        "gt_similarity": 75,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "medium",
+        "status": "partial"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "4.39",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT F15, GIANT BANDAR PUTERI JALAN PUTERI 1/1, BDR PUTERI 47100 PUCHONG, SELANGOR",
+        "ocr_value": "93-8060 4233 ( NO. ID GST: 002147033088 ) TAX INVOICE BILL: 29631 CASH1 #18-02 02/04/2017 21:20 B.CODE & DESC. QTY U/PRICE AMT 9555078906927 1 2.30 2.30s INK CHINESE KIN'S ASTAR 9556939330165 + 2.00 2.00s DOLPHIN PURE GOAT CHINESE SUB-TOTAL 4.38 Total GST(I) 8.24 2 TOTAL ITEM(S): 2 TOTAL QUANTITY(S): 2 TOTAL INCL GST RM 4.39 PAY CASH 5.00 CHANGE RM 0-70 THANK YOU. PLEASE COME AGAIN. GOoDS SOlD ArE NOT RETUrnaBLE. GST Taxable Amt 6ST Ant s-SR(1) - 6% 4.86 8.24 Ok 4:30",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 2,
+      "avg_similarity": 61.6
+    }
+  },
+  "errors": []
+}

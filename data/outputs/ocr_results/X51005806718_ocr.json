@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51005806718.jpg",
+  "image_name": "X51005806718.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 50,
+    "extracted_fields": {
+      "date": "13/01/2018",
+      "total": null,
+      "tax": null,
+      "company": "HUGO TRADING SDN BHD",
+      "address": "03-89442249. GST No. : 001552822272 TAX INVOICE 13/01/2018 11:44:30PM TRN: C2050063 Counter 2 CASHIER 2 QTY UOM UNITAmt Exc. Amt Inc GSTC Price Tax Taxode HD 32 X40 1kg 2 PKT 10.38 20.75 22.00 SR GST @6% + 1.25 GB3648-GARBAGE BAG 36x48 1X15 2 PKT 887 17.74 18.80 SR GST @6% + 1.06 *Total Qty. 4 00 40.80 Total Includes GST 6% 40.80 Customer's Payment Cash Change 51.00 GST Summary 10.20 SR=6% Amount (RM) Tax (RM) *Goods sold are not returnable 38.49 2.31 Thank you for shopping at HU TRADING SDN BHD"
+    },
+    "full_text_length": 617
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "HUGO TRADING SDN BHD",
+        "ocr_value": "HUGO TRADING SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "13/01/2018",
+        "ocr_value": "13/01/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "40.80",
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "LOT 8&9, KOMPLEKS PASAR BORONG SELANGOR, 43300 SERI KEMBANGAN, SEL",
+        "ocr_value": "03-89442249. GST No. : 001552822272 TAX INVOICE 13/01/2018 11:44:30PM TRN: C2050063 Counter 2 CASHIER 2 QTY UOM UNITAmt Exc. Amt Inc GSTC Price Tax Taxode HD 32 X40 1kg 2 PKT 10.38 20.75 22.00 SR GST @6% + 1.25 GB3648-GARBAGE BAG 36x48 1X15 2 PKT 887 17.74 18.80 SR GST @6% + 1.06 *Total Qty. 4 00 40.80 Total Includes GST 6% 40.80 Customer's Payment Cash Change 51.00 GST Summary 10.20 SR=6% Amount (RM) Tax (RM) *Goods sold are not returnable 38.49 2.31 Thank you for shopping at HU TRADING SDN BHD",
+        "gt_similarity": 39,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 1,
+      "avg_similarity": 47.8
+    }
+  },
+  "errors": []
+}

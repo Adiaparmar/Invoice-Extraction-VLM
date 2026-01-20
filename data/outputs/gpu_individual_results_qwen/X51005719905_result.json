@@ -1,0 +1,193 @@
+{
+  "image_path": "data/test/img/X51005719905.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "SAINT HEART PASTRY",
+      "date": "25/03/2018",
+      "address": "29, JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+      "total": "8.20",
+      "tax": "0.46",
+      "category": "meals",
+      "items": [
+        {
+          "name": "JUMBO SAUSAGE CHEESE",
+          "quantity": 1,
+          "unit_price": 3.1,
+          "total": 3.1
+        },
+        {
+          "name": "JUMBO SAUSAGE CHEESE",
+          "quantity": 1,
+          "unit_price": 3.1,
+          "total": 3.1
+        },
+        {
+          "name": "GARLIC CHEESE",
+          "quantity": 1,
+          "unit_price": 2.0,
+          "total": 2.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"SAINT HEART PASTRY\",\n  \"date\": \"25/03/2018\",\n  \"address\": \"29, JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR\",\n  \"total\": \"8.20\",\n  \"tax\": \"0.46\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"JUMBO SAUSAGE CHEESE\", \"quantity\": 1, \"unit_price\": 3.10, \"total\": 3.10},\n    {\"name\": \"JUMBO SAUSAGE CHEESE\", \"quantity\": 1, \"unit_price\": 3.10, \"total\": 3.10},\n    {\"name\": \"GARLIC CHEESE\", \"quantity\": 1, \"unit_price\": 2.00, \"total\": 2.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "JUMBO SAUSAGE CHEESE",
+        "quantity": 1.0,
+        "unit_price": 3.1,
+        "total": 3.1,
+        "valid": true,
+        "calculated_total": 3.1
+      },
+      {
+        "name": "JUMBO SAUSAGE CHEESE",
+        "quantity": 1.0,
+        "unit_price": 3.1,
+        "total": 3.1,
+        "valid": true,
+        "calculated_total": 3.1
+      },
+      {
+        "name": "GARLIC CHEESE",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      }
+    ],
+    "calculated_total": 8.2,
+    "invoice_total": 8.2,
+    "totals_match": true,
+    "item_count": 3,
+    "confidence": "high",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 0.0,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "medium",
+    "source": "vlm",
+    "matched_keywords": []
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "SAINT HEART PASTRY",
+        "ground_truth": "SAINT HEART PASTRY",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "25/03/2018",
+        "ground_truth": "25/03/2018",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "8.20",
+        "ground_truth": "8.20",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.46",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "29, JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+        "ground_truth": "29,JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 80.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "SAINT HEART PASTRY",
+    "date": "25/03/2018",
+    "address": "29, JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+    "total": "8.20",
+    "tax": "0.46",
+    "category": "meals",
+    "items": [
+      {
+        "name": "JUMBO SAUSAGE CHEESE",
+        "quantity": 1.0,
+        "unit_price": 3.1,
+        "total": 3.1,
+        "valid": true,
+        "calculated_total": 3.1
+      },
+      {
+        "name": "JUMBO SAUSAGE CHEESE",
+        "quantity": 1.0,
+        "unit_price": 3.1,
+        "total": 3.1,
+        "valid": true,
+        "calculated_total": 3.1
+      },
+      {
+        "name": "GARLIC CHEESE",
+        "quantity": 1.0,
+        "unit_price": 2.0,
+        "total": 2.0,
+        "valid": true,
+        "calculated_total": 2.0
+      }
+    ],
+    "category_confidence": "medium",
+    "category_source": "vlm",
+    "item_count": 3,
+    "totals_match": true,
+    "calculated_total": 8.2
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "image_path": "data\\test\\img\\X51006008083.jpg",
+  "image_name": "X51006008083.jpg",
+  "success": false,
+  "ocr_result": {
+    "success": true,
+    "text_blocks": 71,
+    "extracted_fields": {
+      "date": "25/03/2018",
+      "total": "112.80",
+      "tax": "6.77",
+      "company": "PRINT EXPERT SDN BHD",
+      "address": "03-55250588 GST ID : 000886677504 TAX INVOICE Receipt #: CS00534200 Table: 105 Staff LEO Date: 25/03/2018 Cashier: USER Time: 15:32.00 Description Qty Price Amt Tax FLYERS IVORY A5 40 0.82 32.65 SR MIRRORKOTE DIECUT 20 4.35 88.92 SR Total. 60 119.57 Total Sales (Excluding GST) : 112.80 Discount : 0.00 Service Charge 0.00 Total GST 6.77 Rounding -0.02 :US Total Sales (Inclusive of GST) 119.55 (000031013140) VISA 119.55 atu CHANGE 0.00 GST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 11280 6.77 Total : 112.80 6.77 # indicated this tax code belong to service charges. GOODS SOLD ARE NOT RETURNABLE, ITEM NOT"
+    },
+    "full_text_length": 715
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "ground_truth": "PRINT EXPERT SDN BHD",
+        "ocr_value": "PRINT EXPERT SDN BHD",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "ground_truth": "25/03/2018",
+        "ocr_value": "25/03/2018",
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "ground_truth": "119.55",
+        "ocr_value": "112.80",
+        "gt_similarity": 50,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "tax": {
+        "field": "tax",
+        "ground_truth": null,
+        "ocr_value": "6.77",
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "ground_truth": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+        "ocr_value": "03-55250588 GST ID : 000886677504 TAX INVOICE Receipt #: CS00534200 Table: 105 Staff LEO Date: 25/03/2018 Cashier: USER Time: 15:32.00 Description Qty Price Amt Tax FLYERS IVORY A5 40 0.82 32.65 SR MIRRORKOTE DIECUT 20 4.35 88.92 SR Total. 60 119.57 Total Sales (Excluding GST) : 112.80 Discount : 0.00 Service Charge 0.00 Total GST 6.77 Rounding -0.02 :US Total Sales (Inclusive of GST) 119.55 (000031013140) VISA 119.55 atu CHANGE 0.00 GST SUMMARY Tax Code % Amt(RM) Tax (RM) SR 6 11280 6.77 Total : 112.80 6.77 # indicated this tax code belong to service charges. GOODS SOLD ARE NOT RETURNABLE, ITEM NOT",
+        "gt_similarity": 36,
+        "ocr_similarity": 0.0,
+        "is_hallucination": true,
+        "confidence": "low",
+        "status": "incorrect"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 2,
+      "accuracy": 40.0,
+      "hallucinations": 3,
+      "avg_similarity": 57.2
+    }
+  },
+  "errors": []
+}

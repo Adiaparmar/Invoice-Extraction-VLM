@@ -1,0 +1,283 @@
+{
+  "image_path": "data/test/img/X51005447844.jpg",
+  "success": true,
+  "vlm_result": {
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "data": {
+      "company": "RESTAURANT JIAWEI",
+      "date": "23/02/2018",
+      "address": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL",
+      "total": "110.00",
+      "tax": "0.00",
+      "category": "meals",
+      "items": [
+        {
+          "name": "Red Cat Fish",
+          "quantity": 1,
+          "unit_price": 42.0,
+          "total": 42.0
+        },
+        {
+          "name": "Steamed Ginger Clams (S)",
+          "quantity": 1,
+          "unit_price": 20.0,
+          "total": 20.0
+        },
+        {
+          "name": "Beancurd W Dao Gan(S)",
+          "quantity": 1,
+          "unit_price": 18.0,
+          "total": 18.0
+        },
+        {
+          "name": "G. Dragon Chives(S)",
+          "quantity": 1,
+          "unit_price": 16.0,
+          "total": 16.0
+        },
+        {
+          "name": "STIR FRIED Pu Er (1-3)",
+          "quantity": 1,
+          "unit_price": 5.0,
+          "total": 5.0
+        },
+        {
+          "name": "HOT Rice (B)",
+          "quantity": 1,
+          "unit_price": 0.5,
+          "total": 0.5
+        },
+        {
+          "name": "Rice Small",
+          "quantity": 1,
+          "unit_price": 0.0,
+          "total": 3.0
+        }
+      ]
+    },
+    "raw_response": "```json\n{\n  \"company\": \"RESTAURANT JIAWEI\",\n  \"date\": \"23/02/2018\",\n  \"address\": \"13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL\",\n  \"total\": \"110.00\",\n  \"tax\": \"0.00\",\n  \"category\": \"meals\",\n  \"items\": [\n    {\"name\": \"Red Cat Fish\", \"quantity\": 1, \"unit_price\": 42.00, \"total\": 42.00},\n    {\"name\": \"Steamed Ginger Clams (S)\", \"quantity\": 1, \"unit_price\": 20.00, \"total\": 20.00},\n    {\"name\": \"Beancurd W Dao Gan(S)\", \"quantity\": 1, \"unit_price\": 18.00, \"total\": 18.00},\n    {\"name\": \"G. Dragon Chives(S)\", \"quantity\": 1, \"unit_price\": 16.00, \"total\": 16.00},\n    {\"name\": \"STIR FRIED Pu Er (1-3)\", \"quantity\": 1, \"unit_price\": 5.00, \"total\": 5.00},\n    {\"name\": \"HOT Rice (B)\", \"quantity\": 1, \"unit_price\": 0.50, \"total\": 0.50},\n    {\"name\": \"Rice Small\", \"quantity\": 1, \"unit_price\": 0.00, \"total\": 3.00}\n  ]\n}\n```",
+    "success": true
+  },
+  "ocr_result": {
+    "success": false,
+    "text_blocks": 0,
+    "extracted_fields": {},
+    "skipped": true
+  },
+  "table_result": {
+    "items": [
+      {
+        "name": "Red Cat Fish",
+        "quantity": 1.0,
+        "unit_price": 42.0,
+        "total": 42.0,
+        "valid": true,
+        "calculated_total": 42.0
+      },
+      {
+        "name": "Steamed Ginger Clams (S)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "Beancurd W Dao Gan(S)",
+        "quantity": 1.0,
+        "unit_price": 18.0,
+        "total": 18.0,
+        "valid": true,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "G. Dragon Chives(S)",
+        "quantity": 1.0,
+        "unit_price": 16.0,
+        "total": 16.0,
+        "valid": true,
+        "calculated_total": 16.0
+      },
+      {
+        "name": "STIR FRIED Pu Er (1-3)",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      },
+      {
+        "name": "HOT Rice (B)",
+        "quantity": 1.0,
+        "unit_price": 0.5,
+        "total": 0.5,
+        "valid": true,
+        "calculated_total": 0.5
+      },
+      {
+        "name": "Rice Small",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "calculated_total": 104.5,
+    "invoice_total": 110.0,
+    "totals_match": false,
+    "item_count": 7,
+    "confidence": "medium",
+    "source": "vlm",
+    "validation": {
+      "total_difference": 5.5,
+      "all_items_valid": true
+    }
+  },
+  "category_result": {
+    "category": "meals",
+    "confidence": "high",
+    "source": "vlm+vendor",
+    "matched_keywords": [
+      "restaurant"
+    ]
+  },
+  "validation_result": {
+    "field_results": {
+      "company": {
+        "field": "company",
+        "vlm_value": "RESTAURANT JIAWEI",
+        "ground_truth": "RESTAURANT JIAWEI JIAWEI HOUSE",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "date": {
+        "field": "date",
+        "vlm_value": "23/02/2018",
+        "ground_truth": "23/2/2018",
+        "ocr_value": null,
+        "gt_similarity": 95,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "total": {
+        "field": "total",
+        "vlm_value": "110.00",
+        "ground_truth": "110.00",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      },
+      "tax": {
+        "field": "tax",
+        "vlm_value": "0.00",
+        "ground_truth": null,
+        "ocr_value": null,
+        "gt_similarity": 0.0,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "low",
+        "status": "incorrect"
+      },
+      "address": {
+        "field": "address",
+        "vlm_value": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL",
+        "ground_truth": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI",
+        "ocr_value": null,
+        "gt_similarity": 100,
+        "ocr_similarity": 0.0,
+        "is_hallucination": false,
+        "confidence": "high",
+        "status": "correct"
+      }
+    },
+    "summary": {
+      "total_fields": 5,
+      "correct_fields": 4,
+      "accuracy": 80.0,
+      "hallucinations": 0,
+      "avg_similarity": 79.0
+    }
+  },
+  "errors": [],
+  "invoice_data": {
+    "company": "RESTAURANT JIAWEI",
+    "date": "23/02/2018",
+    "address": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL",
+    "total": "110.00",
+    "tax": "0.00",
+    "category": "meals",
+    "items": [
+      {
+        "name": "Red Cat Fish",
+        "quantity": 1.0,
+        "unit_price": 42.0,
+        "total": 42.0,
+        "valid": true,
+        "calculated_total": 42.0
+      },
+      {
+        "name": "Steamed Ginger Clams (S)",
+        "quantity": 1.0,
+        "unit_price": 20.0,
+        "total": 20.0,
+        "valid": true,
+        "calculated_total": 20.0
+      },
+      {
+        "name": "Beancurd W Dao Gan(S)",
+        "quantity": 1.0,
+        "unit_price": 18.0,
+        "total": 18.0,
+        "valid": true,
+        "calculated_total": 18.0
+      },
+      {
+        "name": "G. Dragon Chives(S)",
+        "quantity": 1.0,
+        "unit_price": 16.0,
+        "total": 16.0,
+        "valid": true,
+        "calculated_total": 16.0
+      },
+      {
+        "name": "STIR FRIED Pu Er (1-3)",
+        "quantity": 1.0,
+        "unit_price": 5.0,
+        "total": 5.0,
+        "valid": true,
+        "calculated_total": 5.0
+      },
+      {
+        "name": "HOT Rice (B)",
+        "quantity": 1.0,
+        "unit_price": 0.5,
+        "total": 0.5,
+        "valid": true,
+        "calculated_total": 0.5
+      },
+      {
+        "name": "Rice Small",
+        "quantity": 1.0,
+        "unit_price": 3.0,
+        "total": 3.0,
+        "valid": true,
+        "calculated_total": 3.0
+      }
+    ],
+    "category_confidence": "high",
+    "category_source": "vlm+vendor",
+    "item_count": 7,
+    "totals_match": false,
+    "calculated_total": 104.5
+  }
+}
